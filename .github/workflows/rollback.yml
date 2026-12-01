@@ -1,0 +1,44 @@
+name: Rollback
+
+# Manual only — run from the Actions tab ("Run workflow"). Instant: the target release was
+# already built by a previous successful deploy, so this just swaps a symlink and restarts PM2.
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: >
+          Release to roll back to, e.g. 20261016_143022_abc1234. Leave blank to roll back to
+          the release just before the one currently live. Run the "list releases" job below
+          first if you're not sure what's available.
+        required: false
+        default: ""
+      list_only:
+        description: "Just list available releases, don't change anything"
+        type: boolean
+        required: false
+        default: false
+
+jobs:
+  rollback:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: List releases
+        if: ${{ inputs.list_only }}
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          port: ${{ secrets.VPS_PORT || 22 }}
+          script: /var/www/eit-faridabad-web/rollback.sh --list
+
+      - name: Roll back
+        if: ${{ !inputs.list_only }}
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          port: ${{ secrets.VPS_PORT || 22 }}
+          script: /var/www/eit-faridabad-web/rollback.sh ${{ inputs.release }}

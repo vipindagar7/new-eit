@@ -1,0 +1,83 @@
+name: CI/CD
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      NEXT_PUBLIC_SAMPLE_CONTENT: "true" # so route checks below have real content to render,
+      # independent of whether a CMS is reachable from this runner (it never would be — see
+      # src/lib/cms.ts, which already treats a missing/unreachable CMS as "render the sample").
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Build
+        run: npm run build
+
+      - name: Start the built app
+        run: |
+          npm run start -- -p 3000 &
+          echo $! > server.pid
+          for i in $(seq 1 30); do
+            curl -sf http://localhost:3000/ >/dev/null && break
+            sleep 1
+          done
+
+      - name: Route smoke test
+        run: npm run verify:routes
+
+      - name: Stop the server
+        if: always()
+        run: kill "$(cat server.pid)" 2>/dev/null || true
+
+  deploy:
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sync deploy scripts to the VPS
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          port: ${{ secrets.VPS_PORT || 22 }}
+          source: "deploy/deploy.sh,deploy/rollback.sh"
+          target: "/tmp/eit-faridabad-web-deploy-scripts"
+          strip_components: 1
+
+      - name: Deploy
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          port: ${{ secrets.VPS_PORT || 22 }}
+          script: |
+            set -e
+            cp /tmp/eit-faridabad-web-deploy-scripts/deploy.sh /var/www/eit-faridabad-web/deploy.sh
+            cp /tmp/eit-faridabad-web-deploy-scripts/rollback.sh /var/www/eit-faridabad-web/rollback.sh
+            chmod +x /var/www/eit-faridabad-web/deploy.sh /var/www/eit-faridabad-web/rollback.sh
+            /var/www/eit-faridabad-web/deploy.sh ${{ github.sha }}

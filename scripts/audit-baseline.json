@@ -1,0 +1,1467 @@
+{
+ "note": "SHA-1 fingerprints of the project as the placeholders were delivered. A file or data.js section that still matches = NOT UPDATED.",
+ "created": "2026-11-27T09:41:03.803Z",
+ "files": {
+  "/images/campus/campus-moment-1.webp": {
+   "sha1": "365ad2c440f4a932aec703d9c527018954724654",
+   "size": 18356
+  },
+  "/images/campus/campus-moment-2.webp": {
+   "sha1": "2188ec1929c79770a2448a8d91cec7202dc190e4",
+   "size": 18104
+  },
+  "/images/campus/campus-moment-3.webp": {
+   "sha1": "0b0cc8a6e55ece30eac1c70ba4b860134b914562",
+   "size": 18880
+  },
+  "/images/campus/campus-moment-4.webp": {
+   "sha1": "bd41e6a40189dd1a1082992322af4942e318b17c",
+   "size": 16308
+  },
+  "/images/campus/campus-moment-5.webp": {
+   "sha1": "10fbc8ab35babdf2bd4532754fc40b5b777fcad5",
+   "size": 16098
+  },
+  "/images/campus/campus-moment-6.webp": {
+   "sha1": "0dc2fd3e6f7225a81741a9525c094f701662ed5e",
+   "size": 18754
+  },
+  "/images/campus/campus-moment-7.webp": {
+   "sha1": "d38fb8cf7074a3cd2b8fcf43c1f7b0bccfb08250",
+   "size": 18768
+  },
+  "/images/campus/campus-moment-8.webp": {
+   "sha1": "387faa438d3b121ab39bc2dfac9428fb689620bb",
+   "size": 14598
+  },
+  "/images/campus/eit-campus-day.webp": {
+   "sha1": "8ca40fb01554b6bf0414146a69f1dd2ab4219f74",
+   "size": 16086
+  },
+  "/images/campus/facility-1.webp": {
+   "sha1": "b929fd02a1ef4ad485ad5a5f7d23df8fdc920ccd",
+   "size": 17036
+  },
+  "/images/campus/facility-2.webp": {
+   "sha1": "4acf3f5099ab785f8448b70c71df171828945f25",
+   "size": 18018
+  },
+  "/images/campus/facility-3.webp": {
+   "sha1": "1b234f742d23ace94de5be02e71797ee44b3513f",
+   "size": 17686
+  },
+  "/images/campus/facility-4.webp": {
+   "sha1": "8d5630e79b021469364e49d36f037d0c3c1ed509",
+   "size": 15282
+  },
+  "/images/campus/facility-5.webp": {
+   "sha1": "df4688d1d38bc2686136db0b3a7b55e7349e0834",
+   "size": 21904
+  },
+  "/images/campus/facility-6.webp": {
+   "sha1": "47e866c00957b477de814922e797a8455b017428",
+   "size": 18214
+  },
+  "/images/campus/facility-7.webp": {
+   "sha1": "f5a4deed3ca0ebb381773cc7d269e2fc037205b5",
+   "size": 14626
+  },
+  "/images/campus/facility-8.webp": {
+   "sha1": "3f5486e5729a10a164009db3df9ca5887d6c0575",
+   "size": 14702
+  },
+  "/images/campus/gallery-convocation-1.webp": {
+   "sha1": "27e0b1b48f391900b585968245fe84993c21429b",
+   "size": 20250
+  },
+  "/images/campus/gallery-convocation-2.webp": {
+   "sha1": "ea76ac2068e88b0d2d5d611dca36855f6307c4b5",
+   "size": 20406
+  },
+  "/images/campus/gallery-convocation-3.webp": {
+   "sha1": "94e3066966317a7d01a538a7e5399bf8fe030a07",
+   "size": 13702
+  },
+  "/images/campus/gallery-convocation-4.webp": {
+   "sha1": "f720ff57fcc71708248a4086ecbf302a10cf7534",
+   "size": 17960
+  },
+  "/images/campus/gallery-fest-1.webp": {
+   "sha1": "381281b12b7ab92bd7e837051dee5ea75fb39e01",
+   "size": 18230
+  },
+  "/images/campus/gallery-fest-2.webp": {
+   "sha1": "ecf00b817618d91fd7ecaa6204730ddfe8edfe15",
+   "size": 21258
+  },
+  "/images/campus/gallery-fest-3.webp": {
+   "sha1": "f6eed9e7fcbe8a50c3862cdfc7c3be17c0bb24cf",
+   "size": 13044
+  },
+  "/images/campus/gallery-fest-4.webp": {
+   "sha1": "3f962cb18e4e7b22259da68c30fce21b6f514f50",
+   "size": 16056
+  },
+  "/images/campus/gallery-sports-1.webp": {
+   "sha1": "73eb719fb2e458742c388ff74de1b4f6a837c20d",
+   "size": 19624
+  },
+  "/images/campus/gallery-sports-2.webp": {
+   "sha1": "f3c4e6ddc74036c524605c302c421dc398131c46",
+   "size": 18326
+  },
+  "/images/campus/gallery-sports-3.webp": {
+   "sha1": "697ce1b7701605d2fe923b138b01e062993db279",
+   "size": 15854
+  },
+  "/images/campus/gallery-sports-4.webp": {
+   "sha1": "ea513bda375b04ba133390b3aa08c1c66577133a",
+   "size": 16266
+  },
+  "/images/campus/location-1.webp": {
+   "sha1": "abc3dbd49c23a7909d25192e28ab068fccb7f40b",
+   "size": 19506
+  },
+  "/images/campus/location-2.webp": {
+   "sha1": "f493729cc05c2d8b5efc7a50865c48c3f6425c4b",
+   "size": 20328
+  },
+  "/images/campus/location-3.webp": {
+   "sha1": "b4543b2a1ed42d68aba2f569f4c9b2a1ecbfa0ef",
+   "size": 15794
+  },
+  "/images/campus/location-4.webp": {
+   "sha1": "ce40c1e4119b7218ac518c454ed027356a481213",
+   "size": 16444
+  },
+  "/images/campus/location-5.webp": {
+   "sha1": "4295002ef907b5815458638decb030d6d6e7773b",
+   "size": 17812
+  },
+  "/images/campus/location-6.webp": {
+   "sha1": "518f1c4362ca1faa5b366e63a8d378c98f988f40",
+   "size": 18034
+  },
+  "/images/centres/amazon.webp": {
+   "sha1": "574f4eddde61bd404e666a4324542ff154d0b362",
+   "size": 14368
+  },
+  "/images/centres/apple.webp": {
+   "sha1": "a176b9b91de8b853c7382554369ee65d0571538f",
+   "size": 7766
+  },
+  "/images/centres/blockchain.webp": {
+   "sha1": "8ec058a394488d816b96614f699bcb426a864bb2",
+   "size": 12292
+  },
+  "/images/centres/cad-cam.webp": {
+   "sha1": "73f4126b3e021f7c1d1844ac391b3990f2d93d4d",
+   "size": 8960
+  },
+  "/images/centres/centre-design.webp": {
+   "sha1": "584c648b0bca465094ca0407a5959e144cc3e86d",
+   "size": 8896
+  },
+  "/images/centres/centre-innovation.webp": {
+   "sha1": "4de7d0d1a9caf32769a016934b403310c8239bd9",
+   "size": 38302
+  },
+  "/images/centres/centre-iot.webp": {
+   "sha1": "15b14e0598bad2e2e6dda6444eed74e378be3364",
+   "size": 21216
+  },
+  "/images/centres/cisco.webp": {
+   "sha1": "116ef1bd1f8b639351153d1ddf4830a9912fe8d0",
+   "size": 21278
+  },
+  "/images/centres/drones.webp": {
+   "sha1": "f9445844c7573937e4e93c5bbcbe1d19b37349f0",
+   "size": 9960
+  },
+  "/images/centres/forensics.webp": {
+   "sha1": "b7766851c0e2d3070b337f08f03669a204324b22",
+   "size": 11382
+  },
+  "/images/centres/google.webp": {
+   "sha1": "cb71c1a532c1f6ef1c7353c2e2c54ad40618a470",
+   "size": 24606
+  },
+  "/images/centres/ibm.webp": {
+   "sha1": "b98c31d35614014628a7cc9aea5e7b2e9fb25b81",
+   "size": 9236
+  },
+  "/images/centres/kpmg.webp": {
+   "sha1": "005c257a503e121c02e4deee433191cce677d9a3",
+   "size": 10190
+  },
+  "/images/centres/mechatronics.webp": {
+   "sha1": "098e78903c013ad068ed1f76ecdb534af039c630",
+   "size": 9648
+  },
+  "/images/centres/nasscom.webp": {
+   "sha1": "2080cc564c64a5c163b60b25f5db26e665dcd9dc",
+   "size": 10268
+  },
+  "/images/centres/nvidia.webp": {
+   "sha1": "794f5cd58fa0e0e99c2ef0a6a6fb25bb819ce0b0",
+   "size": 12468
+  },
+  "/images/centres/oracle.webp": {
+   "sha1": "498aa63e36d5938d507cdaff879bf0b5b8247da0",
+   "size": 14216
+  },
+  "/images/centres/orangewood.webp": {
+   "sha1": "39473c192c8643a35767818c1f652830df19810c",
+   "size": 11630
+  },
+  "/images/centres/pearson.webp": {
+   "sha1": "abf23350d74a11fd4ab4e6890fe7b1589c7f7e16",
+   "size": 44812
+  },
+  "/images/centres/sensors.webp": {
+   "sha1": "0d702ee3e3e6e77e16077088c13c3c61313689d9",
+   "size": 17830
+  },
+  "/images/centres/smart-energy.webp": {
+   "sha1": "9a96f820474529e4fb4cae3f0133ffc18b4b2ab9",
+   "size": 19458
+  },
+  "/images/centres/startup.webp": {
+   "sha1": "085e0389212f303ff839c9ca1b2348aa2f8fb753",
+   "size": 10794
+  },
+  "/images/centres/structures.webp": {
+   "sha1": "4172a69818cbe904b48c4bda1f06922ad614c010",
+   "size": 35604
+  },
+  "/images/centres/surveying.webp": {
+   "sha1": "52712abb5fcdf96e2bf026532d87d807bca78a62",
+   "size": 9002
+  },
+  "/images/centres/thermal.webp": {
+   "sha1": "4172a69818cbe904b48c4bda1f06922ad614c010",
+   "size": 35604
+  },
+  "/images/centres/vlsi.webp": {
+   "sha1": "3504ad89aa3a901c3a7b5dae05e843f6518e6867",
+   "size": 21990
+  },
+  "/images/centres/wireless.webp": {
+   "sha1": "5e45aeef6293e088e369da19acc081101edc2daf",
+   "size": 19924
+  },
+  "/images/events/event-hr-conclave.webp": {
+   "sha1": "d9ce7e04db168f00727421c233551e5ca5650947",
+   "size": 21662
+  },
+  "/images/events/event-job-fair.webp": {
+   "sha1": "b3dbd8c0868b6946ae7050f2b5414b8485ebdc96",
+   "size": 15638
+  },
+  "/images/events/event-robotics-day.webp": {
+   "sha1": "aea9c8f898958d1aad0bf0e34ba321de47234b8d",
+   "size": 19484
+  },
+  "/images/events/event-tech-fest.webp": {
+   "sha1": "a129ddfa3a8fc8068b00225e01fe7e6ad3e044ae",
+   "size": 17302
+  },
+  "/images/hero/eit-campus-afternoon.webp": {
+   "sha1": "e50412742d017b31c7bc0a56164fa8298f89509c",
+   "size": 23310
+  },
+  "/images/hero/eit-campus-evening.webp": {
+   "sha1": "35e74d8191420c454b702ed44c8e00dbe45530af",
+   "size": 27814
+  },
+  "/images/hero/eit-campus-morning.webp": {
+   "sha1": "22e36e14e5dea729bde957b343f95ecc4aa45a33",
+   "size": 24504
+  },
+  "/images/hero/eit-campus-night.webp": {
+   "sha1": "3bb732b9aa88b7de7d7aca266ba390adf6ae1b71",
+   "size": 27024
+  },
+  "/images/placements/placement-gallery-1.webp": {
+   "sha1": "741bcd295947e5612752d8a153d53e2e1ea40347",
+   "size": 3466
+  },
+  "/images/placements/placement-gallery-2.webp": {
+   "sha1": "ee5beec2c163f3528ba52dad89faad8d0229f5ae",
+   "size": 3212
+  },
+  "/images/placements/placement-gallery-3.webp": {
+   "sha1": "a4b211a115f02a92ad5f9696070f3704df37c167",
+   "size": 3494
+  },
+  "/images/placements/placement-gallery-4.webp": {
+   "sha1": "8a4e0f95fd794ffeead53d0297998d28a028bf7a",
+   "size": 3388
+  },
+  "/images/placements/placement-gallery-5.webp": {
+   "sha1": "6d87878c1d81a754917d9038f1062dc51dd79631",
+   "size": 3470
+  },
+  "/images/placements/placement-gallery-6.webp": {
+   "sha1": "8ba1157d972128ebcc237adb9b49d6ef48ea0f93",
+   "size": 3434
+  },
+  "/images/placements/placement-gallery-7.webp": {
+   "sha1": "996a466efa7d3d3d359d972972627a04f083a2af",
+   "size": 3446
+  },
+  "/images/placements/placement-gallery-8.webp": {
+   "sha1": "d0aaf8a98d9b7892d76cdf16d2edd8034f597549",
+   "size": 4036
+  },
+  "/images/programs/bba-program.webp": {
+   "sha1": "2188ec1929c79770a2448a8d91cec7202dc190e4",
+   "size": 18104
+  },
+  "/images/programs/bca-program.webp": {
+   "sha1": "f58bc40d6940704d89e596814abdfc9267fa700b",
+   "size": 15046
+  },
+  "/images/programs/btech-program.webp": {
+   "sha1": "a129ddfa3a8fc8068b00225e01fe7e6ad3e044ae",
+   "size": 17302
+  },
+  "/images/programs/mba-program.webp": {
+   "sha1": "53517f9ed41756692411a42d6de776b8992b18ac",
+   "size": 18534
+  },
+  "/images/programs/mca-program.webp": {
+   "sha1": "b7087fbff10a19d3bdb10d5118f56fee6bd05dd9",
+   "size": 14626
+  },
+  "/images/programs/mtech-program.webp": {
+   "sha1": "db5b42b04162565e9eef12bb1c0933886ee791aa",
+   "size": 15280
+  }
+ },
+ "code": {
+  "src/data/about/approvals.ts": {
+   "sha1": "7dbca885e3815089e946134bd513b8972ea8ee59"
+  },
+  "src/data/about/committees.ts": {
+   "sha1": "c0ec253a4db50436a30a6294a1acc8e8d1067214"
+  },
+  "src/data/about/disclosure.ts": {
+   "sha1": "cee08a2a6ef12878a5523fdd10400bcadecaa909"
+  },
+  "src/data/about/governance.ts": {
+   "sha1": "57948ca934e722e12859bb7a4a87ff59c53ab97a"
+  },
+  "src/data/about/history.ts": {
+   "sha1": "7aac6f91e738763b5274d69c4d8d7c2178cb6dcd"
+  },
+  "src/data/about/messages.ts": {
+   "sha1": "8103ae78e7526f22f94b0afb6adc6e7346218cbc"
+  },
+  "src/data/about/vision-mission.ts": {
+   "sha1": "ae72ee61be29b54dc1d404e68440200fd6214246"
+  },
+  "src/data/about/why-eit.ts": {
+   "sha1": "f64dad5e48e7f7a94edc02ccd50771e5f57b81be"
+  },
+  "src/data/academics/calendar.ts": {
+   "sha1": "5a30c2df383b8ca2577c1914d6b13c657bddbce2"
+  },
+  "src/data/academics/circulars.ts": {
+   "sha1": "8fbd3d0ebab200069a54e8b630640e78b3fcdd38"
+  },
+  "src/data/admissions/checklist.ts": {
+   "sha1": "443e0068afaff275851a008ce4b2434fabd8c0ff"
+  },
+  "src/data/admissions/entranceExams.ts": {
+   "sha1": "a5dc495eb68c7313195493b06a8aa7f1552d3622"
+  },
+  "src/data/admissions/fees.ts": {
+   "sha1": "f8a8cc9e2869b53814a4c74f608fabd40e788496"
+  },
+  "src/data/admissions/policies.ts": {
+   "sha1": "e02e9b170e52aa84ed3ad924d31937c4deab2d0b"
+  },
+  "src/data/admissions/procedure.ts": {
+   "sha1": "c2cbbc17d0ed19581dcc92977731292ff2777ec2"
+  },
+  "src/data/admissions/scholarships.ts": {
+   "sha1": "6bc50a03411f6fc5409e1418a18b5308da2f8068"
+  },
+  "src/data/campus/antiRagging.ts": {
+   "sha1": "97b2e5d087c0a6e4426b10d7af8f60aedcb6d476"
+  },
+  "src/data/campus/facilities.ts": {
+   "sha1": "28a363bb1f2cd4426a94b2770939c53a01f0884f"
+  },
+  "src/data/campus/galleries.ts": {
+   "sha1": "f1f77e21a78e8201cb3f296c7f0e826ef1f3758c"
+  },
+  "src/data/campus/library.ts": {
+   "sha1": "c11557a3355b85829c2f19bf48da001bfe3fb576"
+  },
+  "src/data/campus/locations.ts": {
+   "sha1": "cdfdc84067ebad7061bdfc541d06d9b682d65319"
+  },
+  "src/data/careers/openings.ts": {
+   "sha1": "6c3e79289347934d89689a7899b7503d50e539b1"
+  },
+  "src/data/celebrities/celebrities.ts": {
+   "sha1": "d05efda93154e55b450f56dc2d794fb8a2713a7d"
+  },
+  "src/data/centres/centres.ts": {
+   "sha1": "564b511234f48178daba4bd9a930d7d1f407160e"
+  },
+  "src/data/clubs/activities.ts": {
+   "sha1": "8cfd0e4d4a9dc500d137c3c55bcf7a8d48f0eedb"
+  },
+  "src/data/clubs/clubs.ts": {
+   "sha1": "624a28f0140f70ed6272ec560f888b0f15e22daf"
+  },
+  "src/data/clubs/societies.ts": {
+   "sha1": "b8434bd2cb7b376785b443ceaf2bbba2b595621d"
+  },
+  "src/data/data.js": {
+   "sha1": "40bce0e077d63645b05173305ab2bc40cf098783"
+  },
+  "src/data/departments/content.ts": {
+   "sha1": "5da17f1d72ea781226aef3089fbce29728d846d7"
+  },
+  "src/data/departments/departments.ts": {
+   "sha1": "1e115652b59943dbc030e56835e7c3607659c0ea"
+  },
+  "src/data/departments/hod-messages.ts": {
+   "sha1": "09641259cbff937dc32e774a2e921716a8ba5690"
+  },
+  "src/data/events/announcements.ts": {
+   "sha1": "77e617d784917ba98b7855e2f5d39ff1df981d91"
+  },
+  "src/data/events/events.ts": {
+   "sha1": "7194c3e752d1ca0cd40a7d7c1c296c46ca387ed2"
+  },
+  "src/data/home/about.ts": {
+   "sha1": "cebf87082aa8dd4b02dd4ea2492128515a7cce9b"
+  },
+  "src/data/home/admissions.ts": {
+   "sha1": "be611c5e5885864e06a8e71d678ddad3ac9890d7"
+  },
+  "src/data/home/campusLife.ts": {
+   "sha1": "106118727100932279f25bd02afa4906f4b3bee3"
+  },
+  "src/data/home/celebrities.ts": {
+   "sha1": "b62fcadb184920061f0c6c2f3a0f73ca4e60dec4"
+  },
+  "src/data/home/centres.ts": {
+   "sha1": "bb3b46116a3a8ec13c029a4d6459cf3e2dabd7bb"
+  },
+  "src/data/home/clubs.ts": {
+   "sha1": "30ac9ef939bdd186bee39cd812c85825c626259b"
+  },
+  "src/data/home/events.ts": {
+   "sha1": "f279e9113aeccb0d1e729ac7785915fcffa7345d"
+  },
+  "src/data/home/hero.ts": {
+   "sha1": "2e95749d3f0634ad36df7e5615873a2a95cf4481"
+  },
+  "src/data/home/placements.ts": {
+   "sha1": "fdaadcad32f2547dd8259cdd28577f5cc1d808c0"
+  },
+  "src/data/home/podcasts.ts": {
+   "sha1": "9badad1f005afaa78890c1293a371413db222993"
+  },
+  "src/data/home/programs.ts": {
+   "sha1": "32b0cdea75bf69906824a007582c057dd55fbc0e"
+  },
+  "src/data/home/stories.ts": {
+   "sha1": "991f1054d878d0374bc4fa11983704e068405638"
+  },
+  "src/data/home/studentWork.ts": {
+   "sha1": "c2508264d9e181916dbbb54e081701f21c7392d2"
+  },
+  "src/data/home/whyEit.ts": {
+   "sha1": "e66fde4a53be4ccd2544ec721da2e6fef6515dd1"
+  },
+  "src/data/legacy/redirects.ts": {
+   "sha1": "ee3be418d00ca84562a64186fe8da8f49b560a0d"
+  },
+  "src/data/legacy/sitemap.ts": {
+   "sha1": "4bf162e3d849f802d074f4ec07ee7233b21d292f"
+  },
+  "src/data/placements/achievements.ts": {
+   "sha1": "5542bd84a35eb644173ed3497212104b55a0a11f"
+  },
+  "src/data/placements/activities.ts": {
+   "sha1": "0a79896677d172d426980222230ff6d0278877b6"
+  },
+  "src/data/placements/gallery.ts": {
+   "sha1": "021afd6d6c29312200fb2d4bd5a4673e86deb3ed"
+  },
+  "src/data/placements/mous.ts": {
+   "sha1": "c965a35dd1beebfca0dbf8ba9da0533ca73d20e4"
+  },
+  "src/data/placements/policy.ts": {
+   "sha1": "dc75fee78e07c63521566de03715e837f94d7b2f"
+  },
+  "src/data/placements/process.ts": {
+   "sha1": "be66a51403b7f39a564a817c19742bf90b107669"
+  },
+  "src/data/placements/recruiters.ts": {
+   "sha1": "dac4c9a9b5193d8ad5b6cf256e124fdcb6ab1977"
+  },
+  "src/data/placements/statistics.ts": {
+   "sha1": "2c3076d1ce6846139d0e2baf27c212301eac1c2c"
+  },
+  "src/data/placements/successStories.ts": {
+   "sha1": "bd801583cd25b010db51d30ad78f419563092331"
+  },
+  "src/data/placements/testimonials.ts": {
+   "sha1": "0378e66ad732855ef594465c17e033cd0c799d20"
+  },
+  "src/data/podcasts/episodes.ts": {
+   "sha1": "ba64abd49293d1d996376ee0c700515c6780b7fe"
+  },
+  "src/data/podcasts/speakers.ts": {
+   "sha1": "df5feeb975f0e13cc8bce6270c50014eca35fcbc"
+  },
+  "src/data/programs/bba.ts": {
+   "sha1": "840e239f96c9e025f0038be3d780489068df18c6"
+  },
+  "src/data/programs/bca.ts": {
+   "sha1": "b6eb00396a35a0c7413331c71a2068424f8bfef8"
+  },
+  "src/data/programs/btech.ts": {
+   "sha1": "8067f42de0dcdaca2325c94837d16ab9e8b9188b"
+  },
+  "src/data/programs/mba.ts": {
+   "sha1": "814208856fccb3e498f41a7e619ff5b4a2f11f9a"
+  },
+  "src/data/programs/mca.ts": {
+   "sha1": "698e4e3b63cadffebbc3d57e3be28033917c3698"
+  },
+  "src/data/programs/mtech.ts": {
+   "sha1": "bb8f16c89827b1ec7309b5c33397af022a1b2788"
+  },
+  "src/data/programs/programs.ts": {
+   "sha1": "85e059c3657e33694c4e9d60e29ff9a5d5819942"
+  },
+  "src/data/research/cells.ts": {
+   "sha1": "1dd354814dbe045f03751f28bea578aabe5dbdda"
+  },
+  "src/data/research/committee.ts": {
+   "sha1": "f9ad931eeedad78608dce3157d5d7b5748fb8512"
+  },
+  "src/data/research/fdp.ts": {
+   "sha1": "c9d69a401bc09674ffdee796080f225e08208e5a"
+  },
+  "src/data/research/mous.ts": {
+   "sha1": "1bc2c68c5d12edf71bc229637b5e6dffc9bddeb1"
+  },
+  "src/data/research/patents.ts": {
+   "sha1": "3a4deed0cd6a7f9fbe5352a2bf50edd53dfcbb57"
+  },
+  "src/data/research/publications.ts": {
+   "sha1": "3f496472b35dbb6aa12d07ea610ac26b76faa0ce"
+  },
+  "src/data/samples/index.ts": {
+   "sha1": "d09ee49ffa48ac20c8fbf2450db7518b2f2f5183"
+  },
+  "src/data/site/documents.ts": {
+   "sha1": "581530dfc734061b4cb8f2c78d1263279cbb332d"
+  },
+  "src/data/site/footer.ts": {
+   "sha1": "749bfd5a50e313755613adf11e3da2fc40cc828f"
+  },
+  "src/data/site/navigation.ts": {
+   "sha1": "e919d5c619ebf8b052119abef60eee9de2c5adc5"
+  },
+  "src/data/site/routes.ts": {
+   "sha1": "81e5d4aa2a7d6c371440bd2ef51213eeefe723d1"
+  },
+  "src/data/site/site.ts": {
+   "sha1": "9f58749c89587777444379e22cc5f756dd53525e"
+  },
+  "src/data/site/social.ts": {
+   "sha1": "85448d5fb11de3d9e317955f90493ac5233deb3b"
+  },
+  "src/data/students/achievements.ts": {
+   "sha1": "8340a476f238fddafb5233efa79122185a03e7a6"
+  },
+  "src/data/students/projects.ts": {
+   "sha1": "ec99f0e0247b4de6af0926eede162dbd5ee95a37"
+  },
+  "src/data/students/testimonials.ts": {
+   "sha1": "57176449615c7875001369faf6e7592fee2d4a78"
+  },
+  "src/data/team/team.ts": {
+   "sha1": "8e4b386628355a8d33552d09bcf3a27f177f2863"
+  },
+  "src/data/training/training.ts": {
+   "sha1": "9364f34d0b02d7ad2feb664604bef7bc203c671f"
+  },
+  "src/app/icon.svg": {
+   "sha1": "6e8446615e311cba1cd23eab45750acc5ca94aa0"
+  },
+  "src/app/apple-icon.tsx": {
+   "sha1": "91773eb07b613fd5ff106b174ab048f8529e89c9"
+  },
+  "src/app/manifest.ts": {
+   "sha1": "f2257c17e78ac83e661ebea9a2616f1a21989165"
+  }
+ },
+ "sections": {
+  "about.whyEit": {
+   "hash": "e514f61babdc2940af161de37ce49139e82e7d7a",
+   "items": {
+    "why-1": "18d8b3fe91e2c5ed86194a807923d4dc1e130404",
+    "why-2": "be37890398df8f7a79d78ca20769d41c4e9b6fed",
+    "why-3": "9ac1e13fffdaf4ba27c552e38bdbbb2994dbb434",
+    "why-4": "8bb73696db2581e1c36daf4a1aa76c144beefa49",
+    "why-5": "b20fb67fb4851a7e4469daef938f0f1c1c15cf17",
+    "why-6": "2bed75fa5c41a1e91c7e4e0e2b68c3f5d7b4e460",
+    "why-7": "a8825f15b932e787a70a1bcc40eb7be1f120a994",
+    "why-8": "0a342a923f82ec36385fcaf6f0884771ac99391d",
+    "why-9": "42bf5590a4eb9290a648e08919d47b2d91a12806",
+    "why-10": "28e86a6d9bf64f6c8c015efbef2d2324b2d40ee6",
+    "why-11": "7f685aca2d964132be69abb37592b23004a10fe0",
+    "why-12": "b260abcd262a8dc1dfa8f60e62a9caf126b1b862",
+    "why-13": "bc716a8e0874bc18fb7d9c80b80e0963610c348c",
+    "why-14": "44a744be4bedf9b8cdf15f1b9550082ab893f57b",
+    "why-15": "345aade5c781cc3d872b99d2809bbbe5ad06db54",
+    "why-16": "7810661e32a8abe8cd07650097148417ff72b524",
+    "why-17": "b554a8e1b23ce561284f4c342dde78441b1e2442",
+    "why-18": "c28539ddb678a4072c7767c4b5c7702b42f2f108",
+    "why-19": "314d6d1654ceee5f68f31122d31a871723ee53e6",
+    "why-20": "e029fb5ec09aa93083e7fa02275bdfa92fea6061",
+    "why-21": "ff0be3e1d40eb923f70eeb83c70b4b6d56d4830c",
+    "why-22": "0946e336bb749947dc5c4a0667cc168faf93ebce",
+    "why-23": "ca6b663de1ba78c34293afd98216eb014f0839ea",
+    "why-24": "3ebe19e3c3679c868f345d749cdef3ea1c0922b3"
+   }
+  },
+  "about.visionMission": {
+   "hash": "0b323920d4cb0af60ea71cd9c7078921ebd18fee",
+   "items": {}
+  },
+  "about.history": {
+   "hash": "31cb46d48c6ba0e16bb83c6be12291b45318da24",
+   "items": {
+    "h-2007": "0f53e1ef006e1801389b02bc59e6b8ee94bb7c9a",
+    "h-2009": "8f59c9f541f9c3df9c452fc042b3ba78972afb37",
+    "h-2012": "85ad9c1cb276e4f446639670c323be003ee3fcec",
+    "h-2015": "f8ebf2f45b7382f32a26aee4c4c4a3deff0cb110",
+    "h-2018": "5c6601216d54a546d6cc8d36f224cc119b91e095",
+    "h-2021": "ec81c010d296cd7ed7541b43f54e623d0b974c36",
+    "h-2024": "43fbf5426e2e178c7f9dc0a1b9f79308d85a30ee",
+    "h-2026": "e1bdc7e2fc8558ecacd00dd7d831b6a3aee23477"
+   }
+  },
+  "about.governingBody": {
+   "hash": "061d98a7e1695c1b373060531ad9fbf0c453aaba",
+   "items": {
+    "gb-1": "921da2f7a6423d93ae2c86e312bf25941c0c70d9",
+    "gb-2": "571d7552330f6c072fb1867c71847b24121a6ef8",
+    "gb-3": "63cc5a24aaceecab9c719e3602e7e8035004964c",
+    "gb-4": "7ca3f75c6d897849ab99b0e039593478aae6d9b2",
+    "gb-5": "3d59774328c9eaeb22af652d89dadb37982c07e2"
+   }
+  },
+  "about.approvals": {
+   "hash": "750d6692138cfb8783b4ac179391fb42f90925ec",
+   "items": {
+    "ap-1": "fca5630a7dc35c6efe81be1f3237aba184ba7c56",
+    "ap-2": "7a485f5e3fca64efa5e744f9ca0a4200d7b73557",
+    "ap-3": "340efeaabeb0e4b9e01e533202cd0da37635c6b3",
+    "ap-4": "59bb86c31561a5f41188b178917521dd7f60520b"
+   }
+  },
+  "about.leadershipMessages": {
+   "hash": "def417ddb04db1b6a27d646924bca2635754b90e",
+   "items": {
+    "chairman": "6f97858f0a3a5f92e23ca7a2620cee64472bf7af",
+    "director": "c45ba773d7bd590ee826c3ab6cd4721d577db9a2"
+   }
+  },
+  "about.mandatoryDisclosure": {
+   "hash": "78a6341eaaa6370eacd80c68871f66280ff9a6ea",
+   "items": {
+    "md-1": "1040e52cb488e61bc6c2c862608d637dc89bb067",
+    "md-2": "68e5c8105f3cc78ec83358a5d6947b926ad9f92c",
+    "md-3": "703cfbb6cc8f0346c29c8e7c03bb04d889bca317",
+    "md-4": "3216bad48ba6a0cffcd351cd6a0ccc552766047a",
+    "md-5": "dc2ca290f436d3164d5f116fa2314d6f753a93e1",
+    "md-6": "6d52d3c5f1cc38feaf76f7822355fed3968b3879",
+    "md-7": "b501f6a6baa488d6887fa2a28d49f1fcacc1a335",
+    "md-8": "e853fde7a570ab2fa3dc483593830c50c6615e54"
+   }
+  },
+  "about.committees": {
+   "hash": "8a522fb3cc234e22254360424c8b0f8a8da8209e",
+   "items": {
+    "iqac": "fb84ad69d930b262844e364b67eec42ed1bd98fe",
+    "grievance-redressal": "20cae7e23c50ce1f1f574a3043a2bf22f1493b09",
+    "internal-committee-women-cell": "b00ab568023ecfcee591f37445e6e291df1e2da0",
+    "sc-st-cell": "5c4e9c99a4ba232e4a2b712f067ea9df1438aeea",
+    "nba-naac": "37d54faf7864c9615e139474000fecf3302541a6",
+    "anti-ragging": "6f812224579e1700f575460bb043f63b076319ee"
+   }
+  },
+  "academics.calendars": {
+   "hash": "04aa08dc9a4a2a4883e6a8796bf94a4279f86527",
+   "items": {
+    "cal-1": "38db8201e2eb0c7b8efd36ce68ffff880ec618ab",
+    "cal-2": "a35a7adadd011b5645223e307730c126d0972ce3",
+    "cal-3": "62e262d5d01b0d7b46191b658907310ee8a06b10"
+   }
+  },
+  "academics.circulars": {
+   "hash": "aa6eebcce8473549dff8533120a2b6ff8facbeb3",
+   "items": {
+    "circ-1": "eacd167de87c27ef010d3c491baf02e8e59e8b9a",
+    "circ-2": "5da62d7e1c155a22e7a1537a31b612b22725e901",
+    "circ-3": "a7ca8fe0c88d58ebe0145f1daa10805f8c4f9789",
+    "circ-4": "6b51972285073cc4b2d806aa7a142b0b482e2ff2",
+    "circ-5": "982d73b420e2fed65a4b6c68a71635c77b14fae1",
+    "circ-6": "d7db1961877430313f1c05ffa2a0aa9aeddb0164"
+   }
+  },
+  "admissions.procedure": {
+   "hash": "d943ad91483d22d75adf862dda9e3fa2d6094e31",
+   "items": {
+    "adm-1": "dbc309cdc88ca3b976f4dede66ab959057a1d43a",
+    "adm-2": "280d48eeb396f595459ef33d401bdddfd5b9f693",
+    "adm-3": "15f24c99a4bd02e89329b8bd08130d645f99f843",
+    "adm-4": "6d32b16096c3f372620712fbf216232c476ef424"
+   }
+  },
+  "admissions.checklist": {
+   "hash": "3a8cdac33db0f63bb83ecba6f2e628e400313a85",
+   "items": {
+    "chk-1": "75a6db02fa4e19c9323d6b244dfe831757ddcac7",
+    "chk-2": "da68251811fcbed6f2558a639fdfc4540058d841",
+    "chk-3": "5d3d2c255c1f6692ae886686186b2ee7d0bdee66",
+    "chk-4": "6273bae42b9dd96add6e244b6a04c14db031b0f0",
+    "chk-5": "6a5ccf62677fc6d59a173b14440b368dcb84bb46",
+    "chk-6": "155162da9efbc27c8880c29553013fac11496e75",
+    "chk-7": "e545ac90e3c191e94a2b7a57e89b4ae38e7e1180"
+   }
+  },
+  "admissions.entranceExams": {
+   "hash": "91eb4863c9cf1825c8650b23129bae788417f592",
+   "items": {
+    "ex-1": "824adcb8831b184e1b293c2a487dd443a7d39548",
+    "ex-2": "6b29454795bc35b0116ac066c0855760cdf99f00",
+    "ex-3": "4ba8d6c8dc108786eea64b309c064b428f765f72",
+    "ex-4": "cad4808b4a4beccdd4e7ca2abdd3ad3e108a30fb"
+   }
+  },
+  "admissions.fees": {
+   "hash": "f2207f9c3a76c54b99e3f465875ed4563c384592",
+   "items": {
+    "fee-btech": "2786aabf28ddd73ce532f985e8b7e85a556a7c25",
+    "fee-bca": "a8a86fc41e329bfe509e59918d2853a0b92fb096",
+    "fee-mba": "f860da3e593188f0e57da77c7113da9b905dd1cd"
+   }
+  },
+  "admissions.policies": {
+   "hash": "b576341e782977ecdbb8c1b0b900c327f42aa956",
+   "items": {
+    "refund-policy": "2afdb3c65f0af3e592ecc66da2ddff756c36dfa7",
+    "fee-reimbursement": "1c39c391c29b5366cfe4ccb1231a99ebb0273c87"
+   }
+  },
+  "admissions.scholarships": {
+   "hash": "98fa29c1aca62416f9c6cd71f15c30de71532ed6",
+   "items": {
+    "sch-1": "fb2ba604299da0cec23b943a83d05149675a2ebb",
+    "sch-2": "86cd310a2201dc4fc3110ae9450c94dad6d0a444",
+    "sch-3": "ee4931949a8dfffc004156c098a18a4dccdf1f28"
+   }
+  },
+  "campus.facilities": {
+   "hash": "124f196bff58b0cd8978d534ac38e92f4b6c3624",
+   "items": {
+    "fac-1": "46abc6d105e3657926857b24c9cd3ee570c18bde",
+    "fac-2": "d12359c88d32b0e37ca9ff7398d0fae86407f58a",
+    "fac-3": "765028e27d36d3fcd69bcfa19ade9cd7157bfc55",
+    "fac-4": "31bf3fd9d755116bc8552ffd706e463ccff22f79",
+    "fac-5": "4194f15f842827518e7419e1046e090ca6b5e963",
+    "fac-6": "cedca09defd14ea041db1d115e4dfacb81bbb475",
+    "fac-7": "b55a03917b25c409f644f001f99888fedf462c93",
+    "fac-8": "17bceb6046d5919c9fa59d5190b5c02b709e3426"
+   }
+  },
+  "campus.locations": {
+   "hash": "6e97add11db3e8cfdc05bb439a45807093da29c5",
+   "items": {
+    "loc-1": "ef8c16806e9f77c605efc614aad9f5c25a0dde82",
+    "loc-2": "fc5139ac4422c27594b75c64bca92cdda16ce72f",
+    "loc-3": "32e2a76a635a65cdb718129106ba7531a9bff77b",
+    "loc-4": "f7aec67e07ddf48d381cd6042148b9666d86c10b",
+    "loc-5": "f657590498f8680a65c507f25959e77ef205d599",
+    "loc-6": "8c1811207700ddc1d023f092563dfd50e30e3f0b"
+   }
+  },
+  "campus.galleries": {
+   "hash": "cf3794746797b2425052550ed124a884d11df141",
+   "items": {
+    "gal-fest": "779c34038a31c57cece003cddb007a18976ba449",
+    "gal-convocation": "5dee498ba775b889a4a209148b3163953e39226a",
+    "gal-sports": "72d56cb17790469de52c0786a58ee503c99aec43"
+   }
+  },
+  "campus.library": {
+   "hash": "446414f4c3a9a28eaf2aab3b22738dd4b01ad89b",
+   "items": {
+    "lib-1": "895967d0778ddc0fd8b095e25a175a435e04ca12",
+    "lib-2": "0aa28005eb3bf155599d0a801fd6bd0b516b802b",
+    "lib-3": "2cbb035d884edbeca810eb26387dd057cdc45f71",
+    "lib-4": "ad71d720c3ca01c463216b029ff375edc6cc1dd5"
+   }
+  },
+  "campus.antiRagging": {
+   "hash": "7c9263943848a78785328b359acc328d75270673",
+   "items": {
+    "#0": "3db92c9f2f7f7da7810675d4fef415d821909c02",
+    "#1": "53523cc2cb7bf6baa1214c19ce49140c3a6444d4",
+    "#2": "87c28b17bc3573462a028cad4f3c7a72423b89de",
+    "#3": "41b597d33e5d5154f8be8423efbada84b864d460"
+   }
+  },
+  "careers.openings": {
+   "hash": "f494fd455df537aa84c48b1735ab74598775dbcf",
+   "items": {
+    "job-1": "8f9dbee4b4811999d9d95617ddfed1e1a8e088ea",
+    "job-2": "e726333c2785cfcab4c13a3f1ba01136ad6614b2",
+    "job-3": "410c110d19e29fffdb7029ef874ba4509eca89ce",
+    "job-4": "1e472594f83de2e959a2cf30eb4c6fe4e5d5aab6"
+   }
+  },
+  "celebrities.celebrities": {
+   "hash": "64664bdc197d5d2dda726039d696bdf340e6f727",
+   "items": {
+    "celeb-1": "da804b0d887559d72369c7899e18417abc3df986",
+    "celeb-2": "bdfcc22d882c6714a6828b15e05bbb7612fd4062",
+    "celeb-3": "bf55c8b7277c8ed7ccf6184cdf800b218cddff47",
+    "celeb-4": "cb34f11278b633394eb877d92fd460395c374f6b",
+    "celeb-5": "ddffda5f375bbcc7f31fad2d2d943b562ef81e63",
+    "celeb-6": "d2366adaa7a7f2fbeed1553f752763ec31378b3a"
+   }
+  },
+  "centres.centres": {
+   "hash": "14a915a3611d8e125fb50155a2abf6a65e3690bb",
+   "items": {
+    "lab-nvidia": "d55063c2e26668e5ce82187e0f3edb2325627d0c",
+    "lab-orangewood": "626a9d907da8ee77cfe2b2eb3c002cbb61c346be",
+    "lab-pearson": "29165673f4b7e1be846657c614a06dbc6a3d7af2",
+    "lab-kpmg": "eb28ed197c1eadeefe7335b3636624384ef85a3d",
+    "lab-apple": "f71be7d717bb6c83089788acd1206f2f56c633e0",
+    "lab-cisco": "20de67b0e7084e9e14f7282840c48fc634d7b4e0",
+    "lab-google": "1d4cb66c97f8e4d5b0599ee556d42b3243464b14",
+    "lab-ibm": "63595548a16683b0691fa19af292193b027288e4",
+    "lab-oracle": "76fdf8c11cafd0317b8e29bb14e6b3ce44ed5a58",
+    "lab-nasscom": "d6a680b8d6cc211c90d17521b929bf031d44e3fe",
+    "lab-amazon": "120e10985cb13bbe8cff2340632370320cbc8626",
+    "centre-iot": "01638baae1cbbd3624e7ee9dbdbd35ae0d569678",
+    "centre-innovation": "7491f9ddc94115508de2c163b5e3a1c2dbb4fd1b",
+    "centre-design": "ecbc7a7e22a990decaf584a047f2d5e664b3ed99",
+    "centre-vlsi": "1df7e7b37a8fa52ce1de1104a586d12d4c2b4491",
+    "centre-sensors": "a4a8f5e70b5cdfa7ccc2a4ae59f6903c31962f44",
+    "centre-wireless": "08f2b077285f3d4aeb8261fef6b141865f3f6be8",
+    "centre-smart-energy": "f0c56ea70dccd38ed9dfc88950d3dd5396806dd7",
+    "centre-drones": "b16dc4ef9bcb73e8b9e2814d3988a7ba71fb8a75",
+    "centre-mechatronics": "3d905cb27c049bcc6006c1de72058158c7c315c9",
+    "centre-forensics": "e9d7b6381d1af801989e982f461427452dbceab7",
+    "centre-blockchain": "e1339d1b4a795933ed7cdd4cdd530ae559741f5e",
+    "centre-cad-cam": "9dd08b3dc4ee62eeb36956333787053c85299972",
+    "centre-structures": "6069fa8aa4f75e983c88218965bd5b2963c4ae3c",
+    "centre-surveying": "eb72af68085dd8ff81c12522e5057a12affa8576",
+    "centre-thermal": "738140b319892d5849eb22263df46afdcf17b022",
+    "centre-startup": "9095e68532329c5434524c0c856ee567699a8ff6"
+   }
+  },
+  "clubs.clubs": {
+   "hash": "3d8c9c0be11b1fb67a05692b5247c5c91c26e288",
+   "items": {
+    "club-1": "1a3367595e96f536f9fc0d64b0b1914ba9ef8a4a",
+    "club-2": "dc507b12ab8bb0f569303f45bdc1d4cd4abcbbb3",
+    "club-3": "f0c2dc58fe3fe8f57ad3f03af28cbb594c053347",
+    "club-4": "74876efecebb201a676f1d756621c08fc71edc35",
+    "club-5": "7a0426c41d4e48e566f50e1ad29e0b169be60648",
+    "club-6": "437251aadca8c327077833cd2970d88109b91a87",
+    "club-7": "0107f085bc654b8ee2cd18259bd16fb9d09d8e39",
+    "club-8": "d24966a301bcd3c3fb72bee97c78aa8532fe9455",
+    "club-9": "00b50e07b9f45c5835e37868511eba30bd126ba3",
+    "club-10": "2dce04e93c6c6c8f61686bd32d7c1d205668291a"
+   }
+  },
+  "clubs.societies": {
+   "hash": "2d884d7e1661e6fb1b42d9496331a655855907bf",
+   "items": {
+    "society-ieee": "08eddd07a334713fe576852ed83f36bf5fb911fb",
+    "society-csi": "7be1f5b81d409e4fa512330d831a975e5e690485",
+    "society-iste": "8f935d4acfa6a4de72efc1e39a658698088bf43a",
+    "society-asme": "4ad881c50957323066c625a5a8295a7799f1f976"
+   }
+  },
+  "clubs.activities": {
+   "hash": "ddf589174a228ab9bbca74c89b43e7d69e0ae878",
+   "items": {
+    "activity-1": "d90a631d9335b698db8a3bbf5f237a888762bec8",
+    "activity-2": "cec01df9db9332d6cf7bd327a7ee6e3cb8dc3443",
+    "activity-3": "2e33f588b495f244d203d60a62a45bc428255f88",
+    "activity-4": "845397819b1acdde8de784aaf68e4670a5be0577"
+   }
+  },
+  "departments.content": {
+   "hash": "924dc6abc01051e8ac4b7450e81f42147a5197ab",
+   "items": {}
+  },
+  "departments.messages": {
+   "hash": "d7a5706699ac554bd0b52801748232ae7203636d",
+   "items": {
+    "hod-computer-science-engineering": "85068d6989e2fe8fd9e719715b08f45d57106684",
+    "hod-dca": "eafd8162bd6503baedeef5ad7c18e3acd0dcf5e9",
+    "hod-has": "921356b005ba1e82a0e38986663706f6d6b82866",
+    "hod-dms": "dc1bce994197e79e8165d769be3c328b16e72a87",
+    "hod-mechanical-engineering": "1f7e7dd8d538a2193402321d66b280bdc4f7e1e3",
+    "hod-electronics-communication-engineering": "ce1ea88c837871f012c87e06b895ae0a95e2097b",
+    "hod-civil-engineering": "b5cb002b435e29a049b22ea143725337e6db0cd4"
+   }
+  },
+  "events.events": {
+   "hash": "4930756319c5ad751b673d33d09541e66b5a53ab",
+   "items": {
+    "event-tech-fest": "7267c2c31b4a4c3ef8006228d58a4aa36c4cc8a2",
+    "event-hr-conclave": "798a6579076f9cde9cb893d429c8ce575be97348",
+    "event-job-fair": "b4cfd56bfc7157fc55f048a79d0278895d9756b0",
+    "event-alumni-meet": "cdbac8af1bd9801501d263a2acc785e7d1ca3188",
+    "event-robotics-day": "4cff0ee25667d3a835a5a7e0d0d869fe2606e7ed",
+    "event-freshers": "efc2dda7e0f537c9eb123acce01ebfd8175edef1",
+    "event-ipr-workshop": "16488e173432b35e62392b65d7048146b1cd9195"
+   }
+  },
+  "events.announcements": {
+   "hash": "fe6c1e7ca4fb4647ae06d760881a039e3bf8200d",
+   "items": {
+    "notice-1": "b6e2ffbb2d9e2ba8215613f2ecc09f25d43e359a",
+    "notice-2": "dda59b89791fbab6791247e31002444cac3ad152",
+    "notice-3": "26adf159fe7aa0e8cc2937d20c990de6cc24c0f9",
+    "notice-4": "9a66d5c6e02513a2c11fd260c0043a3ea334ff23",
+    "notice-5": "9cc262fdc1bf03628935046c6c0afc9daf55ad32",
+    "notice-6": "73844ef0ad3b9e5c8801f6d5c358186fc547398d"
+   }
+  },
+  "home.heroSlides": {
+   "hash": "5fcc9a4390203531559ab16743707169462c3a3d",
+   "items": {
+    "morning": "2c5299eea30f9c9128e715c3c253e8af88d800c2",
+    "afternoon": "27eb85f90b6836f85fc2a14bb96800611850656e",
+    "evening": "298ca2c53d90745dfd12fb175a2a0ac54250f635",
+    "night": "ae7902f62db7d2b55b84c323868c820a25cceaf5"
+   }
+  },
+  "home.about": {
+   "hash": "d29f51baa5c284cd61eea2f682003078dd8ff893",
+   "items": {}
+  },
+  "home.whyEitPoints": {
+   "hash": "c8c50ba27a672668834afb71e268c85081f9b809",
+   "items": {
+    "recognised": "b7baf07279b104001eb68d653829a139867fad0d",
+    "departments": "93f99d7525411b4a38716e76ac5f0fa65693e120",
+    "placements": "83e4f2f0fce86163e850e3318613725c8ab59de8",
+    "industry": "95b1584be91b8930f5a8c705e2e5b8aab2c6fbb5",
+    "innovation": "dc18e38d630f1ad42d9877f56e6e1ac88fc946d7",
+    "campus": "9d0e2800c1ad57552c4f698e52647789ab66c7d9"
+   }
+  },
+  "home.workflowSteps": {
+   "hash": "4b00d63cd678784fd247b5170238ff9d9e9cf41c",
+   "items": {
+    "1": "698156a615dde2ec5efb71224b6720d80dcc39e2",
+    "2": "b2d2de551525992e4c186c7e6df9d575b0c3f8ab",
+    "3": "2a53a9afd0e2c3fc5ff309f72f342ed49172d9e5",
+    "4": "9b48d063af239cff67f1d055d4c7f44817bb0eb1",
+    "5": "05af45b0bb13f2800717b80aaf4747cce39510b9",
+    "6": "de2db90784314d148cac30fbeea31bde95d54453"
+   }
+  },
+  "home.campusMoments": {
+   "hash": "d9dfe7442aaafae4eeba7d19662ab70fc6da0b62",
+   "items": {
+    "moment-1": "0a2c02e598098710811ca6cbadaef67f208196a9",
+    "moment-2": "d8057cc3f9c62ac1bb87b65af4a4d758b466c0a2",
+    "moment-3": "79f40477fac5fab09195d763e28e076875a98bd4",
+    "moment-4": "ecdd12f122fce6c73fea0df006d8b7ec3f2237e8",
+    "moment-5": "bad71f6fac987e0d0dd7b9c0ae52fb01627ead05",
+    "moment-6": "9ce7598aed626dcfa83485153f5dbbe675a1e425",
+    "moment-7": "143dec330f9fa4934de2c869f4041e075b0193a0",
+    "moment-8": "947a118a255e1a5d3efcd45d3f1fe162a9f00928"
+   }
+  },
+  "home.admissionsCta": {
+   "hash": "fa6fba2b42611723fd677eaf10df30e823a00258",
+   "items": {}
+  },
+  "placements.statistics": {
+   "hash": "38112b5fd973148c4361126086fbab7ffd3f9c2d",
+   "items": {
+    "stat-offers": "3e161befa73218dba0e14563fe4b758a89e66370",
+    "stat-recruiters": "e960e5e6a1fc12c00ac158f6ed834743e6cd22d6",
+    "stat-highest": "ee2629728c0f4a38c7376d8f807f0e3d9b295f33",
+    "stat-average": "4d54dda7ed23076d19eb4159e725e4233833274d"
+   }
+  },
+  "placements.recruiters": {
+   "hash": "6bd4669c591695a260bb93ea4eda079abc43e3f8",
+   "items": {
+    "recruiter-1": "0e8b52f460b9a25e4b1261b629db238c583186d6",
+    "recruiter-2": "b3bb61bbf2a85863aa6de133f72bb899cf488d9a",
+    "recruiter-3": "ef72a0f271f829fd2eec3eecc6b8d3c0ee803350",
+    "recruiter-4": "a2a93e4086ff2cbacb5292e42472ae6253a20d87",
+    "recruiter-5": "3da1f853479b1b38e6b8a762ebdad5962fba867a",
+    "recruiter-6": "3233655c873cac3b0f11afc0e60551636fad3d79",
+    "recruiter-7": "85284b51cce15398fb06e920238a8f4fcdd30781",
+    "recruiter-8": "80c29d2b9454e1566bb38d45ea2c6e369434d3f7",
+    "recruiter-9": "a5a5407dd33126306194d89afd7eca3ef2aa18d7",
+    "recruiter-10": "ce06c4143dfe4ee206a1eb3502be8eab8eb15194",
+    "recruiter-11": "3d83a51bde9958917f5cc3360f2b7a25b4605ee6",
+    "recruiter-12": "8ac6d1a20d4fe7e8db21ac713704b0060c07450d",
+    "recruiter-13": "4c7c4cb6ac5b334cd7b03be8f83e233db7f7b226",
+    "recruiter-14": "ae3ac9f99e72ca6373dc6f136f00557ee434b551",
+    "recruiter-15": "e6d742ae1b6bfe8a08f2cbefa792dd0930ca278a",
+    "recruiter-16": "7d0d6b5095da0e6989076483c110fb76c088bd3f"
+   }
+  },
+  "placements.successStories": {
+   "hash": "467f792a93c6c7abb0e6439cc98f4a02fdd60fc7",
+   "items": {
+    "story-1": "b44c4c39aac6b792f63357751e829e19761c1e88",
+    "story-2": "5c96d5de59cc562e6fa312b2bbf1023668dd189f",
+    "story-3": "589026a13e1740370f9fa7b0db61fee437259b8c",
+    "story-4": "a6419fc60a7e97d9bc6f5c64d0311ab6c33579ac",
+    "story-5": "b784ba2bbc67788f53bb7fea5f632175c462fc1e"
+   }
+  },
+  "placements.process": {
+   "hash": "5db81452251cc96fe35f79f5d99f53f048a50806",
+   "items": {
+    "pp-1": "69ac3550dbceb0acd46dc7891416524bd7486faa",
+    "pp-2": "f646a3374449f2824dca44863d50818598aad38d",
+    "pp-3": "9daf09ddbf8d4879969fd3d584e683156df21d8f",
+    "pp-4": "f4f414f8be772494073d12577040a198649c9a3f"
+   }
+  },
+  "placements.policy": {
+   "hash": "3ae4b927453317be90039f07016d6469cded0761",
+   "items": {
+    "#0": "13dce95f47dd9ff2abefb38f4d7a39c980aa207a",
+    "#1": "5d20a85102b78589614085bcefb95ee7f9c6f142",
+    "#2": "ee14c018c0c0cf2bc4b4f8c99ea36d919637116c"
+   }
+  },
+  "placements.gallery": {
+   "hash": "3258c6df16c1935d544eb6d93d7d4067d9651f6a",
+   "items": {
+    "#0": "e1b812d32ac3cafd53154f25204c65cbaf4137b9",
+    "#1": "a132b677015c901f3b91c8fa7c30078d57ac4e0b",
+    "#2": "3e480f282f64fa669678543f569268d16455670d",
+    "#3": "4a964f268181ea2eeeb4e6e218afa4edae5bd588",
+    "#4": "2d141cae8458f5fa288ffe280eb812d5fe807846",
+    "#5": "3652c139e571a4c71345275b3d582fc2080441c7",
+    "#6": "c60f0e50dddf26f55abc570b730c9ee629a24647",
+    "#7": "ed7267369d7d1e7a06fff79a4e40c92640863de7"
+   }
+  },
+  "placements.mous": {
+   "hash": "8c85e2dbb5409400b95118220227a187e24d8e78",
+   "items": {
+    "pm-1": "2a6cc6a7917a61dc96729bf460511425e47a386a",
+    "pm-2": "edea398c0baeab4d0909aa8f9605f3e980f50153",
+    "pm-3": "1272aeaf7d2162039690eea1b35df60be1d33751"
+   }
+  },
+  "placements.studentsSpeak": {
+   "hash": "923c4c9b6cc75cc5c56fb32aba12125b62c65e03",
+   "items": {
+    "ss-1": "17f77a563add7f8a8355882e98902863550ee0b2",
+    "ss-2": "be32748485674b0500236fbce2dd20d82680e87e",
+    "ss-3": "db7e836d0f3acdf7f15bfd35ae6b8b5b7b94cee2"
+   }
+  },
+  "placements.recruitersSpeak": {
+   "hash": "91fb5293263c64ceac06d58f70eee21c7cfc40dc",
+   "items": {
+    "rs-1": "d9247257ab46df9e360549cf2c0b9940f075b241",
+    "rs-2": "7aa8b09adb4534e0f595fa39bc99bba84c713c65"
+   }
+  },
+  "placements.messages": {
+   "hash": "dfc751a4ab32298679c5e0b2422e79cb540e1536",
+   "items": {
+    "pm-hod": "16a3ddebbf2612b9a2da89f71576a71e53d5cadf"
+   }
+  },
+  "placements.activities": {
+   "hash": "f8eef8b515ff2fc84f31547666a79beb4dc8fb6f",
+   "items": {
+    "industrial-visit-1": "dea392b1faa74e01798d0c26de30cb93dc47147b",
+    "industrial-visit-2": "ea25dbc45e90f22c4632bf5f9afe25f7fa165e40",
+    "expert-lecture-1": "465255e221a2a2282539f20ff0b4050044cf51e8",
+    "expert-lecture-2": "16fa1adad1d2e9f19c0c20cf651c2c753381f4d1",
+    "hr-conclave-1": "b45c6f7251bb0d8db5b1f80aacdedf48a802b61f",
+    "hr-conclave-2": "2a1cac38f26655c7d5f5f191317c0c5377ec07a3",
+    "job-fair-1": "f123ba36c80d6c2619d03ebd1bad1b894076c9b6",
+    "job-fair-2": "dfb59dd8516e94e793fc1756266af6d268508dcc",
+    "skill-development-1": "43363884020d62d6f72f1d2b1fddc5a03494cdf2",
+    "skill-development-2": "8df8552293855b3790af04e9c9a91a80c0b5bc23"
+   }
+  },
+  "placements.achievements": {
+   "hash": "07cbca322f8b82c49770b78def33acd0592f7d96",
+   "items": {
+    "pa-1": "112940dba4197c5fdb2fbf402deb50019a1518c5",
+    "pa-2": "a3d3a7b22724080753dad57ce26bc5e2db34a0e7"
+   }
+  },
+  "placements.highestPerformers": {
+   "hash": "cafc352cf6d726d2b4e6d9a688405582f6e8c91b",
+   "items": {
+    "hp-1": "e1dce49db1a19b1681f865ebbb6a00cdbb05b5f9",
+    "hp-2": "b66629756b1e8e6da34bed2284d4e05f92fa4a27",
+    "hp-3": "ac555a5746a40d959d4260fe09087ef6e2979641",
+    "hp-4": "9acdc716522c0cd5939cadf45fc671ee3a727b81",
+    "hp-5": "e76dba2b515be79393ff9db65bd2f179c03422e7",
+    "hp-6": "95823d80daa364b50255a8c61d398a889e8942e4"
+   }
+  },
+  "podcasts.speakers": {
+   "hash": "9991d73390a4870ccb232cd3844c6a86d7a838c1",
+   "items": {
+    "speaker-1": "f1cc0d7ef71b7b2fa9eb48a28e93fbf388040325",
+    "speaker-2": "7bae4373f56f0bfe825256ae03eae6337c8cc2f4",
+    "speaker-3": "066849f4be02bdad4abf57950fb5730738945401"
+   }
+  },
+  "podcasts.episodes": {
+   "hash": "e096308b84a8c689224a566be74e7b9c7726e13d",
+   "items": {
+    "episode-1": "2374d71719001ff6a0dba89a1ce8c7e993aacdb2",
+    "episode-2": "6d2380936442659054c713d99a11aa91e8379c55",
+    "episode-3": "ebe289756a414a6d14b7969635cf9d24716adbe9",
+    "episode-4": "c7ccfb1a595cb79142c5dc1c52b9095daee4d016"
+   }
+  },
+  "programs.catalogue": {
+   "hash": "710cd56512a5ac138c029f35c71b780d2a790687",
+   "items": {
+    "btech": "ed1110054f2cc1f6cc9475c2aa8060b1fd645485",
+    "mtech": "763c4ae16ce6a1b335d90dd1cf3b55176987231c",
+    "bca": "ce9d81c45026179e36746610630f89f116fa0af1",
+    "mca": "77ab675346b30c4967a1d9fa8173d56dd4f09119",
+    "bba": "de8aa939c3020c2edcb96159915ed462e4827a5b",
+    "mba": "a07c7e2268da9a0c00ca9f4eeac7373c28d1df16"
+   }
+  },
+  "programs.details": {
+   "hash": "c03a75b0e4c78f0c0bd9a20403ad8ae7d428fe51",
+   "items": {}
+  },
+  "research.patents": {
+   "hash": "0103a6d3a76089e550b83b7e0d50c7df4ceb7136",
+   "items": {
+    "pat-1": "97e01edba07b2d228acfca70070dee1e5900c41e",
+    "pat-2": "5b0aed3f5225f885608ab85d81f12998476582b5"
+   }
+  },
+  "research.journalPapers": {
+   "hash": "902228c44ffdc975586dbb9074f69555e06afb61",
+   "items": {
+    "journal-1": "c6d933b2524295b2996bb13aae5466a663a7c397",
+    "journal-2": "b21f617ef959c61038e2d49f9e2769e4ae816ae0",
+    "journal-3": "2729b8111d04393a063773c1fa801d4bff521c0c",
+    "journal-4": "96ccb152ba8153870cab5eb37949f6240a9d878e",
+    "journal-5": "857c93d3fd8a4035a6ed91a2a3484f6234589928"
+   }
+  },
+  "research.conferencePapers": {
+   "hash": "58452f17e80f67f921e45ec472e57f4a1c346510",
+   "items": {
+    "conference-1": "6976ab9c6b772fdcaa79e7c1e40bb56f45ab630f",
+    "conference-2": "b95d20dba4b1c0ace7c72d7e095c221e322d0c8b",
+    "conference-3": "300c49cded72a1a6d1b80f8dc868883d74eca203"
+   }
+  },
+  "research.booksAndChapters": {
+   "hash": "b66a7606c46fc8c651a4bb9fefb29c2ad5d7387b",
+   "items": {
+    "book-1": "0e9ff5013cc75cc5ef2738223a837aebde0ebf41",
+    "book-chapter-2": "8023d0253bb6d023ea353db13851bc53aad18e56"
+   }
+  },
+  "research.mous": {
+   "hash": "ae8217e8a62daf3485fce63283674a7c5565bdf1",
+   "items": {
+    "rm-1": "9a1622a45c35ea9d2b2798d8c511c67821403b96",
+    "rm-2": "38be4283b4df96174d62c4ecbbc3726a6e515464"
+   }
+  },
+  "research.committee": {
+   "hash": "73836ecea2961d17bb7763397302afb61d265140",
+   "items": {
+    "#0": "6dcd2990e8df1f2e8c1cae92e9f424cce674229a",
+    "#1": "0b17242f739df2fb1db51ff7d11f5cbb2ae0d340",
+    "#2": "7b96930cb54afcbdc3419f8de4e7d50471b38ccd",
+    "#3": "674eda1d7400b31b1a592acf89af5d81847b5414",
+    "#4": "0deb732378d02e422854aea197cc8c2a9fc3a132"
+   }
+  },
+  "research.fdp": {
+   "hash": "8d790312c0fe0f770965ff7e9ba43630306d345a",
+   "items": {
+    "fdp-1": "13ef0e0449e33b9a1d6eaa58061b422c84524083",
+    "fdp-2": "eebad4e95c8f276ca442a50ab15c7f597d77c8a1",
+    "fdp-3": "0ee50826292417ed1e613c7ef963ee961f2d2947"
+   }
+  },
+  "research.cells": {
+   "hash": "1baa1501e14540476d7d5799afa933d1ebacd4e9",
+   "items": {
+    "iic": "8ba7c6080ac3047e5df840ab504afa1c9fd23adb",
+    "edc": "b15474eb20237c566cfa5351b15fc7df6dfc7d65",
+    "ipr": "fa296c4caf958fc857fb99d347f52258bad1ce91"
+   }
+  },
+  "site.shortName": {
+   "hash": "c3cf23a9e169390c01625a47703a0047008cb7e1",
+   "items": {}
+  },
+  "site.acronym": {
+   "hash": "bbb5589eb5dc5aef27af9f4388a6266bde88ad24",
+   "items": {}
+  },
+  "site.city": {
+   "hash": "1820b1ff0d3651b7f048886b6135a4876381405f",
+   "items": {}
+  },
+  "site.description": {
+   "hash": "c19b30c4849ead81f9bf153fcbefc2fab1ed3bc5",
+   "items": {}
+  },
+  "site.affiliations": {
+   "hash": "85f4d41f24ec591c808f23989127fc581a14b1d5",
+   "items": {
+    "#0": "c2d94c4b5962b8ff45b617527698fae3da434391",
+    "#1": "e8019ca1b956f664910e699d0677efa95c17761c"
+   }
+  },
+  "site.contact": {
+   "hash": "2aa9d224751666cc0994f0f540765fbf988248bc",
+   "items": {}
+  },
+  "site.social": {
+   "hash": "5df989bcff2bc1aac6820f2b08f671f9c1448d6c",
+   "items": {
+    "#0": "2c2874885dae3469fd01fb0ea0ed461f0f481578",
+    "#1": "8a7245c8ca58cf5316f8f8ca59a76e590b3ee12b",
+    "#2": "00d53c867f0926c0272844e814aff06f769f384a",
+    "#3": "52f01a45eba17f9c867de0393951f5564168b9ee",
+    "#4": "08c2a65b43d700f480fc9d547a3ddbb9ffd6d4ba"
+   }
+  },
+  "students.projects": {
+   "hash": "87286867a894e89705979480b903c7461f1ef4f9",
+   "items": {
+    "project-1": "286667055e4547ade581189430d23610017f0665",
+    "project-2": "393e6aeb1c4f46dd8f6aae2c0b8d06ebba9bd8b0",
+    "project-3": "29953a1a6492f594f54f2ac35c5ccecb9bb108f8",
+    "project-4": "679d33cea94c7f09b820eed7e995dd4d00855958",
+    "project-5": "37ab0821007b890a7288d8aac4ac73510712e010",
+    "project-6": "267201e85512a6141948e5964d2ba3cc8d5d9d17"
+   }
+  },
+  "students.testimonials": {
+   "hash": "ff3becf4b622ef57c5c97c6ae75c763aa5d8d858",
+   "items": {
+    "voice-1": "2170881022898688a932708973c9f900bd2d26fd",
+    "voice-2": "9ea9f3e4f6be17a910a55a210917edfde5aa84e4",
+    "voice-3": "51468e79ad9100d3f0eb95c1b55909566845dc16",
+    "voice-4": "94d3093da9198fef7510d83b55cf471d11af8790"
+   }
+  },
+  "students.achievements": {
+   "hash": "ef282054f1aaf3dd01325fd40d5ceae220ae246f",
+   "items": {
+    "ach-1": "50469ea7dba81b86a08f49b397206ec42d8bcf04",
+    "ach-2": "730aa19faa1f4b3e5cddf9674e5519ec1903e6a2",
+    "ach-3": "c00587b444fcac48e0985b690fb2ebf2da2de832"
+   }
+  },
+  "team.page": {
+   "hash": "0a9911b92de2738ae0175e97999570eb9043c47e",
+   "items": {}
+  },
+  "team.members": {
+   "hash": "92d29e419fefc300ac7cfbe6e2eed8f3d7cc6db5",
+   "items": {
+    "#0": "0d60b3e3b9c5fae97481b41cfd57febefa7b1ff8"
+   }
+  },
+  "training.page": {
+   "hash": "172fabf4a39909ef745f9de9a9689c839acea6fb",
+   "items": {}
+  },
+  "training.domains": {
+   "hash": "8a7b5d600cdde4e23d3a9c49778989db703cbdf9",
+   "items": {
+    "ai-data": "f6f723e80fb450cc850ac5592a4a9d011df41301",
+    "embedded-iot": "8aecb6a42ea01d9fc37e9f461d7550fa864debe9",
+    "robotics-automation": "3a2acdd29ab0b443f1296f85bb0398368633e001",
+    "cyber-security": "6947a52b39843aa9f91bb0f45f25c34e14ec3919",
+    "core-engineering": "1cdbe09fce2b019026581b36f27285f1524d8d64",
+    "business-finance": "eda2e640c040884e54c2f0516e8a359835b2a36d",
+    "cloud": "359ba67f2475319d95068ebe9b1a6447012b74d8",
+    "software": "656363c95c9560b61d5bba5a55acfed4a0f55f77",
+    "communication": "068f00d6c82f1d5633033aee8214e1ab40217a38",
+    "future-skills": "0c031fc3cfc79cc4cbc9bb3e42ab3cd034ddc8ad"
+   }
+  },
+  "training.trainings": {
+   "hash": "851297d3da30724b44ed7b5f80f400d3cb2843d4",
+   "items": {
+    "tr-nvidia-generative-ai-explained": "192fae7ee0b16c389d5e4b713673c61ffb693965",
+    "tr-nvidia-building-a-brain-in-10-minutes": "108d1d6bc47adc12ca28368cab561935f8d106ce",
+    "tr-nvidia-building-rag-agents-with-llms": "e8a2f9f1b9c98789cb59f6238143f19d61201bb3",
+    "tr-nvidia-accelerate-data-science-workflows-with-zero-code-changes": "c901e9ccf696adaec4ef0df9ded630edf31f9aa7",
+    "tr-nvidia-nvidia-developer-program": "3d8afa6a4e278d1b88be6667121717ce725bb5ad",
+    "tr-orangewood-introduction-to-robotics": "fccb26c4a8f01ae5c48f97597d98763117a74996",
+    "tr-orangewood-robot-operating-system-ros": "2c93cdde02a3f01c3887f8a40b4663c1cf81c08d",
+    "tr-orangewood-artificial-intelligence-machine-learning": "e0dfd9e767dab4c741b3bbbb570c70806f584343",
+    "tr-orangewood-computer-vision": "337afacd15780f346b8992b76098c77f87ce00ad",
+    "tr-orangewood-autonomous-navigation": "5eaf11eb76b94532affd3d95b0a75844511fc421",
+    "tr-orangewood-industrial-robotics-automation": "eef719669bfddf70eb7c540a0bc2b7b1d6b04930",
+    "tr-orangewood-ai-powered-robotics-projects": "29a9af75cf639d83830ceff6fb4a7bb3ebd5f53f",
+    "tr-pearson-spoken-english": "c69b116116ed9ff2258ffb393551125a3352212c",
+    "tr-pearson-business-communication": "ed7a4e9184ebc277670b886cc711cf9e302e0860",
+    "tr-pearson-professional-writing-skills": "808f6416e05861f8bb074d3cdbb7767672858ec5",
+    "tr-pearson-email-and-workplace-communication": "004fa1d7e496ab96f4c3e43c243b6d31795a4f87",
+    "tr-pearson-soft-skills-training": "68ce9aba94b03770230b520c548e4b00aeb8a35d",
+    "tr-pearson-leadership-development": "c654d7a78c2d041ca6a8b3e5e87278f0da70aba3",
+    "tr-pearson-time-management": "7e037faddfe5f8e88c902d2cdf9486661a12a061",
+    "tr-pearson-emotional-intelligence": "3ad3df1624a324797daf6a65c27ce7afa11c3ead",
+    "tr-pearson-group-discussion-gd-skills": "65234a5ea2502cb9019d9a548512009d42a85713",
+    "tr-pearson-personal-interview-pi-preparation": "b793422aa2526ffe1ce36faa440535bf1cad87ec",
+    "tr-pearson-resume-linkedin-profile-building": "7d34733cbf50d56440dfe096c5e591537ded991f",
+    "tr-pearson-aptitude-and-employability-skills": "544ec4c0fc8dccf22e758cf96b708da7d2c90341",
+    "tr-pearson-presentation-skills": "7613561f10e99dd4c60adceae925977c5aea4e53",
+    "tr-pearson-public-speaking": "b7145729faec05a5643e30057d03a7e11373be15",
+    "tr-pearson-corporate-etiquette": "f281c8ca196c5c7864ffc0c619f27b91f578d3f9",
+    "tr-pearson-team-building-and-collaboration": "26022fb8a9b0ad04b0c424c50a220e4deefe7951",
+    "tr-kpmg-business-analytics": "fdc49683dc4282be982a0fa0d4af119812509776",
+    "tr-kpmg-strategic-management": "f0ed524b5d269b3dfd53c0ccd25c6c22b07b60d5",
+    "tr-kpmg-project-management": "82dfdc4170a8983383df582e16c76daeeb31500a",
+    "tr-kpmg-business-consulting-fundamentals": "2d929573b5a99e7e7bd708c96806cb8ecc33e4ad",
+    "tr-kpmg-financial-analysis": "7e3d6a3d1d5da648b7f2c58cffca74391a4c51a5",
+    "tr-kpmg-audit-assurance": "f9bf0c7aab242ae34734d91d48dd5a1069fa2c3b",
+    "tr-kpmg-risk-management": "bde44785885fc7b3bca936876b8fb1f148524210",
+    "tr-kpmg-corporate-finance": "379a791edb0098b67db0db2b6640008dae1a5d97",
+    "tr-kpmg-data-analytics-using-excel": "1c9f4cd55ad966a23dbfbb397ac8e4bc451fa2ed",
+    "tr-kpmg-power-bi-data-visualization": "bec5fb1128487b56e99bbbc2b144cd61afe1f3ec",
+    "tr-kpmg-business-intelligence": "67ffbab4729ab3743ca9e7952908765e068a30f6",
+    "tr-kpmg-data-driven-decision-making": "6ce6753edab73e1201dff7278cfcd8ac2f6ad619",
+    "tr-kpmg-corporate-communication": "094368f91e3c402b6caaabaf5f33c771151905c6",
+    "tr-kpmg-presentation-consulting-skills": "4e9ffcb11fa136d35909c54069c1f814fc9c9b47",
+    "tr-kpmg-leadership-development": "f7791319249b64f9de39a4ebada7747f9d949592",
+    "tr-kpmg-interview-employability-skills": "7d1e7fac1fadb3f85c078743470b921e9e77ee2e",
+    "tr-kpmg-ai-for-business-applications": "98ccbcc65b562c54f0d5a557be5fe1fd2c18c15c",
+    "tr-kpmg-digital-transformation": "da035abe2f86673497a89aa2da22ae95b187c9ec",
+    "tr-kpmg-fintech-fundamentals": "cae57196a118cfa627f22ec1e67ae738efb08a02",
+    "tr-kpmg-data-analytics-for-business": "43230002fd1a65c2f5e8ec752752bb928d7ab4e6",
+    "tr-apple-apple-training-program": "10c454cfce67da8f302e500f49158d47a980704c",
+    "tr-apple-development-in-swift-explorations": "4bc8751f20d38792631af8c5d0d92bf5d1180e88",
+    "tr-apple-development-in-swift-fundamentals": "c7471d1b94fb5adee1c38678cae71de79dcb1f9d",
+    "tr-apple-development-in-swift-data-collections": "a515edf121862415d177f5670c4a2f8999f06e65",
+    "tr-apple-development-in-swift-ap-cs-principles": "76994def98e112ae9fcc9562bad6daa4891fc9f8",
+    "tr-apple-app-development-with-swiftui": "ce91e4b907f27610ba604e97896e6407315023c7",
+    "tr-apple-xcode-essentials": "791ade943dff6ec422833292726d4e84a4a80556",
+    "tr-apple-swiftui-essentials": "61332b2456138b656324c4df52488584750bf2e4",
+    "tr-cisco-cybersecurity-essentials-training-program": "8336fdc642fa3af5837d93de404719ba1429cc0a",
+    "tr-cisco-introduction-to-cybersecurity": "f7c0d9ad84ed730ca94fec1c656d5bf08ef0ab06",
+    "tr-cisco-cybersecurity-essentials": "5aa572faccdb8564cde8097ed1b4798af3c49135",
+    "tr-cisco-networking-basics": "fe244c8d04529500b9191e4616bf9b7dd7b75d8c",
+    "tr-cisco-network-technician": "a2cf4ab76ac1f2042df07728137742bb2030de1d",
+    "tr-cisco-ccna": "faab052abb2df14db0cebcc5c8dad7ec64c690b5",
+    "tr-cisco-python-essentials": "170084503d9f515af83ee293d865786029716e62",
+    "tr-cisco-javascript-essentials": "d0d69d4b6ddf91572c5f7ae84d3d68c93ed9ef46",
+    "tr-cisco-linux-essentials": "2cdb149261bf47e0628fad4b27882d20bca37b06",
+    "tr-cisco-ethical-hacker": "774e14f0a900fd464bbcd68084f3fb1043a0f318",
+    "tr-cisco-endpoint-security": "416c1887e27795288244d2b255de01837b2d8bd3",
+    "tr-cisco-network-security": "5700d6a9f17ab72366f1045ab4d24533f5a6e910",
+    "tr-cisco-iot-fundamentals": "fe5abdba69ef3e7289fde34dfff6704495c0656b",
+    "tr-cisco-devnet-associate": "6c07b254382a0f2e82ac5127d5c208e00da8f827",
+    "tr-google-google-training-program": "c0c2a7e5e4093420d5ef5677fc03d8f946baee33",
+    "tr-google-google-cloud-digital-leader": "27c46391814f015a50d33ef80c316337b71527ea",
+    "tr-google-associate-cloud-engineer": "7e10259f258184e8445da6d7bf5ce292a5bffad2",
+    "tr-google-professional-cloud-architect": "8ef612eca26290c8556a06ea62869b8ebc7c2d7e",
+    "tr-google-professional-data-engineer": "30d61a05959ef493053fc271991e9a3ad0079daf",
+    "tr-google-professional-machine-learning-engineer": "1ffea5b6d7cb3517999d10f3ac582ee87c93f9b6",
+    "tr-google-google-ai-essentials": "812313a5ff0c5e12724e112d1dbd71e32f09f611",
+    "tr-google-google-prompting-essentials": "6ffd2d4aee408d23ec9c10da2239002bfab69eab",
+    "tr-google-generative-ai-learning-path": "61b3eb2013bb8a9272a2690c8fe642accc67ab8e",
+    "tr-google-google-data-analytics-professional-certificate": "2a9c286140ce9eb70f566e4efc461d00e84da7ac",
+    "tr-google-google-cybersecurity-professional-certificate": "bc4714a578703b8714b8f3c66b3e4c54500e4b9a",
+    "tr-ibm-ibm-professional-development-program": "1398b4075ffc7de999523a5c0ec2c93be98f4cf0",
+    "tr-ibm-web-development-fundamentals": "4e26da784b20d559f1a49781051c41d9972f54a3",
+    "tr-ibm-ibm-ai-fundamentals": "a7556d89cff485b65e2af0b49bd4d0f4a718c5ca",
+    "tr-ibm-ibm-data-science-professional-certificate": "7abace65136bb3d33a6aa2d844ac634e7a3a337d",
+    "tr-ibm-ibm-data-analyst": "0ac7168d6586ca08c4b0fcbb32cb14eebe84b0b9",
+    "tr-ibm-ibm-full-stack-software-developer": "a7fc22615aec0da950d7c50bce0bd9f8f0c96a17",
+    "tr-ibm-ibm-cybersecurity-analyst": "74c9ef5bd192d1775095cc751d9adc6eb8349985",
+    "tr-ibm-ibm-devops-and-software-engineering": "094e192c0d6c6d18188fc643aeeed06438f988c0",
+    "tr-ibm-ibm-machine-learning": "2f60aaed8de9e27ae5642f59750d1c2e5fb84356",
+    "tr-ibm-ibm-generative-ai-engineering": "fc02c3671fab29b10938d745782dc5089261f589",
+    "tr-ibm-ibm-prompt-engineering": "040766b3a75a242034189ddffbec7fb1b2048949",
+    "tr-oracle-oracle-ai-foundations-training-program": "1f1a24b29696feeb1ac8291a52c042194f43b316",
+    "tr-oracle-oci-foundations-associate": "3c1c436980e85c1d1463e216b8fb47f520b1f39e",
+    "tr-oracle-oci-ai-foundations-associate": "f0f2204738cff14826750960ee706ddf103d8051",
+    "tr-oracle-oci-generative-ai-professional": "25af10038e01ca0479ce5d5f7b322a7a70912a32",
+    "tr-oracle-oracle-sql-certified-associate": "58c62c4d9ae2f6e4dfc44346146a86a525ffe358",
+    "tr-oracle-oracle-database-foundations": "2d82ae0c5bdaee14062350ad9e2699ded8e6221c",
+    "tr-oracle-java-foundations": "9faaeb80f2b67b054589a52b124c92f4c8e2648e",
+    "tr-oracle-java-se-associate": "72b85316d83cb55ff0a89d08d0164f7f933dfe8a",
+    "tr-oracle-oracle-apex-developer": "88b9b100bc3f457d0a855b2c529c3a98ed474190",
+    "tr-oracle-oracle-database-administration": "ee8c486fce2133d8581e4b8749514f6ed03f7639",
+    "tr-nasscom-futureskills-prime-training-program": "19b9694550d2dd2acbbbd8c14a1ab7ac01925841",
+    "tr-nasscom-artificial-intelligence": "a92ecd41a8f0840bdfd9beb818103b4c1f2edb89",
+    "tr-nasscom-cloud-computing": "1f2ffb8ac1943f32a884f8d7725a8212d0496051",
+    "tr-nasscom-cybersecurity": "7a8d71094f71213baef32cd59a52d7258381b005",
+    "tr-nasscom-data-science": "cb66838571372e2948e22f07b6a6d84a979dad84",
+    "tr-nasscom-software-development": "ffc49b18e99870de29b507b070e65a4bbfdb457a",
+    "tr-nasscom-generative-ai": "baf26e79a4f0ad8298c10ac9fde4f7d8ffac6d9f",
+    "tr-nasscom-prompt-engineering": "e87055976fb5b0a744ab2d043c4b55aa96a6d6a3",
+    "tr-nasscom-python-programming": "530fbd1affef418e4acd95bec8e3b648a5bb7c23",
+    "tr-nasscom-machine-learning": "f56e98d48a460e8fb9679c558f3f8707b58810cf",
+    "tr-nasscom-full-stack-development": "deec8f505cc408ba99ec07444be0ebd5f82bfcfa",
+    "tr-nasscom-java-programming": "6cca0c00013ab4617254278fbdc8e5e2861460fc",
+    "tr-nasscom-salesforce": "de523bf16c2d3fc375a618453703bcad9a4e16c8",
+    "tr-nasscom-rpa": "a4fe6ec6132835c117ab5ea012197fb0778af513",
+    "tr-nasscom-ui-ux-design": "edbb1101cfa5460fb96968f288976e07d073ec93",
+    "tr-nasscom-blockchain": "09ee13c85b7be4d48a413942c4b7850ac58c4f04",
+    "tr-nasscom-iot": "544301e9257cc087b04fa56185f09ee08c74a5cc",
+    "tr-nasscom-devops": "9e66a078b3ac4b46dc18375177be3bedc9ffd12d",
+    "tr-nasscom-digital-marketing": "a83592a6fb4c4e128caa929534e6479483da0291",
+    "tr-amazon-aws-certified-cloud-practitioner-training": "584210f4da1d3cce7723f6804fb6c8aa71c850b4",
+    "tr-amazon-aws-cloud-practitioner": "319ce371b808e57c93220e1cd7be428725d28ba9",
+    "tr-amazon-aws-ai-practitioner": "0aab4cfd02062caf42d26080354869efb8afe937",
+    "tr-amazon-aws-machine-learning-engineer-associate": "afbdac5d564470d6055e11e2aa9e591f27c475e4",
+    "tr-amazon-aws-developer-associate": "41c678e35d6e1a46098073d59cb902d1619b00b9",
+    "tr-amazon-aws-solutions-architect-associate": "b8023f454770e4bcf16f0dad411411b32fbf9124",
+    "tr-amazon-aws-sysops-administrator": "a3b294ceb7e1536211a58c51ec5948a32581b2fa",
+    "tr-amazon-aws-data-engineer-associate": "a8087d3047eeb5b9eaa42d58b2a133ba684e0e82",
+    "tr-amazon-aws-security-specialty": "ea4342a88ddfc29fd13a37b82a1d29bd0b899524",
+    "tr-amazon-aws-devops-engineer-professional": "542a82e4a5bb942427bc7213c838bd75fc853d88",
+    "tr-amazon-aws-generative-ai-learning-plan": "509fa8f1ac624545f6c5ba21ab05c2dca75b8282"
+   }
+  }
+ }
+}
