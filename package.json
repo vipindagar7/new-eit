@@ -2,6 +2,9 @@
   "name": "eit-faridabad-web",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "predev": "node scripts/public-manifest.mjs",
     "dev": "next dev",
