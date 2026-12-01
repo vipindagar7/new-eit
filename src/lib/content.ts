@@ -16,8 +16,7 @@
  * network I/O), so every caller must `await` it — this is a deliberate, site-wide change from
  * the previous all-synchronous version.
  */
-import { existsSync } from "node:fs";
-import path from "node:path";
+import { publicFileExists } from "@/lib/public-files";
 import type { ImageAsset, NavItem, NavLink, ResolvedImage } from "@/types";
 import type {
   CelebrityView, CentreView, ClubView, EpisodeView, EventView, MomentView, NoticeView, ProjectView, RecruiterView,
@@ -144,7 +143,7 @@ import type { Publication } from "@/data/research/publications";
 const PASTELS = ["#CFE7EC", "#D3E9DC", "#F3C4AA", "#C8A5C9", "#F5ED8F", "#E79BB2", "#DDAFBD", "#E4D3BC"];
 const accentAt = (index: number, own?: string) => own ?? PASTELS[index % PASTELS.length];
 
-const exists = (publicPath: string) => existsSync(path.join(process.cwd(), "public", publicPath));
+const exists = publicFileExists;
 
 /**
  * Resolves an image path to something this site can actually render.

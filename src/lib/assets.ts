@@ -4,12 +4,11 @@
  * automatically once they are dropped into the folders.
  * Do not import this file from a Client Component.
  */
-import { existsSync } from "node:fs";
-import path from "node:path";
+import { publicFileExists } from "@/lib/public-files";
 import { featuredProgramSlugs } from "@/data/home/programs";
 import { programs, type ResolvedProgram } from "@/data/programs/programs";
 
-const exists = (publicPath: string) => existsSync(path.join(process.cwd(), "public", publicPath));
+const exists = publicFileExists;
 
 // getHeroSlides() used to live here (local-only, exists()-checked). It's now in lib/content.ts,
 // CMS-backed via the "hero-slides" module with this same local data as its fallback — see that
