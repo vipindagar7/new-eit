@@ -15,7 +15,11 @@
 //   newsletter     [{ id, title, issue, summary?, file? }] | null
 //   teachingLearning { intro, points: [{ title, text }] } | null
 //   innovation     { intro, points: [{ title, text }] } | null
-//   placement      { intro, stats: [{ label, value }], table?: { columns, rows }, note? } | null
+//   about          "…" | null                     overview paragraph (brochure)
+//   duration       "4 Years" | null   semesters  "08" | null
+//   highlights     ["…"] | null
+//   careers        "…" | null      careerPoints ["…"] (optional bullets under it)
+//   programmesOffered ["…"] | null   ([] = none)
 
 export const DEPARTMENT_FIELDS = [
   "hod",
@@ -31,7 +35,13 @@ export const DEPARTMENT_FIELDS = [
   "newsletter",
   "teachingLearning",
   "innovation",
-  "placement",
+  "about",
+  "duration",
+  "semesters",
+  "highlights",
+  "careers",
+  "careerPoints",
+  "programmesOffered",
 ];
 
 /** Standard NBA Program Outcome titles (engineering). Full statements can replace these strings. */

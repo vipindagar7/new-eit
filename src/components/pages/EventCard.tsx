@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Images } from "lucide-react";
 import { SmartImage } from "@/components/home/SmartImage";
 import { dayOf, formatRange, monthShort } from "@/lib/dates";
 import { toResolved, type EventFull } from "@/lib/events";
@@ -24,6 +25,13 @@ export function EventCard({ event, index = 0 }: { event: EventFull; index?: numb
           {event.summary && <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-muted-foreground">{event.summary}</p>}
         </div>
       </Link>
+      {event.albumUrl && (
+        <a href={event.albumUrl} target="_blank" rel="noopener noreferrer" className="mx-6 mb-6 inline-flex items-center gap-2 rounded-full border border-primary/20 px-4 py-2 text-sm font-semibold text-primary hover:bg-eit-surface">
+          <Images aria-hidden className="size-4" />
+          View photos
+          <span className="sr-only">(Google Photos, opens in a new tab)</span>
+        </a>
+      )}
     </li>
   );
 }

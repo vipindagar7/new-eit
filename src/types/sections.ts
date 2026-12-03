@@ -21,11 +21,15 @@ export interface CentreView {
   href?: string;
   accent: string;
   image?: ResolvedImage;
+  /** Partner/lab logo (path under /public), shown on white. */
+  logo?: string;
+  /** No details yet: the card says "Details coming soon" and there is no lab page. */
+  comingSoon?: boolean;
   /** Real lab content (industry labs): partner, vision, closing line and the page sections. */
   partner?: string;
   vision?: string;
   closing?: string;
-  sections?: import("@/data/centres/centres").LabSection[];
+  sections?: import("@/types/data/centres/centres").LabSection[];
 }
 
 export interface StoryView {

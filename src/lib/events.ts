@@ -30,6 +30,8 @@ export interface EventFull {
   speakers: { name: string; designation?: string; photo?: Img }[];
   files: { title: string; src: string }[];
   photos: Img[];
+  /** External photo album (Google Photos). */
+  albumUrl?: string;
   registrationMode: "none" | "form" | "link";
   registrationUrl?: string;
   registrationDeadline?: string;
@@ -76,6 +78,7 @@ function eventsFromData(): EventFull[] {
       speakers: [],
       files: [],
       photos: [...(e.image ? [{ src: e.image.src, alt: e.image.alt }] : []), ...((e as { gallery?: { src: string; alt: string }[] }).gallery ?? [])],
+      albumUrl: e.albumUrl,
       registrationMode: "none" as const,
       featured: false,
       status: ((e.endDate ?? e.date) >= today ? "upcoming" : "past") as "upcoming" | "past",

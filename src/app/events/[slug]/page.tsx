@@ -178,8 +178,13 @@ export default async function Page(props: { params: Promise<{ slug: string }> })
           },
           {
             slug: "gallery",
-            node: event.photos.length > 0 && (
+            node: (event.photos.length > 0 || event.albumUrl) && (
               <PageSection name="default" bg="surface" eyebrow="Gallery" title={["Photos from", "the event"]}>
+                {event.albumUrl && (
+                  <a href={event.albumUrl} target="_blank" rel="noopener noreferrer" className="mb-6 inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90">
+                    View the full photo album (Google Photos)
+                  </a>
+                )}
                 <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
                   {event.photos.map((p, i) => (
                     <li key={i} data-anim="card" className="relative aspect-[4/3] overflow-hidden rounded-xl [container-type:inline-size]">

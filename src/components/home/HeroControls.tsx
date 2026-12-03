@@ -3,7 +3,7 @@
 import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/layout/Container";
-import type { HeroSlide } from "@/data/home/hero";
+import type { HeroSlide } from "@/types/data/home/hero";
 import { cn } from "@/lib/utils";
 
 interface HeroControlsProps {

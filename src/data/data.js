@@ -2,11 +2,11 @@
  * data.js — the central data file. Every component and page gets its content through here.
  *
  * The content itself lives in src/data/content/, one folder per area and one file per page or block:
- *   src/data/content/<area>/<block>.js   (e.g. content/about/committees.js, content/departments/cse.js)
+ *   src/data/content/<area>/<block>.json   (e.g. content/about/committees.json, content/departments/cse.json)
  *   src/data/content/<area>/index.js     (puts the area's blocks together)
  * To change something on the site, open its block file, edit it, save. Nothing else needs to change.
  *
- *   content/<area>/<block>.js -> content/<area>/index.js -> data.js -> src/data/<page>/*.ts -> src/lib/* -> pages
+ *   content/<area>/<block>.json -> content/<area>/index.js -> data.js -> src/data/<page>/*.js -> src/lib/* -> pages
  *
  * Run `npm run check:data` (it also runs automatically with `npm run dev`) to check that every department has the
  * same fields and that facts shown on several pages (placement figures, HoD names, fees, contact details) agree.

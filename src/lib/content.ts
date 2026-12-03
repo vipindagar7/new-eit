@@ -55,7 +55,8 @@ import { placementGallery } from "@/data/placements/gallery";
 import { studentProjects } from "@/data/students/projects";
 import { studentTestimonials } from "@/data/students/testimonials";
 import { events } from "@/data/events/events";
-import { announcements, type Announcement } from "@/data/events/announcements";
+import { announcements } from "@/data/events/announcements";
+import type { Announcement } from "@/types/data/events/announcements";
 import { clubs } from "@/data/clubs/clubs";
 import { professionalSocieties } from "@/data/clubs/societies";
 import { celebrities } from "@/data/celebrities/celebrities";
@@ -63,16 +64,19 @@ import { featuredCelebrityIds } from "@/data/home/celebrities";
 import { episodes } from "@/data/podcasts/episodes";
 import { speakers } from "@/data/podcasts/speakers";
 import { leadershipMessages } from "@/data/about/messages";
-import { heroSlides, type HeroSlide, type ResolvedHeroSlide, type TimeTheme } from "@/data/home/hero";
+import { heroSlides } from "@/data/home/hero";
+import type { HeroSlide, ResolvedHeroSlide, TimeTheme } from "@/types/data/home/hero";
 import { departmentMessages } from "@/data/departments/hod-messages";
 import { history } from "@/data/about/history";
 import { governingBody } from "@/data/about/governance";
 import { approvals } from "@/data/about/approvals";
-import { committees, type CommitteeSlug } from "@/data/about/committees";
+import { committees } from "@/data/about/committees";
+import type { CommitteeSlug } from "@/types/data/about/committees";
 import { mandatoryDisclosure } from "@/data/about/disclosure";
 import { placementMessages, studentsSpeak, recruitersSpeak } from "@/data/placements/testimonials";
 import { placementMous } from "@/data/placements/mous";
-import { placementActivities, type PlacementActivityKind } from "@/data/placements/activities";
+import { placementActivities } from "@/data/placements/activities";
+import type { PlacementActivityKind } from "@/types/data/placements/activities";
 import { placementAchievements } from "@/data/placements/achievements";
 import { documents } from "@/data/site/documents";
 import type { DocumentCategory } from "@/types";
@@ -87,7 +91,7 @@ import {
   sampleRdCommittee, sampleFacultyDevelopmentPrograms, sampleResearchMous, samplePatents, sampleJournalPapers, sampleConferencePapers,
   sampleBooksAndChapters, sampleAntiRaggingPolicy,
 } from "@/data/samples";
-import type { ProgramDetail, ProgramSlug } from "@/data/programs/programs";
+import type { ProgramDetail, ProgramSlug } from "@/types/data/programs/programs";
 import { socialLinks } from "@/data/site/social";
 import { documentChecklist } from "@/data/admissions/checklist";
 import { entranceExams } from "@/data/admissions/entranceExams";
@@ -100,44 +104,45 @@ import { circulars } from "@/data/academics/circulars";
 import { libraryResources } from "@/data/campus/library";
 import { antiRaggingPolicy } from "@/data/campus/antiRagging";
 import { jobOpenings } from "@/data/careers/openings";
-import { researchCells, type ResearchCellSlug } from "@/data/research/cells";
+import { researchCells } from "@/data/research/cells";
+import type { ResearchCellSlug } from "@/types/data/research/cells";
 import { rdCommittee } from "@/data/research/committee";
 import { facultyDevelopmentPrograms } from "@/data/research/fdp";
 import { researchMous } from "@/data/research/mous";
 import { patents, patents as localPatents } from "@/data/research/patents";
 import { journalPapers, conferencePapers, booksAndChapters } from "@/data/research/publications";
 import type { Testimonial, LeadershipMessage, GalleryImage, Mou, CommitteeMember } from "@/types";
-import type { Centre } from "@/data/centres/centres";
-import type { Recruiter } from "@/data/placements/recruiters";
-import type { StudentProject } from "@/data/students/projects";
-import type { EitEvent } from "@/data/events/events";
-import type { Club } from "@/data/clubs/clubs";
-import type { PodcastSpeaker } from "@/data/podcasts/speakers";
-import type { PodcastEpisode } from "@/data/podcasts/episodes";
-import type { CampusMoment } from "@/data/home/campusLife";
-import type { Celebrity } from "@/data/celebrities/celebrities";
-import type { HighestPerformer } from "@/data/placements/achievements";
-import type { ProfessionalSociety } from "@/data/clubs/societies";
-import type { HistoryMilestone } from "@/data/about/history";
-import type { GoverningBodyMember } from "@/data/about/governance";
-import type { Approval } from "@/data/about/approvals";
-import type { Committee } from "@/data/about/committees";
-import type { DisclosureItem } from "@/data/about/disclosure";
-import type { PlacementActivity } from "@/data/placements/activities";
-import type { ChecklistItem } from "@/data/admissions/checklist";
-import type { EntranceExam } from "@/data/admissions/entranceExams";
-import type { Scholarship } from "@/data/admissions/scholarships";
-import type { AcademicCalendarEntry } from "@/data/academics/calendar";
-import type { Circular } from "@/data/academics/circulars";
-import type { LibraryResource } from "@/data/campus/library";
-import type { JobOpening } from "@/data/careers/openings";
-import type { ResearchCell } from "@/data/research/cells";
-import type { FacultyDevelopmentProgram } from "@/data/research/fdp";
-import type { Patent } from "@/data/research/patents";
-import type { AdmissionPolicy } from "@/data/admissions/policies";
-import type { FeeStructure } from "@/data/admissions/fees";
-import type { PolicySection } from "@/data/placements/policy";
-import type { Publication } from "@/data/research/publications";
+import type { Centre } from "@/types/data/centres/centres";
+import type { Recruiter } from "@/types/data/placements/recruiters";
+import type { StudentProject } from "@/types/data/students/projects";
+import type { EitEvent } from "@/types/data/events/events";
+import type { Club } from "@/types/data/clubs/clubs";
+import type { PodcastSpeaker } from "@/types/data/podcasts/speakers";
+import type { PodcastEpisode } from "@/types/data/podcasts/episodes";
+import type { CampusMoment } from "@/types/data/home/campusLife";
+import type { Celebrity } from "@/types/data/celebrities/celebrities";
+import type { HighestPerformer } from "@/types/data/placements/achievements";
+import type { ProfessionalSociety } from "@/types/data/clubs/societies";
+import type { HistoryMilestone } from "@/types/data/about/history";
+import type { GoverningBodyMember } from "@/types/data/about/governance";
+import type { Approval } from "@/types/data/about/approvals";
+import type { Committee } from "@/types/data/about/committees";
+import type { DisclosureItem } from "@/types/data/about/disclosure";
+import type { PlacementActivity } from "@/types/data/placements/activities";
+import type { ChecklistItem } from "@/types/data/admissions/checklist";
+import type { EntranceExam } from "@/types/data/admissions/entranceExams";
+import type { Scholarship } from "@/types/data/admissions/scholarships";
+import type { AcademicCalendarEntry } from "@/types/data/academics/calendar";
+import type { Circular } from "@/types/data/academics/circulars";
+import type { LibraryResource } from "@/types/data/campus/library";
+import type { JobOpening } from "@/types/data/careers/openings";
+import type { ResearchCell } from "@/types/data/research/cells";
+import type { FacultyDevelopmentProgram } from "@/types/data/research/fdp";
+import type { Patent } from "@/types/data/research/patents";
+import type { AdmissionPolicy } from "@/types/data/admissions/policies";
+import type { FeeStructure } from "@/types/data/admissions/fees";
+import type { PolicySection } from "@/types/data/placements/policy";
+import type { Publication } from "@/types/data/research/publications";
 
 /** The EIT pastels, used in turn as accents when a data entry does not name one. */
 const PASTELS = ["#CFE7EC", "#D3E9DC", "#F3C4AA", "#C8A5C9", "#F5ED8F", "#E79BB2", "#DDAFBD", "#E4D3BC"];
@@ -256,9 +261,11 @@ export async function getCentres(): Promise<CentreView[]> {
     badge: centre.badge,
     summary: centre.summary,
     description: centre.description,
-    href: centre.href,
+    href: centre.comingSoon ? undefined : centre.href,
     accent: accentAt(index, centre.accent),
     image: resolveImage(centre.image),
+    logo: centre.logo && publicFileExists(centre.logo) ? centre.logo : undefined,
+    comingSoon: centre.comingSoon,
     partner: centre.partner,
     vision: centre.vision,
     closing: centre.closing,

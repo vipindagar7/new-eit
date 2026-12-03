@@ -26,7 +26,7 @@ export default async function Page() {
 
   return (
     <>
-      <PageHero path={path} eyebrow={centresSection.eyebrow} title={centresSection.title} description={centresSection.description} tone="sage" />
+      <PageHero path={path} eyebrow={centresSection.eyebrow} title={centresSection.title} description={`<strong>${centresSection.lead ?? ""}</strong><br />${centresSection.description}`} tone="sage" />
 
       <PageSections
         path={path}

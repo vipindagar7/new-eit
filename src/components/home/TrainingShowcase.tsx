@@ -6,9 +6,10 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, Pause, Play } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { centres } from "@/data/centres/centres";
-import type { Training, TrainingDomain } from "@/data/training/training";
+import type { Training, TrainingDomain } from "@/types/data/training/training";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { cn } from "@/lib/utils";
+import type { PartnerLogo } from "@/lib/partners";
 import { SectionHeading } from "./SectionHeading";
 
 const INTERVAL = 7000;
@@ -19,7 +20,7 @@ const INTERVAL = 7000;
  * shows when the next one comes), pauses on hover or focus and with the pause button, and any tab can be picked.
  * Every card links to that training's own page, and the panel links to the lab that runs the domain.
  */
-export function TrainingShowcase({ groups }: { groups: { domain: TrainingDomain; items: Training[] }[] }) {
+export function TrainingShowcase({ groups, logos = {} }: { groups: { domain: TrainingDomain; items: Training[] }[]; logos?: Record<string, PartnerLogo> }) {
   const reduce = useMediaQuery("(prefers-reduced-motion: reduce)");
   const [index, setIndex] = useState(0);
   const [hovering, setHovering] = useState(false);
@@ -49,7 +50,7 @@ export function TrainingShowcase({ groups }: { groups: { domain: TrainingDomain;
     >
       <Container>
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading eyebrow="Training" title={["Learn it.", "Then build it."]} description="Short, hands-on trainings from our labs, grouped by domain." />
+          <SectionHeading eyebrow="Training" title={["“Training of the Future,", "For the Future, by the Future”"]} description="Short, hands-on trainings from our labs and industry partners, grouped by domain." />
           <div className="flex items-center gap-3">
             <Link href="/training" className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white">
               All trainings
@@ -143,7 +144,7 @@ export function TrainingShowcase({ groups }: { groups: { domain: TrainingDomain;
                     </h4>
                     <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-muted-foreground">{training.summary}</p>
                     <p className="mt-auto flex items-center justify-between gap-2 pt-4 text-sm font-medium text-primary/75">
-                      <span className="truncate">{training.provider ?? centres.find((c) => c.slug === training.centre)?.partner}</span>
+                      <ProviderMark provider={training.provider ?? centres.find((c) => c.slug === training.centre)?.partner} logos={logos} />
                       <ArrowRight aria-hidden className="size-4 transition-transform group-hover:translate-x-1" />
                     </p>
                   </motion.li>
@@ -154,5 +155,18 @@ export function TrainingShowcase({ groups }: { groups: { domain: TrainingDomain;
         </div>
       </Container>
     </section>
+  );
+}
+
+/** The provider's logo when it is a listed partner, otherwise its name. */
+function ProviderMark({ provider, logos }: { provider?: string; logos: Record<string, PartnerLogo> }) {
+  if (!provider) return <span />;
+  const hit = logos[provider];
+  if (!hit) return <span className="truncate">{provider}</span>;
+  return (
+    <span className="inline-flex h-9 max-w-[9rem] items-center rounded-lg bg-white px-2 ring-1 ring-primary/10">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={hit.logo} alt={`${hit.name} logo`} className="max-h-6 max-w-full object-contain" loading="lazy" />
+    </span>
   );
 }

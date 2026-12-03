@@ -1,5 +1,5 @@
 import { Check, ExternalLink, FileText } from "lucide-react";
-import type { ResearchCell } from "@/data/research/cells";
+import type { ResearchCell } from "@/types/data/research/cells";
 
 /** Focus/functions/objectives lists, documents and useful links for an IIC / EDC / IPR cell page. */
 export function ResearchCellDetails({ cell }: { cell?: ResearchCell | null }) {

@@ -30,7 +30,7 @@ export async function generateMetadata(props: PageProps<"/centres/[slug]">): Pro
 export default async function Page(props: PageProps<"/centres/[slug]">) {
   const { slug } = await props.params;
   const centre = await getCentreBySlug(slug);
-  if (!centre) notFound();
+  if (!centre || centre.comingSoon) notFound();
   const path = `/centres/${slug}`;
   const blocks = await getPageBlocks(path);
 

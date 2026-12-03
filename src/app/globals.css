@@ -759,3 +759,14 @@ html,
 body {
   overflow-x: clip;
 }
+
+/* Long policy documents (placements/policy): readable lists and tables from the Word file. */
+.policy-doc p { margin-top: 0.6rem; }
+.policy-doc ul, .policy-doc ol { margin-top: 0.5rem; padding-left: 1.25rem; }
+.policy-doc ul { list-style: disc; }
+.policy-doc ol { list-style: decimal; }
+.policy-doc li { margin-top: 0.25rem; }
+.policy-doc h2, .policy-doc h3 { margin-top: 1rem; font-weight: 700; color: var(--color-primary); }
+.policy-doc table { display: block; overflow-x: auto; margin-top: 0.75rem; border-collapse: collapse; width: 100%; font-size: 0.8125rem; }
+.policy-doc th, .policy-doc td { border: 1px solid color-mix(in oklab, var(--color-primary) 18%, transparent); padding: 0.45rem 0.6rem; vertical-align: top; text-align: left; }
+.policy-doc thead, .policy-doc tr:first-child th { background: var(--color-eit-surface); }

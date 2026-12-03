@@ -1,0 +1,232 @@
+{
+  "campusLifeSection": {
+    "eyebrow": "Campus Life",
+    "title": [
+      "Beyond",
+      "Classrooms"
+    ],
+    "description": "A vibrant campus life that inspires friendships, creativity and personal growth.",
+    "script": [
+      "More",
+      "Than",
+      "A Campus"
+    ],
+    "intervalMs": 4500,
+    "action": {
+      "label": "Explore Campus Life",
+      "href": "/campus-life"
+    }
+  },
+  "celebritiesSection": {
+    "eyebrow": "Celebrity Corner",
+    "title": [
+      "Faces that",
+      "inspire EIT"
+    ],
+    "description": "Alumni, chief guests and speakers who have been part of the EIT story.",
+    "intervalMs": 5500
+  },
+  "featuredCelebrityIds": [],
+  "centresSection": {
+    "eyebrow": "Centres of Excellence",
+    "title": [
+      "Centres of",
+      "Excellence"
+    ],
+    "lead": "27+ Next-Gen Cutting-Edge Industry Integrated Labs & Centres of Excellence",
+    "description": "Only Institute in India to have the World's 12 Foremost Industry Integrated labs including the Magnificent 7",
+    "intervalMs": 6500,
+    "action": {
+      "label": "Explore All Labs",
+      "href": "/centres"
+    }
+  },
+  "featuredCentreIds": [],
+  "clubsSection": {
+    "eyebrow": "Clubs & Activities",
+    "title": [
+      "An Institute of the Students,",
+      "for the Students, by the Students."
+    ],
+    "description": "Clubs and professional societies where students lead, create and compete.",
+    "marqueeSeconds": 45,
+    "action": {
+      "label": "Explore Clubs",
+      "href": "/clubs"
+    },
+    "secondaryAction": {
+      "label": "Professional Societies",
+      "href": "/clubs/professional-societies"
+    }
+  },
+  "featuredClubIds": [],
+  "eventsSection": {
+    "eyebrow": "Events & Notifications",
+    "title": [
+      "What's happening",
+      "at EIT"
+    ],
+    "description": "Upcoming events and the latest notices, in one place.",
+    "intervalMs": 6000,
+    "noticeStepMs": 3500,
+    "eventsAction": {
+      "label": "All Events",
+      "href": "/events"
+    },
+    "noticesAction": {
+      "label": "All Circulars",
+      "href": "/academics/circulars"
+    },
+    "maxNotices": 6
+  },
+  "featuredEventIds": [],
+  "heroTimeThemes": {
+    "morning": {
+      "name": "Morning",
+      "accent": "#F5ED8F",
+      "scrim": {
+        "side": 0.62,
+        "edge": 0.5
+      },
+      "fallback": "radial-gradient(90% 70% at 80% 105%, rgba(245,237,143,0.28) 0%, transparent 60%), linear-gradient(160deg, #2a5b7e 0%, #17324d 68%)"
+    },
+    "afternoon": {
+      "name": "Afternoon",
+      "accent": "#CFE7EC",
+      "scrim": {
+        "side": 0.6,
+        "edge": 0.5
+      },
+      "fallback": "radial-gradient(90% 70% at 80% 105%, rgba(207,231,236,0.26) 0%, transparent 60%), linear-gradient(160deg, #245b78 0%, #17324d 70%)"
+    },
+    "evening": {
+      "name": "Evening",
+      "accent": "#F3C4AA",
+      "scrim": {
+        "side": 0.66,
+        "edge": 0.55
+      },
+      "fallback": "radial-gradient(90% 70% at 80% 105%, rgba(243,196,170,0.3) 0%, transparent 60%), linear-gradient(160deg, #3b3a5e 0%, #17324d 70%)"
+    },
+    "night": {
+      "name": "Night",
+      "accent": "#C8A5C9",
+      "scrim": {
+        "side": 0.72,
+        "edge": 0.6
+      },
+      "fallback": "radial-gradient(90% 70% at 80% 105%, rgba(200,165,201,0.22) 0%, transparent 60%), linear-gradient(160deg, #0f2135 0%, #0a1725 80%)"
+    }
+  },
+  "heroSettings": {
+    "intervalMs": 7000,
+    "keywords": [
+      "People",
+      "Ideas",
+      "Technology",
+      "Impact"
+    ]
+  },
+  "placementsSection": {
+    "eyebrow": "Placements & Achievements",
+    "title": [
+      "Where careers",
+      "begin"
+    ],
+    "description": "Meet students who turned campus learning into careers, and the recruiters who welcome them.",
+    "intervalMs": 6000,
+    "action": {
+      "label": "Placement Overview",
+      "href": "/placements"
+    },
+    "secondaryAction": {
+      "label": "Placement Brochure",
+      "href": "/placements/brochure"
+    }
+  },
+  "featuredStatisticIds": [],
+  "featuredRecruiterIds": [],
+  "podcastsSection": {
+    "eyebrow": "Podcasts & Talks",
+    "title": [
+      "Conversations",
+      "worth hearing"
+    ],
+    "description": "Talks and podcast episodes with alumni, industry experts and faculty.",
+    "intervalMs": 7000,
+    "action": {
+      "label": "All Episodes",
+      "href": "/podcasts"
+    }
+  },
+  "featuredEpisodeIds": [],
+  "programsSection": {
+    "eyebrow": "Our programs",
+    "title": [
+      "Specialises in Next-Generation",
+      "Courses, Programmes & Technologies"
+    ],
+    "description": "Explore our programs in engineering, computer applications and management, designed to help you build in-demand skills and shape a successful future.",
+    "intro": "From engineering to management, our diverse range of programs empowers you to learn, grow and make an impact.",
+    "intervalMs": 6000,
+    "action": {
+      "label": "Explore All Programs",
+      "href": "/programs"
+    }
+  },
+  "featuredProgramSlugs": [
+    "btech",
+    "mtech",
+    "bca",
+    "mca",
+    "bba",
+    "mba"
+  ],
+  "storiesSection": {
+    "eyebrow": "Voices of EIT",
+    "title": [
+      "Stories",
+      "That Inspire"
+    ],
+    "script": [
+      "Real",
+      "People",
+      "Real Impact"
+    ],
+    "intervalMs": 7000
+  },
+  "featuredStoryIds": [],
+  "studentWorkSection": {
+    "eyebrow": "Student Work",
+    "title": [
+      "The Human Technology :",
+      "A Wholesome Engineering Perspective"
+    ],
+    "description": "Projects from classrooms, labs and clubs, made by the people who study here.",
+    "intervalMs": 5500,
+    "action": {
+      "label": "See All Student Work",
+      "href": "/student-work"
+    }
+  },
+  "featuredProjectIds": [
+    "startup-circuit-crate",
+    "startup-deval-technologies",
+    "project-third-eye-for-blind",
+    "project-humanoid-robot",
+    "project-medimap",
+    "project-gas-leakage-detection-and-alert-system"
+  ],
+  "whyEitSection": {
+    "eyebrow": "Why EIT",
+    "title": [
+      "Why",
+      "Echelon?"
+    ],
+    "description": "Thirteen reasons students choose Echelon Institute of Technology.",
+    "action": {
+      "label": "About EIT",
+      "href": "/about"
+    }
+  }
+}

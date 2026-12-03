@@ -1,4 +1,4 @@
-import type { HistoryMilestone } from "@/data/about/history";
+import type { HistoryMilestone } from "@/types/data/about/history";
 import { RichHtml } from "@/components/ui/RichHtml";
 
 /**

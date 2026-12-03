@@ -1,5 +1,5 @@
 import { Check, Download, FlaskConical, GraduationCap } from "lucide-react";
-import type { DepartmentContent, Issue } from "@/data/departments/content";
+import type { DepartmentContent, Issue } from "@/types/data/departments/content";
 import { cn } from "@/lib/utils";
 
 const card = "rounded-2xl border border-primary/10 bg-card p-6";
@@ -209,36 +209,6 @@ export function DepartmentSectionContent({ slug, content }: { slug: string; cont
 
     case "innovation-in-teaching-learning":
       return content.innovation ? <Points {...content.innovation} /> : <NotAvailable what="Innovation in teaching and learning" />;
-
-    case "placement-data":
-      return content.placement ? (
-        <div>
-          <p className="max-w-2xl text-lg leading-relaxed text-muted-foreground">{content.placement.intro}</p>
-          {content.placement.stats.length > 0 && <dl className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
-            {content.placement.stats.map((stat, index) => (
-              <div key={stat.label} data-anim="card" className={cn("rounded-2xl p-5 text-primary", ["bg-eit-mist", "bg-[#F6EBD7]", "bg-[#E4EFE6]", "bg-[#EADFF0]"][index % 4])}>
-                <dd className="text-4xl leading-none font-extrabold tracking-tight">{stat.value}</dd>
-                <dt className="mt-2 text-sm font-semibold">{stat.label}</dt>
-              </div>
-            ))}
-          </dl>}
-          {content.placement.table && (
-            <div data-anim="card" className="mt-6 overflow-x-auto rounded-xl border border-primary/15 bg-card">
-              <table className="w-full min-w-[32rem] text-left text-sm">
-                <thead className="bg-eit-surface text-primary">
-                  <tr>{content.placement.table.columns.map((c) => <th key={c} scope="col" className="px-4 py-3 font-semibold">{c}</th>)}</tr>
-                </thead>
-                <tbody>
-                  {content.placement.table.rows.map((row) => (
-                    <tr key={row.join("|")} className="border-t border-primary/10">{row.map((cell, i) => <td key={i} className={cn("px-4 py-3 text-primary/85", i === 0 && "font-semibold text-primary")}>{cell}</td>)}</tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          )}
-          {content.placement.note && <p className="mt-5 text-sm text-muted-foreground">{content.placement.note}</p>}
-        </div>
-      ) : <NotAvailable what="Placement data" />;
 
     default:
       return null;

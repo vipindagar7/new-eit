@@ -15,6 +15,8 @@ import { getRouteMetadata } from "@/lib/metadata";
 import { getSeoMetadata } from "@/lib/seo";
 import { PageContentBlocks } from "@/components/pages/PageContentBlocks";
 import { PageSections } from "@/components/pages/PageSections";
+import { DepartmentOverview } from "@/components/pages/DepartmentOverview";
+import { departmentContent } from "@/data/departments/content";
 
 // Departments added in the CMS are rendered on first visit.
 export const dynamicParams = true;
@@ -65,11 +67,13 @@ export default async function Page(props: PageProps<"/departments/[department]">
         name="default"
         bg="surface"
         eyebrow={department.shortName}
-        title={["Notices &", "resources"]}
-        description="Everything on file for this department so far, with its own sections just a click away."
+        title={["About the", "department"]}
+        description="Overview, programmes, highlights, notices and resources."
       >
         <DepartmentPageShell department={department}>
           <div className="space-y-16">
+            {departmentContent[department.slug] && <DepartmentOverview content={departmentContent[department.slug]} />}
+
             {message && (
               <div>
                 <h3 className="text-lg font-bold text-primary">A message from the HoD</h3>

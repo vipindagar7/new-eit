@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { RichHtml } from "@/components/ui/RichHtml";
-import type { Department } from "@/data/departments/departments";
+import type { Department } from "@/types/data/departments/departments";
 import { sectionIcons } from "./section-icons";
 
 interface DepartmentSectionGridProps {

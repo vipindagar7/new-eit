@@ -15,7 +15,7 @@ import {
   NavigationMenuTrigger,
   navigationMenuTriggerStyle,
 } from "@/components/ui/navigation-menu";
-import type { SocialLink } from "@/data/site/social";
+import type { SocialLink } from "@/types/data/site/social";
 import type { NavItem, NavLink } from "@/types";
 import { easing } from "@/lib/animations";
 import type { LogoAssets } from "@/lib/assets";

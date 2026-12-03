@@ -117,7 +117,7 @@ export default async function Page() {
                       )}
                     </Block>
 
-                    <Block id="why-eit" eyebrow="Why EIT" title={["Reasons to", "choose EIT"]} more={{ href: "/about/why-eit", label: `All ${allWhyEitPoints.length} reasons` }}>
+                    <Block id="why-eit" eyebrow="Why EIT" title={["Why", "Echelon?"]} more={{ href: "/about/why-eit", label: `All ${allWhyEitPoints.length} reasons` }}>
                       <WhyEitCards points={allWhyEitPoints} initialVisible={6} columns={2} />
                     </Block>
 

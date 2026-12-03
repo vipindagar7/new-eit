@@ -37,8 +37,8 @@ export async function getAlumniDirectory(): Promise<AlumniPerson[]> {
     // No CMS: the Alumni Placement Record in data.js (alumni.records), newest batch first, highest package first.
     return alumniRecords
       .map((r, i) => ({ r, i }))
-      .sort((a, b) => b.r.batch.localeCompare(a.r.batch) || a.i - b.i)
-      .map(({ r }) => ({ id: r.id, name: r.name, batch: r.batch, company: r.company || undefined, role: [r.role, r.package, r.location].filter(Boolean).join(" · ") || undefined }));
+      .sort((a, b) => b.r.batch.localeCompare(a.r.batch) || Number(Boolean(b.r.featured)) - Number(Boolean(a.r.featured)) || a.i - b.i)
+      .map(({ r }) => ({ id: r.id, name: r.name, batch: r.batch, company: r.company || undefined, role: [r.programme, r.role, r.package, r.location].filter(Boolean).join(" · ") || undefined, photo: r.photo ? { src: r.photo.src, alt: r.photo.alt } : undefined }));
   }
   return rows
     .sort((a, b) => String(b.batch).localeCompare(String(a.batch)) || (a.sortOrder ?? 0) - (b.sortOrder ?? 0))

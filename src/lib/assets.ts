@@ -6,7 +6,8 @@
  */
 import { publicFileExists } from "@/lib/public-files";
 import { featuredProgramSlugs } from "@/data/home/programs";
-import { programs, type ResolvedProgram } from "@/data/programs/programs";
+import { programs } from "@/data/programs/programs";
+import type { ResolvedProgram } from "@/types/data/programs/programs";
 
 const exists = publicFileExists;
 

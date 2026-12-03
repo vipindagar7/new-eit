@@ -19,6 +19,7 @@ import {
   getStories,
 } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
+import { placements } from "@/data/data.js";
 
 const path = "/placements";
 
@@ -69,6 +70,33 @@ export default async function Page() {
                   </dl>
                 </PageSection>
               )
+            ),
+          },
+          {
+            slug: "batch-placements",
+            node: placements.batchPlacements.length > 0 && (
+              <PageSection name="default" eyebrow="Batch-wise" title={["Placement", "by batch"]}>
+                <div id="batch-placements" className="grid gap-8">
+                  {placements.batchPlacements.map((t) => (
+                    <div key={t.id}>
+                      <h3 className="text-lg font-bold text-primary">{t.programme}</h3>
+                      <div className="mt-3 overflow-x-auto rounded-2xl border border-primary/10">
+                        <table className="w-full min-w-[36rem] text-left text-sm">
+                          <thead className="bg-eit-surface text-primary">
+                            <tr>{t.columns.map((c) => <th key={c} scope="col" className="px-4 py-3 font-semibold">{c}</th>)}</tr>
+                          </thead>
+                          <tbody>
+                            {t.rows.map((row) => (
+                              <tr key={row[0]} className="border-t border-primary/10">{row.map((cell, i) => <td key={i} className="px-4 py-3 tabular-nums">{cell}</td>)}</tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                      {t.note && <p className="mt-3 text-sm text-muted-foreground">{t.note}</p>}
+                    </div>
+                  ))}
+                </div>
+              </PageSection>
             ),
           },
           {

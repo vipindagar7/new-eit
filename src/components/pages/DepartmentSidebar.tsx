@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { Department } from "@/data/departments/departments";
+import type { Department } from "@/types/data/departments/departments";
 import { cn } from "@/lib/utils";
 
 interface DepartmentSidebarProps {

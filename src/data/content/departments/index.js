@@ -2,13 +2,13 @@
 // This index turns them into departments.content (per-slug sections) and departments.messages (HoD messages),
 // which is what the rest of the site reads through src/data/data.js.
 
-import { department as cse } from "./cse.js";
-import { department as dca } from "./dca.js";
-import { department as has } from "./has.js";
-import { department as dms } from "./dms.js";
-import { department as me } from "./me.js";
-import { department as ece } from "./ece.js";
-import { department as civil } from "./civil.js";
+import cse from "./cse.json" with { type: "json" };
+import dca from "./dca.json" with { type: "json" };
+import has from "./has.json" with { type: "json" };
+import dms from "./dms.json" with { type: "json" };
+import me from "./me.json" with { type: "json" };
+import ece from "./ece.json" with { type: "json" };
+import civil from "./civil.json" with { type: "json" };
 
 export const departmentFiles = [cse, dca, has, dms, me, ece, civil];
 

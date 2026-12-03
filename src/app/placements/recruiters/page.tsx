@@ -30,10 +30,10 @@ export default async function Page() {
                   {recruiters.length > 0 ? (
                     <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
                       {recruiters.map((recruiter) => (
-                        <li key={recruiter.id} data-anim="card" className="grid h-24 place-items-center rounded-2xl border border-primary/10 bg-card px-4 text-center">
+                        <li key={recruiter.id} data-anim="card" className="grid h-24 place-items-center rounded-2xl border border-primary/10 bg-white px-4 text-center">
                           {recruiter.logo?.ready ? (
                             // eslint-disable-next-line @next/next/no-img-element
-                            <img src={recruiter.logo.src} alt={recruiter.logo.alt} className="max-h-10 w-auto object-contain" loading="lazy" />
+                            <img src={recruiter.logo.src} alt={recruiter.logo.alt} className="max-h-12 max-w-full object-contain" loading="lazy" />
                           ) : (
                             <span className="text-sm font-semibold text-primary">{recruiter.name}</span>
                           )}

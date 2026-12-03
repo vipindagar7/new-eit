@@ -7,7 +7,7 @@ import { FadeIn } from "@/components/animations/FadeIn";
 import { TextReveal } from "@/components/animations/TextReveal";
 import { Button } from "@/components/ui/button";
 import { RichHtml } from "@/components/ui/RichHtml";
-import type { HeroSlide, TimeThemeStyle } from "@/data/home/hero";
+import type { HeroSlide, TimeThemeStyle } from "@/types/data/home/hero";
 
 interface HeroContentProps {
   slide: HeroSlide;

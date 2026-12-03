@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import type { Department } from "@/data/departments/departments";
+import type { Department } from "@/types/data/departments/departments";
 import { getPageSettings, getSidebarItems } from "@/lib/page-config";
 import { DepartmentSidebar } from "./DepartmentSidebar";
 

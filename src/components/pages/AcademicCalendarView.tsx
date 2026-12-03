@@ -2,7 +2,8 @@
 
 import { useMemo, useState } from "react";
 import { CalendarDays, ChevronLeft, ChevronRight, Download, ExternalLink, LayoutGrid, List } from "lucide-react";
-import { entryTypes, type CalendarEntry, type CalendarEntryType, type CalendarSession } from "@/data/academics/academic-calendar";
+import { entryTypes } from "@/data/academics/academic-calendar";
+import type { CalendarEntry, CalendarEntryType, CalendarSession } from "@/types/data/academics/academic-calendar";
 import { cn } from "@/lib/utils";
 
 const WEEK = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
@@ -229,6 +230,55 @@ export function AcademicCalendarView({ sessions, initialId, note }: { sessions: 
             </div>
           )}
           {note && <p className="text-xs text-muted-foreground">{note}</p>}
+          {session.notes && session.notes.length > 0 && (
+            <div className="rounded-2xl bg-eit-surface p-5">
+              <h3 className="text-base font-bold text-primary">Important notes</h3>
+              <ol className="mt-2 list-[lower-alpha] space-y-1.5 pl-5 text-sm leading-relaxed text-foreground/85">
+                {session.notes.map((n) => <li key={n}>{n}</li>)}
+              </ol>
+            </div>
+          )}
+          {session.weeks && session.weeks.length > 0 && (
+            <div>
+              <h3 className="text-base font-bold text-primary">Week by week</h3>
+              <div className="mt-3 overflow-x-auto rounded-2xl border border-primary/10 bg-card">
+                <table className="w-full min-w-[44rem] text-left text-sm">
+                  <thead className="bg-primary text-primary-foreground">
+                    <tr>
+                      <th scope="col" className="px-3 py-2.5 font-semibold">Week</th>
+                      <th scope="col" className="px-3 py-2.5 font-semibold">Month</th>
+                      <th scope="col" className="px-3 py-2.5 font-semibold">Dates (Mon–Sun)</th>
+                      <th scope="col" className="px-3 py-2.5 font-semibold">Working days</th>
+                      <th scope="col" className="px-3 py-2.5 font-semibold">Academic days</th>
+                      <th scope="col" className="px-3 py-2.5 font-semibold">Activities / holidays</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {session.weeks.map((w) => (
+                      <tr key={w.week} className="border-t border-primary/10 align-top even:bg-eit-surface/50">
+                        <td className="px-3 py-2 tabular-nums">{w.week}</td>
+                        <td className="px-3 py-2">{w.month}</td>
+                        <td className="px-3 py-2 tabular-nums">{w.dates}</td>
+                        <td className="px-3 py-2 tabular-nums">{w.working}</td>
+                        <td className="px-3 py-2 tabular-nums">{w.academic}</td>
+                        <td className="px-3 py-2">{w.activities}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                  {session.totals && (
+                    <tfoot>
+                      <tr className="border-t-2 border-primary/20 font-bold text-primary">
+                        <td className="px-3 py-2" colSpan={3}>Total days</td>
+                        <td className="px-3 py-2 tabular-nums">{session.totals.working}</td>
+                        <td className="px-3 py-2 tabular-nums">{session.totals.academic}</td>
+                        <td />
+                      </tr>
+                    </tfoot>
+                  )}
+                </table>
+              </div>
+            </div>
+          )}
         </>
       ) : (
         <p className="rounded-2xl border border-dashed border-primary/20 p-6 text-sm text-muted-foreground">

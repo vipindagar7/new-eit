@@ -1,6 +1,7 @@
 import { cmsFetch } from "@/lib/cms";
 import { home as homeData } from "@/data/data.js";
-import { whyEitPoints as localWhyEitPoints, type WhyEitPoint } from "@/data/home/whyEit";
+import { whyEitPoints as localWhyEitPoints } from "@/data/home/whyEit";
+import type { WhyEitPoint } from "@/types/data/home/whyEit";
 
 /**
  * Content for the Why EIT cards and the workflow strip, CMS-managed from Site Builder -> Why EIT

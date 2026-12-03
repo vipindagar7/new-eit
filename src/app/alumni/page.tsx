@@ -11,7 +11,7 @@ import { PageSections } from "@/components/pages/PageSections";
 import { QuickLinksGrid } from "@/components/pages/QuickLinksGrid";
 import { SectionNote } from "@/components/pages/SectionNote";
 import { getAlumniDirectory } from "@/lib/campus";
-import { alumniSpotlight, alumniSummary } from "@/data/alumni/alumni";
+import { alumniSpotlight, alumniSummary, alumniThroughTheYears } from "@/data/alumni/alumni";
 import { AlumniSpotlight } from "@/components/pages/AlumniSpotlight";
 import { getCelebrities } from "@/lib/content";
 import { toResolved } from "@/lib/events";
@@ -64,6 +64,26 @@ export default async function Page() {
                     <li key={company} className="rounded-full border border-primary/15 bg-card px-3.5 py-1.5 text-sm font-semibold text-primary">{company}</li>
                   ))}
                 </ul>
+                {alumniThroughTheYears.length > 0 && (
+                  <div className="mt-14">
+                    <h3 className="text-2xl font-extrabold tracking-tight text-primary">Alumni through the years</h3>
+                    <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+                      {alumniThroughTheYears.map((a, i) => (
+                        <li key={a.id} data-anim="card" className="overflow-hidden rounded-2xl border border-primary/10 bg-card">
+                          <div className="relative aspect-[4/5] [container-type:inline-size]">
+                            <SmartImage image={toResolved(a.photo)} accent={ACCENTS[i % ACCENTS.length]} label={initials(a.name)} sizes="(min-width: 1024px) 18vw, 45vw" />
+                          </div>
+                          <div className="p-4">
+                            <p className="font-bold text-primary">{a.name}</p>
+                            <p className="mt-0.5 text-xs text-muted-foreground">{[a.programme, a.role].filter(Boolean).join(" · ")}</p>
+                            <p className="mt-1 text-sm font-semibold text-primary/80">{a.company}</p>
+                            {a.package && a.package !== "N/A" && <p className="mt-1 text-xs font-bold text-primary">{a.package}</p>}
+                          </div>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
                 {alumniSpotlight.length > 0 && (
                   <div className="mt-14">
                     <h3 className="text-2xl font-extrabold tracking-tight text-primary">Alumni spotlight</h3>

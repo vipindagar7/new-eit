@@ -13,7 +13,7 @@ import {
   Users,
   type LucideIcon,
 } from "lucide-react";
-import type { SectionIconKey } from "@/data/departments/departments";
+import type { SectionIconKey } from "@/types/data/departments/departments";
 
 /** Icon per department-section key, so the data file stays free of React components. */
 export const sectionIcons: Record<SectionIconKey, LucideIcon> = {

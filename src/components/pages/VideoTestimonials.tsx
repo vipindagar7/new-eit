@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Film, Play } from "lucide-react";
-import type { VideoTestimonial } from "@/data/students/testimonials";
+import type { VideoTestimonial } from "@/types/data/students/testimonials";
 import { cn } from "@/lib/utils";
 
 const youtubeId = (v: VideoTestimonial) => v.embed?.split("/embed/")[1]?.split("?")[0] ?? v.url.split("/shorts/")[1]?.split("?")[0];

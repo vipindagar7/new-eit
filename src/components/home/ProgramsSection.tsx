@@ -6,7 +6,7 @@ import { ArrowRight } from "lucide-react";
 import { BrandMark } from "@/components/layout/BrandMark";
 import { Container } from "@/components/layout/Container";
 import { programsSection } from "@/data/home/programs";
-import type { ResolvedProgram } from "@/data/programs/programs";
+import type { ResolvedProgram } from "@/types/data/programs/programs";
 import { useCarousel } from "@/hooks/use-carousel";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { CarouselControls } from "./CarouselControls";

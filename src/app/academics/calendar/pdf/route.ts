@@ -1,5 +1,6 @@
 import { PDFDocument, StandardFonts, rgb, degrees, type PDFFont, type PDFPage } from "pdf-lib";
-import { academicCalendar, type CalendarEntry } from "@/data/academics/academic-calendar";
+import { academicCalendar } from "@/data/academics/academic-calendar";
+import type { CalendarEntry } from "@/types/data/academics/academic-calendar";
 import { siteConfig } from "@/data/site/site";
 
 /**

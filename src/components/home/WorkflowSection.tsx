@@ -22,9 +22,6 @@ export async function WorkflowSection() {
         <div className="mx-auto mt-8 max-w-6xl rounded-[2rem] border border-primary/10 bg-card px-5 py-10 shadow-[0_24px_48px_-36px_rgba(23,50,77,0.5)] sm:px-8 lg:py-14">
           <WorkflowStrip />
         </div>
-        <p className="mx-auto mt-6 max-w-3xl text-center text-sm font-bold tracking-wide text-eit-brick uppercase">
-          Next-gen cutting edge industry integrated labs &amp; centres of excellence
-        </p>
       </Container>
     </section>
   );

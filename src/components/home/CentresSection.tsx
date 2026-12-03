@@ -32,7 +32,7 @@ const SPIN_SECONDS = 56;
  * the orbit becomes a two-column grid of the same badges.
  */
 export function CentresSection({ centres, variant = "ring" }: { centres: CentreView[]; variant?: "ring" | "grid" }) {
-  const { eyebrow, title, description, action } = centresSection;
+  const { eyebrow, title, description, lead, action } = centresSection;
   const [active, setActive] = useState<number | null>(null);
   const reduce = useReducedMotion();
   const total = centres.length;
@@ -49,7 +49,7 @@ export function CentresSection({ centres, variant = "ring" }: { centres: CentreV
     <section data-scroll-section="centres" aria-label="Centres of Excellence" className="overflow-hidden bg-eit-wash-mint py-12 text-primary lg:py-16">
       <Container className="grid items-center gap-8 md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
         <div className="max-w-xl">
-          <SectionHeading eyebrow={eyebrow} title={title} description={description} />
+          <SectionHeading eyebrow={eyebrow} title={title} lead={lead} description={description} />
           <ul className="mt-6 hidden flex-wrap gap-2 md:flex">
             {centres.map((centre, index) => (
               <li key={centre.id}>
@@ -140,7 +140,7 @@ export function CentresSection({ centres, variant = "ring" }: { centres: CentreV
                       style={{ borderColor: centre.accent }}
                     >
                       <span className="relative block size-full overflow-hidden rounded-[26%] [container-type:inline-size]">
-                        <SmartImage image={centre.image} accent={centre.accent} label={pad(index + 1)} sizes="12rem" />
+                        <CentreArt centre={centre} label={pad(index + 1)} sizes="12rem" />
                       </span>
                       <span
                         aria-hidden
@@ -166,7 +166,7 @@ export function CentresSection({ centres, variant = "ring" }: { centres: CentreV
                     style={{ borderColor: centre.accent }}
                   >
                     <span className="relative block size-full overflow-hidden rounded-[26%] [container-type:inline-size]">
-                      <SmartImage image={centre.image} accent={centre.accent} label={pad(index + 1)} sizes="45vw" />
+                      <CentreArt centre={centre} label={pad(index + 1)} sizes="45vw" />
                     </span>
                   </span>
                   {/* The name sits under the picture, not on it, so it stays readable on small screens. */}
@@ -184,12 +184,12 @@ export function CentresSection({ centres, variant = "ring" }: { centres: CentreV
 
 /** The plain alternative to the ring: a responsive grid of cards, each with the centre's picture, name, summary and link. */
 function CentresGrid({ centres }: { centres: CentreView[] }) {
-  const { eyebrow, title, description } = centresSection;
+  const { eyebrow, title, description, lead } = centresSection;
   return (
     <section data-scroll-section="centres" aria-label="Centres of Excellence" className="overflow-hidden bg-eit-wash-mint py-12 text-primary lg:py-16">
       <Container>
         <div className="max-w-2xl">
-          <SectionHeading eyebrow={eyebrow} title={title} description={description} />
+          <SectionHeading eyebrow={eyebrow} title={title} lead={lead} description={description} />
         </div>
         <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {centres.map((centre, index) => (
@@ -213,4 +213,17 @@ function CentresGrid({ centres }: { centres: CentreView[] }) {
       </Container>
     </section>
   );
+}
+
+/** A lab's logo on white when it has one, otherwise its photo. */
+function CentreArt({ centre, label, sizes }: { centre: CentreView; label: string; sizes: string }) {
+  if (centre.logo) {
+    return (
+      <span className="grid size-full place-items-center bg-white p-[14%]">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={centre.logo} alt={`${centre.partner ?? centre.name} logo`} className="size-full object-contain" loading="lazy" />
+      </span>
+    );
+  }
+  return <SmartImage image={centre.image} accent={centre.accent} label={label} sizes={sizes} />;
 }

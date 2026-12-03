@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { BrandMark } from "@/components/layout/BrandMark";
 import { Button } from "@/components/ui/button";
 import { RichHtml } from "@/components/ui/RichHtml";
-import type { AboutContent as AboutContentData } from "@/data/home/about";
+import type { AboutContent as AboutContentData } from "@/types/data/home/about";
 import { cn } from "@/lib/utils";
 
 /** Heading, copy and actions. Every piece carries `data-about-item` so the scroll timeline can stagger it in. */

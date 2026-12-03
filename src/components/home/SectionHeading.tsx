@@ -6,6 +6,8 @@ interface SectionHeadingProps {
   /** Parts of the headline. They run on one line and wrap only when the line is too long. */
   title: string[];
   description?: string;
+  /** Optional bold line shown above the description. */
+  lead?: string;
   /** "dark" for navy sections. */
   tone?: "light" | "dark";
   /** Show the last title line in the muted colour, as in the Programs design. */
@@ -15,7 +17,7 @@ interface SectionHeadingProps {
 }
 
 /** Eyebrow + large headline + optional intro. Used by every homepage section for a consistent voice. */
-export function SectionHeading({ eyebrow, title, description, tone = "light", mutedLast = false, className, as: Tag = "h2" }: SectionHeadingProps) {
+export function SectionHeading({ eyebrow, title, description, lead, tone = "light", mutedLast = false, className, as: Tag = "h2" }: SectionHeadingProps) {
   const dark = tone === "dark";
   return (
     <div data-anim="heading" className={className}>
@@ -40,8 +42,9 @@ export function SectionHeading({ eyebrow, title, description, tone = "light", mu
           </span>
         ))}
       </Tag>
+      {lead && <p className={cn("mt-6 max-w-xl text-lg font-semibold leading-snug", dark ? "text-white" : "text-foreground")}>{lead}</p>}
       {description && (
-        <p className={cn("mt-6 max-w-md text-lg leading-relaxed", dark ? "text-white/80" : "text-muted-foreground")}>{description}</p>
+        <p className={cn(lead ? "mt-2" : "mt-6", "max-w-md text-lg leading-relaxed", dark ? "text-white/80" : "text-muted-foreground")}>{description}</p>
       )}
     </div>
   );

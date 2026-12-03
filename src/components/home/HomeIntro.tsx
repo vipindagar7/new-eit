@@ -3,7 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { Container } from "@/components/layout/Container";
 import { aboutContent } from "@/data/home/about";
-import { heroSettings, heroTimeThemes, type ResolvedHeroSlide } from "@/data/home/hero";
+import { heroSettings, heroTimeThemes } from "@/data/home/hero";
+import type { ResolvedHeroSlide } from "@/types/data/home/hero";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { AboutCard, AboutContent } from "./AboutContent";
 import { HeroBackground } from "./HeroBackground";
@@ -133,7 +134,7 @@ export function HomeIntro({ slides }: HomeIntroProps) {
                 <SplitImage {...splitProps} variant="static" />
                 <AboutCard words={aboutContent.card} className="absolute -right-1 bottom-6 w-32 p-4 sm:w-40" />
               </div>
-              <p className="mt-4 text-right text-sm text-muted-foreground">{aboutContent.caption}</p>
+              {aboutContent.caption && <p className="mt-4 text-right text-sm text-muted-foreground">{aboutContent.caption}</p>}
             </div>
           </Container>
         </section>

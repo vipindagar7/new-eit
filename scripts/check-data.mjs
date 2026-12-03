@@ -132,7 +132,7 @@ function check(data, FIELDS, depts) {
   const highestStat = stats.find((s) => /highest/i.test(s.label));
   const highest = lpa(highestStat?.value);
   const packages = [];
-  for (const r of data.alumni.records ?? []) if (lpa(r.package) != null) packages.push({ v: lpa(r.package), where: `alumni: ${r.name ?? r.id}` });
+  // Alumni packages are today's salaries (Alumni Magazine), not campus offers, so they are not compared with "Highest package".
   for (const s of data.placements.successStories ?? []) if (lpa(s.package) != null) packages.push({ v: lpa(s.package), where: `success story: ${s.name}` });
   walk(data, (text, path) => {
     const m = text.match(/highest[^.]{0,40}?(\d+(?:\.\d+)?)\s*(?:LPA|lakh)/i);
