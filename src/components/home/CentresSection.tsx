@@ -6,7 +6,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { RichHtml } from "@/components/ui/RichHtml";
-import { centresSection } from "@/data/home/centres";
+import { centresSection } from "@/lib/data/home/centres";
 import { cn } from "@/lib/utils";
 import type { CentreView } from "@/types/sections";
 import { SectionHeading } from "./SectionHeading";

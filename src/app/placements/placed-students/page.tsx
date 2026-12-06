@@ -7,7 +7,7 @@ import { PageSections } from "@/components/pages/PageSections";
 import { SectionNote } from "@/components/pages/SectionNote";
 import { SectionPageShell } from "@/components/pages/SectionPageShell";
 import { SmartImage, initials } from "@/components/home/SmartImage";
-import { programs } from "@/data/programs/programs";
+import { programs } from "@/lib/data/programs/programs";
 import { computePlacementStats, getCmsOnlyPrograms, getPlacedStudents } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
 import { cn } from "@/lib/utils";

@@ -31,7 +31,7 @@ export function CarouselControls({
 }: CarouselControlsProps) {
   const style =
     tone === "dark"
-      ? "border border-white/40 text-white hover:bg-white/15 hover:text-white"
+      ? "border border-white/60 bg-white/10 text-white hover:bg-white/25 hover:text-white"
       : "border border-primary/25 text-primary hover:bg-primary/5";
 
   return (

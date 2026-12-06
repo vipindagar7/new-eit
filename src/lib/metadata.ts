@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { getRoute } from "@/data/site/routes";
-import { siteConfig } from "@/data/site/site";
+import { getRoute } from "@/lib/data/site/routes";
+import { siteConfig } from "@/lib/data/site/site";
 
 /**
  * Per-route metadata derived from the route registry.

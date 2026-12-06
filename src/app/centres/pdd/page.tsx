@@ -8,7 +8,7 @@ import { PageSection } from "@/components/pages/PageSection";
 import { PageSections } from "@/components/pages/PageSections";
 import { QuickLinksGrid } from "@/components/pages/QuickLinksGrid";
 import { SectionPageShell } from "@/components/pages/SectionPageShell";
-import { trainingPathways } from "@/data/training/training";
+import { trainingPathways } from "@/lib/data/training/training";
 import { getCentres, getPddDivision } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
 

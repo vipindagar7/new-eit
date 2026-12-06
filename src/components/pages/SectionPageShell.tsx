@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import type { RouteGroup } from "@/types";
-import { getRoutesInGroup } from "@/data/site/routes";
+import { getRoutesInGroup } from "@/lib/data/site/routes";
 import { getAllPageSettings, getSidebarItems } from "@/lib/page-config";
 import { SectionShellFrame } from "./SectionShellFrame";
 

@@ -1,4 +1,5 @@
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
+import { Lens } from "@/components/ui/Lens";
 import { SmartImage, initials } from "@/components/home/SmartImage";
 import { PageHero } from "@/components/pages/PageHero";
 import { PageSections } from "@/components/pages/PageSections";
@@ -33,7 +34,7 @@ export default async function Page() {
                       {performers.map((performer) => (
                         <li key={performer.id} data-anim="card" className="text-center">
                           <div className="relative mx-auto aspect-square w-full max-w-28 overflow-hidden rounded-full [container-type:inline-size]">
-                            <SmartImage image={performer.photo} accent={performer.accent} label={initials(performer.name)} sizes="112px" />
+                            <Lens className="absolute inset-0" lensSize={64} zoomFactor={2.2}><SmartImage image={performer.photo} accent={performer.accent} label={initials(performer.name)} sizes="112px" /></Lens>
                           </div>
                           <p className="mt-3 text-sm font-semibold text-primary">{performer.name}</p>
                           <p className="text-xs text-muted-foreground">{performer.company}</p>

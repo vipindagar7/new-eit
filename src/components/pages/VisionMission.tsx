@@ -1,8 +1,8 @@
 import { Eye, Flag } from "lucide-react";
-import { visionMission } from "@/data/about/vision-mission";
+import { visionMission } from "@/lib/data/about/vision-mission";
 import { PageSection } from "@/components/pages/PageSection";
 
-/** Vision, mission and core values: two large cards side by side and a row of values. All wording comes from data.js. */
+/** Vision, mission and core values: two large cards side by side and a row of values. All wording comes from src/data. */
 /** `bare` drops the surrounding section and heading so the cards can sit inside another layout (the About overview). */
 export function VisionMission({ bare = false }: { bare?: boolean } = {}) {
   const { eyebrow, title, vision, mission, values } = visionMission;

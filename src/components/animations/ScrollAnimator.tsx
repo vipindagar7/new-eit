@@ -282,13 +282,13 @@ export function ScrollAnimator() {
 
           preset({ root, reveal, parallax });
 
-          // The EIT mark beside the section title draws itself as the section arrives.
-          const bars = gsap.utils.toArray<SVGElement>("[data-brand-bar]", root);
+          // The Echelon ball beside the section title rolls in as the section arrives.
+          const bars = gsap.utils.toArray<HTMLElement>("[data-brand-bar]", root);
           if (bars.length > 0) {
             gsap.fromTo(
               bars,
-              { scaleY: 0, opacity: 0 },
-              { scaleY: 1, opacity: 1, duration: 0.7, ease: "back.out(2)", stagger: 0.12, scrollTrigger: { trigger: bars[0], start: "top 88%", toggleActions: "play none none reverse" } },
+              { scale: 0.2, rotate: -180, opacity: 0 },
+              { scale: 1, rotate: 0, opacity: 1, duration: 0.8, ease: "back.out(1.8)", stagger: 0.12, scrollTrigger: { trigger: bars[0], start: "top 88%", toggleActions: "play none none reverse" } },
             );
           }
         });

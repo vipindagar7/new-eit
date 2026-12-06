@@ -6,14 +6,16 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { Button } from "@/components/ui/button";
-import { placementsSection } from "@/data/home/placements";
+import { placementsSection } from "@/lib/data/home/placements";
 import { useCarousel } from "@/hooks/use-carousel";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { easing } from "@/lib/animations";
 import { cn } from "@/lib/utils";
 import type { RecruiterView, StatView, StoryView } from "@/types/sections";
+import type { ResolvedImage } from "@/types";
 import { CarouselControls, SlideProgress } from "./CarouselControls";
 import { Marquee } from "./Marquee";
+import { Lens } from "@/components/ui/Lens";
 import { SectionHeading } from "./SectionHeading";
 import { SmartImage, initials } from "./SmartImage";
 
@@ -37,6 +39,11 @@ export interface PlacementHighlights {
  * on by itself, with a thumbnail strip, arrows and pause. Bottom: a ticker of recruiters. Empty parts do not render.
  */
 export function PlacementsSection({ stories, stats, recruiters, highlights }: PlacementsSectionProps) {
+  const norm = (v: string) => v.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const logoFor = (company: string) => {
+    const c = norm(company);
+    return recruiters.find((r) => r.logo?.ready && norm(r.name).length > 2 && (c === norm(r.name) || c.startsWith(norm(r.name))))?.logo;
+  };
   const { eyebrow, title, description, intervalMs, action, secondaryAction } = placementsSection;
   const total = stories.length;
   const reduceMotion = useMediaQuery("(prefers-reduced-motion: reduce)");
@@ -86,36 +93,35 @@ export function PlacementsSection({ stories, stats, recruiters, highlights }: Pl
           </div>
         </div>
 
-        {/* Story card: the poster is shown whole (contained over a blurred copy of itself); the text sits below it, never on it. */}
-        <div className="flex flex-col overflow-hidden rounded-[2rem] bg-primary text-white">
-          <div className="relative aspect-[4/3] w-full overflow-hidden bg-primary sm:aspect-[16/10]">
-            <AnimatePresence initial={false}>
-              <motion.div
-                key={current.id}
-                className="absolute inset-0 [container-type:inline-size]"
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: reduceMotion ? 0.01 : 0.7, ease: easing.out }}
-              >
-                <div aria-hidden className="absolute inset-0 scale-110 opacity-60 blur-2xl">
-                  <SmartImage image={current.photo} accent={current.accent} label="" sizes="200px" />
-                </div>
-                <SmartImage image={current.photo} accent={current.accent} label={initials(current.name)} sizes="(min-width: 1024px) 45vw, 100vw" imageClassName="object-contain" />
-              </motion.div>
-            </AnimatePresence>
-            <div className="absolute inset-x-0 top-0 z-10 flex items-center justify-between gap-4 bg-gradient-to-b from-primary/80 to-transparent p-4 sm:p-5">
-              <p className="text-sm font-semibold tabular-nums text-white/90">
+        {/* Story card: the poster sits whole in a framed panel (hover = Lens zoom); name and controls sit below it. */}
+        <div className="flex flex-col overflow-hidden rounded-[2rem] bg-primary text-white shadow-[0_30px_60px_-40px_rgba(23,50,77,0.9)]">
+          <div className="p-3 pb-0 sm:p-4 sm:pb-0">
+            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[1.5rem] bg-[radial-gradient(120%_90%_at_50%_0%,#26476b_0%,#122a44_55%,#0c1e33_100%)] ring-1 ring-white/10 sm:aspect-[16/10]">
+              <span aria-hidden className="absolute top-3 left-3 z-10 rounded-full bg-black/35 px-2.5 py-1 text-xs font-semibold tabular-nums text-white backdrop-blur-sm">
                 {pad(carousel.index + 1)} / {pad(total)}
-              </p>
-              <CarouselControls
-                label="story"
-                onPrev={carousel.prev}
-                onNext={carousel.next}
-                onTogglePause={carousel.togglePause}
-                userPaused={carousel.userPaused}
-                timed={carousel.timed}
-              />
+              </span>
+              <AnimatePresence initial={false}>
+                <motion.div
+                  key={current.id}
+                  className="absolute inset-0"
+                  initial={{ opacity: 0, scale: reduceMotion ? 1 : 1.03 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0 }}
+                  transition={{ duration: reduceMotion ? 0.01 : 0.6, ease: easing.out }}
+                >
+                  {current.photo?.ready ? (
+                    <Lens className="size-full" ariaLabel={`Zoom into ${current.name}'s poster`}>
+                      <div className="relative size-full p-3 [container-type:inline-size] sm:p-4">
+                        <div className="relative size-full">
+                          <SmartImage image={current.photo} accent={current.accent} label={initials(current.name)} sizes="(min-width: 1024px) 45vw, 100vw" imageClassName="object-contain drop-shadow-[0_18px_30px_rgba(0,0,0,0.45)]" />
+                        </div>
+                      </div>
+                    </Lens>
+                  ) : (
+                    <StoryNameCard story={current} logo={logoFor(current.company)} />
+                  )}
+                </motion.div>
+              </AnimatePresence>
             </div>
           </div>
 
@@ -135,34 +141,42 @@ export function PlacementsSection({ stories, stats, recruiters, highlights }: Pl
                   </p>
                   <h3 className="mt-3 text-[clamp(1.5rem,2.6vw,2.2rem)] leading-none font-extrabold tracking-[-0.04em]">{current.name}</h3>
                   <p className="mt-2 text-base font-medium text-white/85">{[current.role, current.batch].filter(Boolean).join(" · ")}</p>
-                  {current.story && <p className="mt-2 line-clamp-2 max-w-md text-sm text-white/75">{current.story}</p>}
+                  {current.story && current.photo?.ready && <p className="mt-2 line-clamp-2 max-w-md text-sm text-white/75">{current.story}</p>}
                 </motion.div>
               </AnimatePresence>
             </div>
 
             <div className="mt-4 flex items-center justify-between gap-4">
-              <ol aria-label="Choose a student" className="-my-1 flex min-w-0 gap-2 overflow-x-auto py-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+              <ol aria-label="Choose a student" className="flex min-w-0 flex-wrap items-center gap-1.5">
                 {stories.map((story, index) => {
                   const isActive = index === carousel.index;
                   return (
-                    <li key={story.id} className="shrink-0">
+                    <li key={story.id}>
                       <button
                         type="button"
                         onClick={() => carousel.goTo(index)}
                         aria-label={`Show ${story.name}, ${story.company}`}
                         aria-current={isActive ? "true" : undefined}
-                        className={cn(
-                          "relative block h-12 w-10 overflow-hidden rounded-lg border-2 transition-all [container-type:inline-size]",
-                          isActive ? "scale-105 border-white" : "border-transparent opacity-65 hover:opacity-100",
-                        )}
+                        className="grid h-6 place-items-center px-0.5"
                       >
-                        <SmartImage image={story.photo} accent={story.accent} label={initials(story.name)} sizes="48px" />
+                        <span className={cn("block h-2 rounded-full transition-all duration-300", isActive ? "w-6 bg-white" : "w-2 bg-white/35 hover:bg-white/70")} />
                       </button>
                     </li>
                   );
                 })}
               </ol>
-              <SlideProgress className="max-w-[9rem]" />
+              <div className="flex shrink-0 items-center gap-3">
+                <SlideProgress tone="dark" className="hidden w-20 sm:block" />
+                <CarouselControls
+                  tone="dark"
+                  label="story"
+                  onPrev={carousel.prev}
+                  onNext={carousel.next}
+                  onTogglePause={carousel.togglePause}
+                  userPaused={carousel.userPaused}
+                  timed={carousel.timed}
+                />
+              </div>
             </div>
           </div>
         </div>
@@ -220,5 +234,37 @@ export function PlacementsSection({ stories, stats, recruiters, highlights }: Pl
         </div>
       )}
     </section>
+  );
+}
+
+/** A story without a real photo: a clean branded card (initials, company, package) instead of placeholder art. */
+function StoryNameCard({ story, logo }: { story: StoryView; logo?: ResolvedImage }) {
+  const ctc = story.story?.match(/(\d[\d.,]*\s*(?:\+\s*)?(?:LPA|Cr\.?|Crore))/i)?.[1];
+  return (
+    <div className="relative flex size-full flex-col justify-center overflow-hidden px-6 sm:px-10">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/images/logo/echelon-ball.png" alt="" aria-hidden className="pointer-events-none absolute -right-[12%] -bottom-[18%] w-[62%] opacity-[0.13]" />
+      <div className="relative flex items-center gap-5 sm:gap-7">
+        <span
+          aria-hidden
+          className="grid size-20 shrink-0 place-items-center rounded-full text-2xl font-extrabold text-primary ring-4 ring-white/15 sm:size-28 sm:text-4xl"
+          style={{ backgroundColor: story.accent }}
+        >
+          {initials(story.name)}
+        </span>
+        <div className="min-w-0">
+          <p className="text-xs font-semibold tracking-[0.18em] text-white/60 uppercase">EIT alumnus · now at</p>
+          {logo ? (
+            <span className="mt-2 inline-flex h-12 items-center rounded-xl bg-white px-3 sm:h-14">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={logo.src} alt={`${story.company} logo`} className="h-8 w-auto max-w-[10rem] object-contain sm:h-10" />
+            </span>
+          ) : (
+            <p className="mt-1 text-[clamp(1.25rem,2.4vw,2rem)] leading-tight font-extrabold tracking-tight text-white">{story.company}</p>
+          )}
+          {ctc && <p className="mt-3 inline-flex rounded-full bg-eit-butter px-3 py-1 text-sm font-extrabold text-primary">CTC {ctc}</p>}
+        </div>
+      </div>
+    </div>
   );
 }

@@ -1,7 +1,7 @@
 /** Server-only: Campus Life extras, the alumni directory and career openings, from the CMS. */
 import { cmsAssetUrl, cmsFetch } from "./cms";
 import { todayIso } from "./dates";
-import { alumniRecords } from "@/data/alumni/alumni";
+import { alumniRecords } from "@/lib/data/alumni/alumni";
 import type { Img } from "./events";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -34,7 +34,7 @@ export interface AlumniPerson { id: string; name: string; batch: string; program
 export async function getAlumniDirectory(): Promise<AlumniPerson[]> {
   const rows = await cmsFetch<Row>("alumni");
   if (rows.length === 0) {
-    // No CMS: the Alumni Placement Record in data.js (alumni.records), newest batch first, highest package first.
+    // No CMS: the Alumni Placement Record in src/data (alumni.records), newest batch first, highest package first.
     return alumniRecords
       .map((r, i) => ({ r, i }))
       .sort((a, b) => b.r.batch.localeCompare(a.r.batch) || Number(Boolean(b.r.featured)) - Number(Boolean(a.r.featured)) || a.i - b.i)

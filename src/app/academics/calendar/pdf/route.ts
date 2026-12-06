@@ -1,12 +1,12 @@
 import { PDFDocument, StandardFonts, rgb, degrees, type PDFFont, type PDFPage } from "pdf-lib";
-import { academicCalendar } from "@/data/academics/academic-calendar";
-import type { CalendarEntry } from "@/types/data/academics/academic-calendar";
-import { siteConfig } from "@/data/site/site";
+import { academicCalendar } from "@/lib/data/academics/academic-calendar";
+import type { CalendarEntry } from "@/lib/data/academics/academic-calendar";
+import { siteConfig } from "@/lib/data/site/site";
 
 /**
  * GET /academics/calendar/pdf?session=<id>
  * The academic calendar of one session as an A4 PDF: institute letterhead (mark, name, approvals, address and
- * contact), the semester title, then a table of every entry. Generated from data.js academics.academicCalendar,
+ * contact), the semester title, then a table of every entry. Generated from src/data academics.academicCalendar,
  * so the PDF always matches the page.
  */
 

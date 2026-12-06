@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { allRoutes } from "@/data/site/routes";
+import { allRoutes } from "@/lib/data/site/routes";
 import { SITE_URL } from "@/lib/constants";
 import { cmsFetch } from "@/lib/cms";
 import { getOpenings } from "@/lib/campus";

@@ -11,7 +11,7 @@ import { CookieBanner } from "@/components/layout/CookieBanner";
 import { CustomCursor } from "@/components/layout/CustomCursor";
 import { PageCurlTransition } from "@/components/layout/PageCurlTransition";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
-import { siteConfig } from "@/data/site/site";
+import { siteConfig } from "@/lib/data/site/site";
 import { ALLOW_INDEXING, BRAND_COLOR, DEFAULT_TITLE, SITE_URL, TITLE_TEMPLATE } from "@/lib/constants";
 import { getSiteTheme } from "@/lib/content";
 import { getSiteSettings } from "@/lib/site-data";

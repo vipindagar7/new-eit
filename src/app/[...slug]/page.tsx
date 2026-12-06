@@ -4,7 +4,7 @@ import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { BlockRenderer } from "@/components/blocks/BlockRenderer";
 import { PageHero } from "@/components/pages/PageHero";
 import { PageSection } from "@/components/pages/PageSection";
-import { siteConfig } from "@/data/site/site";
+import { siteConfig } from "@/lib/data/site/site";
 import { getCmsPage, getCmsSeoSettings } from "@/lib/content";
 
 /**

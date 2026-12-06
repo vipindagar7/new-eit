@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Lens } from "@/components/ui/Lens";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
@@ -48,7 +49,7 @@ export default async function Page(props: { params: Promise<{ id: string }> }) {
                   <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
                     {album.photos.map((p, i) => (
                       <li key={i} data-anim="card" className="relative aspect-[4/3] overflow-hidden rounded-xl [container-type:inline-size]">
-                        <SmartImage image={toResolved(p)} accent="#CFE7EC" sizes="(min-width: 1024px) 24vw, 45vw" />
+                        <Lens className="absolute inset-0"><SmartImage image={toResolved(p)} accent="#CFE7EC" sizes="(min-width: 1024px) 24vw, 45vw" /></Lens>
                         {p.caption && <p className="absolute right-0 bottom-0 left-0 bg-gradient-to-t from-primary/80 to-transparent p-3 text-xs font-medium text-white">{p.caption}</p>}
                       </li>
                     ))}

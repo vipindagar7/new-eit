@@ -10,7 +10,7 @@ import { PageContentSection } from "@/components/pages/PageContentBlocks";
 import { PageSection } from "@/components/pages/PageSection";
 import { PageSections } from "@/components/pages/PageSections";
 import { SectionNote } from "@/components/pages/SectionNote";
-import { eventsSection } from "@/data/home/events";
+import { eventsSection } from "@/lib/data/home/events";
 import { getNotices } from "@/lib/content";
 import { formatRange } from "@/lib/dates";
 import { countdownEvent, getAllEvents, pastOf, upcomingOf } from "@/lib/events";

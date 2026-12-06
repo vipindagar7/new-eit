@@ -3,8 +3,8 @@
  * any department added in the CMS (Departments), with the extra sidebar pages the CMS adds to
  * each (Department Sections). A department added only in the CMS gets just its CMS sections.
  */
-import { departments as builtIn } from "@/data/departments/departments";
-import type { Department, DepartmentSection } from "@/types/data/departments/departments";
+import { departments as builtIn } from "@/lib/data/departments/departments";
+import type { Department, DepartmentSection } from "@/lib/data/departments/departments";
 import { cmsFetch } from "./cms";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any

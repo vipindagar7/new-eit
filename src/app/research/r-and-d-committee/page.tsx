@@ -1,5 +1,5 @@
 import { Check } from "lucide-react";
-import { rdAbout } from "@/data/research/committee";
+import { rdAbout } from "@/lib/data/research/committee";
 import { CommitteeTable } from "@/components/pages/CommitteeTable";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { PageHero } from "@/components/pages/PageHero";
@@ -9,7 +9,7 @@ import { PageContentBlocks } from "@/components/pages/PageContentBlocks";
 import { PageSection } from "@/components/pages/PageSection";
 import { QuickLinksGrid, type QuickLink } from "@/components/pages/QuickLinksGrid";
 import { SectionNote } from "@/components/pages/SectionNote";
-import { getRoutesInGroup } from "@/data/site/routes";
+import { getRoutesInGroup } from "@/lib/data/site/routes";
 import { getRdCommittee } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
 

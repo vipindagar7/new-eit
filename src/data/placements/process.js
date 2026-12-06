@@ -1,11 +1,24 @@
-// Content for this area lives here — never inside components.
-// The content shown by this area lives in src/data/content/ (file named below) and reaches here through src/data/data.js.
-// Section in data.js: placements.process
-// File: src/data/content/placements/process.json
-/** @typedef {import("@/types/data/placements/process").PlacementStep} PlacementStep */
-
-import { placements as placementsData } from "../data.js";
-/**
- * @type {PlacementStep[]}
- */
-export const placementProcess = placementsData.process;
+// placements.process
+// Edit the values below (JSON format). The site picks up changes automatically.
+export const process = [
+  {
+    "id": "pp-1",
+    "title": "Registration",
+    "description": "Final-year students register with the placement cell and submit a resume for review."
+  },
+  {
+    "id": "pp-2",
+    "title": "Training",
+    "description": "Aptitude, communication, technical and mock-interview sessions run for several weeks."
+  },
+  {
+    "id": "pp-3",
+    "title": "Company visits",
+    "description": "Companies conduct pre-placement talks, tests, group discussions and interviews on campus."
+  },
+  {
+    "id": "pp-4",
+    "title": "Offers and onboarding",
+    "description": "Selected students receive offer letters and joining guidance from the cell."
+  }
+];

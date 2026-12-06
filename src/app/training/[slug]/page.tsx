@@ -6,7 +6,7 @@ import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { PageHero } from "@/components/pages/PageHero";
 import { PageSection } from "@/components/pages/PageSection";
 import { TrainingCard } from "@/components/training/TrainingCard";
-import { trainings } from "@/data/training/training";
+import { trainings } from "@/lib/data/training/training";
 import { getCentreBySlug } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
 import { getDomain, getTrainingBySlug } from "@/lib/training";

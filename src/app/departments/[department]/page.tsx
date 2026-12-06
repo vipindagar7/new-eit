@@ -7,8 +7,8 @@ import { DepartmentPageShell } from "@/components/pages/DepartmentPageShell";
 import { DepartmentSectionGrid } from "@/components/pages/DepartmentSectionGrid";
 import { DepartmentMessageCard } from "@/components/pages/DepartmentMessageCard";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
-import { departments } from "@/data/departments/departments";
-import { hasRoute } from "@/data/site/routes";
+import { departments } from "@/lib/data/departments/departments";
+import { hasRoute } from "@/lib/data/site/routes";
 import { getDepartmentNotices, getDepartmentMessage } from "@/lib/content";
 import { getDepartmentBySlug } from "@/lib/departments";
 import { getRouteMetadata } from "@/lib/metadata";
@@ -16,7 +16,7 @@ import { getSeoMetadata } from "@/lib/seo";
 import { PageContentBlocks } from "@/components/pages/PageContentBlocks";
 import { PageSections } from "@/components/pages/PageSections";
 import { DepartmentOverview } from "@/components/pages/DepartmentOverview";
-import { departmentContent } from "@/data/departments/content";
+import { departmentContent } from "@/lib/data/departments/content";
 
 // Departments added in the CMS are rendered on first visit.
 export const dynamicParams = true;

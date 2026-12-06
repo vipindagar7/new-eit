@@ -12,14 +12,14 @@ import { SectionPageShell } from "@/components/pages/SectionPageShell";
 import { QuickLinksGrid, type QuickLink } from "@/components/pages/QuickLinksGrid";
 import { SectionNote } from "@/components/pages/SectionNote";
 import { RichHtml } from "@/components/ui/RichHtml";
-import { placementsSection } from "@/data/home/placements";
-import { getRoutesInGroup } from "@/data/site/routes";
+import { placementsSection } from "@/lib/data/home/placements";
+import { getRoutesInGroup } from "@/lib/data/site/routes";
 import {
   getHighestPerformers, getPlacementGallery, getPlacementPolicy, getPlacementProcess, getPlacementStats, getRecruiters,
   getStories,
 } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
-import { placements } from "@/data/data.js";
+import { batchPlacements as batchPlacementsData } from "@/data/placements/batch-placements";
 
 const path = "/placements";
 
@@ -74,10 +74,10 @@ export default async function Page() {
           },
           {
             slug: "batch-placements",
-            node: placements.batchPlacements.length > 0 && (
+            node: batchPlacementsData.length > 0 && (
               <PageSection name="default" eyebrow="Batch-wise" title={["Placement", "by batch"]}>
                 <div id="batch-placements" className="grid gap-8">
-                  {placements.batchPlacements.map((t) => (
+                  {batchPlacementsData.map((t) => (
                     <div key={t.id}>
                       <h3 className="text-lg font-bold text-primary">{t.programme}</h3>
                       <div className="mt-3 overflow-x-auto rounded-2xl border border-primary/10">

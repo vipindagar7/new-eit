@@ -7,9 +7,9 @@ import { PageContentSection } from "@/components/pages/PageContentBlocks";
 import { PageSection } from "@/components/pages/PageSection";
 import { PageSections } from "@/components/pages/PageSections";
 import { SectionNote } from "@/components/pages/SectionNote";
-import { clubsSection } from "@/data/home/clubs";
+import { clubsSection } from "@/lib/data/home/clubs";
 import { getClubs, getProfessionalSocieties } from "@/lib/content";
-import { clubsIntro } from "@/data/clubs/clubs";
+import { clubsIntro } from "@/lib/data/clubs/clubs";
 import { getSeoMetadata } from "@/lib/seo";
 
 const path = "/clubs";

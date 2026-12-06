@@ -770,3 +770,10 @@ body {
 .policy-doc table { display: block; overflow-x: auto; margin-top: 0.75rem; border-collapse: collapse; width: 100%; font-size: 0.8125rem; }
 .policy-doc th, .policy-doc td { border: 1px solid color-mix(in oklab, var(--color-primary) 18%, transparent); padding: 0.45rem 0.6rem; vertical-align: top; text-align: left; }
 .policy-doc thead, .policy-doc tr:first-child th { background: var(--color-eit-surface); }
+
+/* One content width everywhere: a home section shrunk to fit the screen (scale = --fit) widens its container by
+   1/--fit first, so once scaled it lines up with every other section and page (max 1320px, 40px gutters). */
+.home-fit .site-container {
+  max-width: calc(1320px / var(--fit, 1));
+  padding-inline: calc(2.5rem / var(--fit, 1));
+}

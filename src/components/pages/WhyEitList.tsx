@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { RichHtml } from "@/components/ui/RichHtml";
-import type { WhyEitPoint } from "@/types/data/home/whyEit";
+import type { WhyEitPoint } from "@/lib/data/home/whyEit";
 
 /** The plain alternative to the accordion cards: every point open at once, each with a colour bar. Same data. */
 export function WhyEitList({ points }: { points: WhyEitPoint[] }) {

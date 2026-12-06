@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { Container } from "@/components/layout/Container";
-import { getRoute } from "@/data/site/routes";
+import { getRoute } from "@/lib/data/site/routes";
 
 interface ComingSoonProps {
   /** Registered route path, e.g. "/about". Drives the page label and breadcrumbs. */

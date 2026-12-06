@@ -1,7 +1,7 @@
 import { cmsFetch } from "@/lib/cms";
-import { home as homeData } from "@/data/data.js";
-import { whyEitPoints as localWhyEitPoints } from "@/data/home/whyEit";
-import type { WhyEitPoint } from "@/types/data/home/whyEit";
+import { workflowSteps as workflowStepsData } from "@/data/home/workflow-steps";
+import { whyEitPoints as localWhyEitPoints } from "@/lib/data/home/whyEit";
+import type { WhyEitPoint } from "@/lib/data/home/whyEit";
 
 /**
  * Content for the Why EIT cards and the workflow strip, CMS-managed from Site Builder -> Why EIT
@@ -40,8 +40,8 @@ export interface WorkflowStep {
 
 const ICONS: readonly WorkflowIcon[] = ["search", "atom", "cpu", "wrench", "network", "globe", "lightbulb", "rocket", "award", "users", "book", "briefcase"];
 
-// The steps are listed in src/data/data.js (home.workflowSteps).
-const DEFAULT_STEPS = homeData.workflowSteps as WorkflowStep[];
+// The steps are listed in src/data/src/data (home.workflowSteps).
+const DEFAULT_STEPS = workflowStepsData as WorkflowStep[];
 
 export async function getWorkflowSteps(): Promise<WorkflowStep[]> {
   const rows = await cmsFetch<Row>("workflow-steps");

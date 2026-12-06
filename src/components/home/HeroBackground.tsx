@@ -3,8 +3,8 @@
 import Image from "next/image";
 import { useState, type Ref } from "react";
 import { motion } from "framer-motion";
-import { heroTimeThemes } from "@/data/home/hero";
-import type { ResolvedHeroSlide } from "@/types/data/home/hero";
+import { heroTimeThemes } from "@/lib/data/home/hero";
+import type { ResolvedHeroSlide } from "@/lib/data/home/hero";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { easing } from "@/lib/animations";
 

@@ -8,7 +8,7 @@ import { PageSection } from "@/components/pages/PageSection";
 import { QuickLinksGrid, type QuickLink } from "@/components/pages/QuickLinksGrid";
 import { SectionNote } from "@/components/pages/SectionNote";
 import { RichHtml } from "@/components/ui/RichHtml";
-import { getRoutesInGroup } from "@/data/site/routes";
+import { getRoutesInGroup } from "@/lib/data/site/routes";
 import { getFacultyDevelopmentPrograms } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
 

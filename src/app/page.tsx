@@ -6,7 +6,6 @@ import { CelebritySection } from "@/components/home/CelebritySection";
 import { CentresSection } from "@/components/home/CentresSection";
 import { ClubsSection } from "@/components/home/ClubsSection";
 import { CustomSection } from "@/components/home/CustomSection";
-import { ChairmanQuoteSection } from "@/components/home/ChairmanQuoteSection";
 import { EventsSection } from "@/components/home/EventsSection";
 import { HomeIntro } from "@/components/home/HomeIntro";
 import { HomeSnapItem, HomeSnapMode } from "@/components/home/HomeSnapItem";
@@ -28,17 +27,17 @@ import {
   getPlacementStats, getProjects, getRecruiters, getStories, getVoices,
 } from "@/lib/content";
 import { PageSchema } from "@/components/seo/PageSchema";
-import { home } from "@/data/data.js";
+import { placementHighlights as placementHighlightsData } from "@/data/home/placement-highlights";
 import { getSeoMetadata } from "@/lib/seo";
 import { getTrainingGroups } from "@/lib/training";
 import { partnerLogoMap } from "@/lib/partners";
-import { centres as allCentres } from "@/data/centres/centres";
+import { centres as allCentres } from "@/lib/data/centres/centres";
 
 /** Partner logos for every provider the home Training section can show. */
 const trainingLogos = () =>
   partnerLogoMap([...getTrainingGroups().flatMap((g) => g.items.map((t) => t.provider)), ...allCentres.map((c) => c.partner)]);
 
-/** The home page shows the labs flagged `featured` in data.js (the Magnificent 07); with none flagged, the first seven. */
+/** The home page shows the labs flagged `featured` in src/data (the Magnificent 07); with none flagged, the first seven. */
 const homeCentres = <T extends { featured?: boolean }>(all: T[]) => {
   const flagged = all.filter((c) => c.featured);
   return (flagged.length > 0 ? flagged : all).slice(0, 7);
@@ -73,12 +72,11 @@ export default async function Page() {
       : undefined;
   const sections: { slug: string; node: ReactNode }[] = [
     { slug: "hero", node: <HomeIntro slides={await getHeroSlides()} /> },
-    { slug: "chairman-quote", node: <ChairmanQuoteSection /> },
     { slug: "centres", node: <CentresSection centres={homeCentres(await getCentres())} variant={pageConfigs.get("centres")?.variant === "grid" ? "grid" : "ring"} /> },
     { slug: "why-eit", node: <WhyEitSection variant={pageConfigs.get("why-eit")?.variant} /> },
     { slug: "workflow", node: <WorkflowSection /> },
     { slug: "programs", node: <ProgramsSection programs={getPrograms()} /> },
-    { slug: "placements", node: <PlacementsSection stories={await getStories()} stats={await getPlacementStats()} recruiters={await getRecruiters()} highlights={home.placementHighlights} /> },
+    { slug: "placements", node: <PlacementsSection stories={await getStories()} stats={await getPlacementStats()} recruiters={await getRecruiters()} highlights={placementHighlightsData} /> },
     { slug: "training", node: <TrainingShowcase groups={getTrainingGroups()} logos={trainingLogos()} /> },
     { slug: "student-work", node: <StudentWorkSection projects={await getProjects(true)} /> },
     { slug: "events", node: <EventsSection events={await getEvents()} notices={await getNotices()} /> },

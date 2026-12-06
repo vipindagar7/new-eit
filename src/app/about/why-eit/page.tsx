@@ -5,8 +5,8 @@ import { PageSections } from "@/components/pages/PageSections";
 import { SectionPageShell } from "@/components/pages/SectionPageShell";
 import { WhyEitCards } from "@/components/pages/WhyEitCards";
 import { WhyEitList } from "@/components/pages/WhyEitList";
-import { whyEitSection } from "@/data/home/whyEit";
-import { allWhyEitPoints } from "@/data/about/why-eit";
+import { whyEitSection } from "@/lib/data/home/whyEit";
+import { allWhyEitPoints } from "@/lib/data/about/why-eit";
 import { getSeoMetadata } from "@/lib/seo";
 
 const path = "/about/why-eit";

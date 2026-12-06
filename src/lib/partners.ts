@@ -1,4 +1,4 @@
-import { training } from "@/data/data.js";
+import { partners as partnersData } from "@/data/training/partners";
 import { publicFileExists } from "@/lib/public-files";
 
 export interface PartnerLogo {
@@ -6,7 +6,7 @@ export interface PartnerLogo {
   logo: string;
 }
 
-const partners: PartnerLogo[] = (training.partners as PartnerLogo[]).filter((p) => publicFileExists(p.logo));
+const partners: PartnerLogo[] = (partnersData as PartnerLogo[]).filter((p) => publicFileExists(p.logo));
 
 /**
  * The partner logo for a provider text such as "Cisco" or "Anudip Foundation / Cisco": the first partner named in it

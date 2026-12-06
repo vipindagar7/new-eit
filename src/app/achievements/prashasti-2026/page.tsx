@@ -3,7 +3,7 @@ import { PageHero } from "@/components/pages/PageHero";
 import { PageSection } from "@/components/pages/PageSection";
 import { PageSections } from "@/components/pages/PageSections";
 import { RecognitionExplorer, type RecognitionCategory } from "@/components/pages/RecognitionExplorer";
-import { students } from "@/data/data.js";
+import { prashasti2026 as prashasti2026Data } from "@/data/students/prashasti-2026";
 import { getSeoMetadata } from "@/lib/seo";
 
 const path = "/achievements/prashasti-2026";
@@ -11,7 +11,7 @@ const path = "/achievements/prashasti-2026";
 export const generateMetadata = () => getSeoMetadata(path);
 
 export default function Page() {
-  const p = students.prashasti2026;
+  const p = prashasti2026Data;
   const total = p.categories.reduce((n, c) => n + c.awards.length, 0);
   return (
     <>

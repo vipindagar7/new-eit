@@ -5,10 +5,12 @@ import { PageSections } from "@/components/pages/PageSections";
 import { PageContentSection } from "@/components/pages/PageContentBlocks";
 import { PageSection } from "@/components/pages/PageSection";
 import { QuickLinksGrid, type QuickLink } from "@/components/pages/QuickLinksGrid";
-import { getRoutesInGroup } from "@/data/site/routes";
+import { getRoutesInGroup } from "@/lib/data/site/routes";
 import { getResearchGrants, getResearchProjects, getResearchTotals } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
-import { research } from "@/data/data.js";
+import { consultancy as consultancyData } from "@/data/research/consultancy";
+import { departmentPublications as departmentPublicationsData } from "@/data/research/department-publications";
+import { publicationSummary as publicationSummaryData } from "@/data/research/publication-summary";
 
 const path = "/research";
 
@@ -70,17 +72,17 @@ export default async function Page() {
             slug: "publication-summary",
             node: (
               <PageSection name="default" eyebrow="Publications" title={["Research publication", "summary"]}>
-                <YearTable years={research.publicationSummary.years} rows={research.publicationSummary.rows} total={{ category: "Grand Total", ...research.publicationSummary.grandTotal }} />
+                <YearTable years={publicationSummaryData.years} rows={publicationSummaryData.rows} total={{ category: "Grand Total", ...publicationSummaryData.grandTotal }} />
                 <h3 className="mt-12 text-xl font-extrabold tracking-tight text-primary">Department-wise publications</h3>
                 <div className="mt-4 space-y-3">
-                  {research.departmentPublications.departments.map((d, i) => (
+                  {departmentPublicationsData.departments.map((d, i) => (
                     <details key={d.department} open={i === 0} className="group rounded-2xl border border-primary/10 bg-card">
                       <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-4 font-bold text-primary [&::-webkit-details-marker]:hidden">
                         {d.department}
                         <span aria-hidden className="text-xl leading-none transition-transform group-open:rotate-45">+</span>
                       </summary>
                       <div className="border-t border-primary/10 p-4">
-                        <YearTable years={research.departmentPublications.years} rows={d.rows} />
+                        <YearTable years={departmentPublicationsData.years} rows={d.rows} />
                       </div>
                     </details>
                   ))}
@@ -103,7 +105,7 @@ export default async function Page() {
                       </tr>
                     </thead>
                     <tbody>
-                      {research.consultancy.rows.map((r) => (
+                      {consultancyData.rows.map((r) => (
                         <tr key={r.year} className="border-t border-primary/10">
                           <td className="px-4 py-2.5 font-semibold text-primary">{r.year}</td>
                           <td className="px-4 py-2.5 tabular-nums">{r.projects}</td>
@@ -115,7 +117,7 @@ export default async function Page() {
                     <tfoot>
                       <tr className="border-t-2 border-primary/20 font-bold text-primary">
                         <td className="px-4 py-2.5" colSpan={3}>Total</td>
-                        <td className="px-4 py-2.5 tabular-nums">{inr(research.consultancy.total)}</td>
+                        <td className="px-4 py-2.5 tabular-nums">{inr(consultancyData.total)}</td>
                       </tr>
                     </tfoot>
                   </table>

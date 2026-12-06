@@ -167,33 +167,30 @@ function pagesForPath(dataPath, slug) {
 }
 const sectionOf = (dataPath) => dataPath.replace(/\[\d+\]/g, "").split(".").slice(0, 2).join(".");
 
-/* ------------------------------------------------------------------ load data.js */
-// data.js is the central re-export; the content lives in src/data/content/<area>/<block>.js.
-// For line numbers we rebuild one virtual text in the old "export const area = { key: ... }" shape and remember
-// which content file and line each virtual line came from.
-const dataPath = join(SRC, "data", "data.js");
-process.removeAllListeners("warning"); // ESM .js files in a package without "type": "module"
-const dataModule = await import(pathToFileURL(dataPath).href);
-const roots = Object.fromEntries(Object.entries(dataModule).filter(([k, v]) => k !== "default" && v && typeof v === "object"));
-const kebabCase = (k) => k.replace(/([a-z0-9])([A-Z])/g, "$1-$2").toLowerCase();
+/* ------------------------------------------------------------------ load src/data */
+// Every data file is src/data/<area>/<block>.js ("export const <name> = { ... }"). For line numbers we rebuild one
+// virtual text in the shape "export const area = { name: ... }" and remember which file and line each line came from.
+process.removeAllListeners("warning");
+const DATA_DIR = join(SRC, "data");
+const roots = {};
 const dataLines = [];
-const lineOrigin = []; // virtual line index -> "src/data/content/x/y.js:N"
-for (const area of Object.keys(roots)) {
-  const dir = join(SRC, "data", "content", kebabCase(area));
-  if (!existsSync(dir)) continue;
+const lineOrigin = [];
+const listJs = (d) => readdirSync(d).flatMap((n) => (statSync(join(d, n)).isDirectory() ? listJs(join(d, n)).map((x) => `${n}/${x}`) : n.endsWith(".js") && !n.startsWith("_") ? [n] : [])).sort();
+for (const area of readdirSync(DATA_DIR).filter((n) => statSync(join(DATA_DIR, n)).isDirectory())) {
+  roots[area] = {};
   dataLines.push(`export const ${area} = {`);
-  lineOrigin.push(`src/data/content/${kebabCase(area)}/index.js:1`);
-  for (const file of readdirSync(dir).filter((f) => f.endsWith(".js") && f !== "index.js").sort()) {
-    const text = readFileSync(join(dir, file), "utf8").split("\n");
-    const key = (text[0].match(/^\/\/ \w+\.(\S+)/) ?? [])[1] ?? file.replace(/\.js$/, "");
-    text.forEach((line, j) => {
-      const e = line.match(/^export const \w+ = (.*)$/);
-      dataLines.push(e ? `  ${key}: ${e[1]}` : `  ${line}`);
-      lineOrigin.push(`src/data/content/${kebabCase(area)}/${file}:${j + 1}`);
+  lineOrigin.push(`src/data/${area}`);
+  for (const file of listJs(join(DATA_DIR, area))) {
+    const mod = await import(pathToFileURL(join(DATA_DIR, area, file)).href);
+    Object.assign(roots[area], mod);
+    readFileSync(join(DATA_DIR, area, file), "utf8").split("\n").forEach((line, k) => {
+      const e = line.match(/^export const (\w+) = (.*)$/);
+      dataLines.push(e ? `  ${e[1]}: ${e[2]}` : `  ${line}`);
+      lineOrigin.push(`src/data/${area}/${file}:${k + 1}`);
     });
   }
   dataLines.push("};");
-  lineOrigin.push(`src/data/content/${kebabCase(area)}/index.js:1`);
+  lineOrigin.push(`src/data/${area}`);
 }
 const dataSource = dataLines.join("\n");
 const originOf = (line) => (line ? lineOrigin[line - 1] : undefined);
@@ -240,7 +237,7 @@ function walk(value, p, ctx) {
     const isPublic = PUBLIC_PREFIX.test(value) || (value.startsWith("/") && MEDIA_EXT.test(value) && !value.startsWith("//"));
     const pages = pagesForPath(p, ctx.slug);
     if (isPublic) {
-      assetRefs.push({ value, where: `${p}`, file: (originOf(lineOf(value)) ?? "src/data/data.js").split(":")[0], line: lineOf(value), label: ctx.label, pages, section: sectionOf(p) });
+      assetRefs.push({ value, where: `${p}`, file: (originOf(lineOf(value)) ?? "src/data").split(":")[0], line: lineOf(value), label: ctx.label, pages, section: sectionOf(p) });
     } else if (/^https?:\/\//.test(value) && MEDIA_EXT.test(value.split("?")[0])) {
       externalRefs.push({ value, where: p, line: lineOf(value), label: ctx.label, pages });
     }
@@ -335,7 +332,7 @@ function pagesForCodeFile(file) {
   return [`(shared component ${r})`];
 }
 for (const f of codeFiles) {
-  if (f === dataPath || rel(f).startsWith("src/types/")) continue; // types only hold example paths in comments
+  if (rel(f).startsWith("src/data/") || rel(f).startsWith("src/types/")) continue; // types only hold example paths in comments
   const src = readFileSync(f, "utf8");
   src.split("\n").forEach((line, i) => {
     if (/^\s*(\/\/|\*|\/\*)/.test(line)) return; // comments are not real references

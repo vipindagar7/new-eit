@@ -16,7 +16,7 @@
  *
  * It only reads src/data (through src/data/data.js); it never changes anything.
  */
-import { existsSync, watch } from "node:fs";
+import { existsSync, readdirSync, statSync, watch } from "node:fs";
 import { spawn } from "node:child_process";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -34,15 +34,51 @@ if (args.has("--watch")) {
   });
   console.log("[check:data] watching src/data for changes…");
 } else {
-  const { default: data } = await import(pathToFileURL(join(ROOT, "src/data/data.js")).href);
-  const { DEPARTMENT_FIELDS } = await import(pathToFileURL(join(ROOT, "src/data/content/departments/_fields.js")).href);
-  const { departmentFiles } = await import(pathToFileURL(join(ROOT, "src/data/content/departments/index.js")).href);
+  const { data, departmentFiles } = await loadData();
+  const { DEPARTMENT_FIELDS } = await import(pathToFileURL(join(ROOT, "src/data/departments/_fields.js")).href);
   const report = check(data, DEPARTMENT_FIELDS, departmentFiles);
   print(report);
   if (args.has("--strict") && report.errors.length > 0) process.exitCode = 1;
 }
 
 /* ------------------------------------------------------------------------------------------------ */
+
+/**
+ * Reads every data file in src/data/<area>/ (and sub-folders) into one object for the checks:
+ * data.<area>.<exportName>. Department files become data.departments.content / .messages.
+ */
+async function loadData() {
+  const DATA = join(ROOT, "src/data");
+  const data = {};
+  const stamp = Date.now();
+  for (const area of readdirSync(DATA)) {
+    const dir = join(DATA, area);
+    if (!statSync(dir).isDirectory()) continue;
+    data[area] = {};
+    const walk = async (d) => {
+      for (const n of readdirSync(d)) {
+        const f = join(d, n);
+        if (statSync(f).isDirectory()) await walk(f);
+        else if (n.endsWith(".js") && !n.startsWith("_")) Object.assign(data[area], await import(pathToFileURL(f).href + "?t=" + stamp));
+      }
+    };
+    await walk(dir);
+  }
+  const files = [];
+  for (const k of ["cse", "dca", "has", "dms", "me", "ece", "civil"]) {
+    const m = await import(pathToFileURL(join(DATA, "departments", k + ".js")).href + "?t=" + stamp);
+    files.push(m.department);
+  }
+  const content = {};
+  const messages = [];
+  for (const d of files) {
+    const { slug, hod, ...sections } = d;
+    content[slug] = sections;
+    messages.push({ id: `hod-${slug}`, departmentSlug: slug, name: hod.name, designation: hod.designation, message: hod.message ?? [], photo: hod.photo, phone: hod.phone, email: hod.email });
+  }
+  data.departments = { content, messages };
+  return { data, departmentFiles: files };
+}
 
 function check(data, FIELDS, depts) {
   const errors = [];

@@ -1,5 +1,5 @@
 import { CalendarClock, GraduationCap } from "lucide-react";
-import type { DepartmentContent } from "@/types/data/departments/content";
+import type { DepartmentContent } from "@/lib/data/departments/content";
 
 /** About the department, duration, highlights, career opportunities and programmes offered (from the institute brochure). */
 export function DepartmentOverview({ content }: { content: DepartmentContent }) {

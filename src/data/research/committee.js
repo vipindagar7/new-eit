@@ -1,16 +1,49 @@
-// Content for this area lives here — never inside components.
-// The content shown by this area lives in src/data/content/ (file named below) and reaches here through src/data/data.js.
-// Section in data.js: research.committee
-// File: src/data/content/research/committee.json
-/** @typedef {import("@/types").CommitteeMember} CommitteeMember */
-
-import { research as researchData } from "../data.js";
-/**
- * @type {CommitteeMember[]}
- */
-export const rdCommittee = researchData.committee;
-/** R&D Committee overview text and goals (data.js: research.rdAbout). */
-/**
- * @type {{ intro?: string; goals?: string[] }}
- */
-export const rdAbout = researchData.rdAbout ?? {};
+// research.committee
+// Edit the values below (JSON format). The site picks up changes automatically.
+export const committee = [
+  {
+    "name": "Dr. Arvind Kumar Pandey",
+    "designation": "Director",
+    "role": "Chairman"
+  },
+  {
+    "name": "Dr. Anurag Dwivedi",
+    "designation": "Professor, Electronics & Communication Engineering",
+    "role": "Dean (R & D)"
+  },
+  {
+    "name": "Dr. Pramod Singh",
+    "designation": "Professor, Electronics & Communication Engineering",
+    "role": "Member"
+  },
+  {
+    "name": "Dr. Ashish Kumar Thakur",
+    "designation": "Professor, Mechanical Engineering",
+    "role": "Member"
+  },
+  {
+    "name": "Dr. Sakshi Gandhi",
+    "designation": "Assistant Professor, Humanities & Applied Science",
+    "role": "Member"
+  },
+  {
+    "name": "Ms. Neha Kathuria",
+    "designation": "Assistant Professor, Computer Science & Engineering",
+    "role": "Member"
+  },
+  {
+    "name": "Mr. Sujeet Kumar",
+    "designation": "Assistant Professor, Department of Computer Applications",
+    "role": "Member"
+  },
+  {
+    "name": "Ms. Abhilasha",
+    "designation": "Assistant Professor, Department of Management Studies",
+    "role": "Member"
+  },
+  {
+    "name": "Mr. Himank Sharma",
+    "designation": "Assistant Professor, Civil Engineering",
+    "role": "Member"
+  }
+];

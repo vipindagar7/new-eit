@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Lens } from "@/components/ui/Lens";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, CalendarDays, Check, Sparkles, Trophy, Users } from "lucide-react";
@@ -9,7 +10,7 @@ import { PageContentBlocks } from "@/components/pages/PageContentBlocks";
 import { PageHero } from "@/components/pages/PageHero";
 import { PageSection } from "@/components/pages/PageSection";
 import { PageSections } from "@/components/pages/PageSections";
-import { clubs } from "@/data/clubs/clubs";
+import { clubs } from "@/lib/data/clubs/clubs";
 import { getClubDetail } from "@/lib/content";
 import { formatDay } from "@/lib/dates";
 import { getSeoMetadata } from "@/lib/seo";
@@ -103,7 +104,7 @@ export default async function Page(props: { params: Promise<{ slug: string }> })
                   <aside className="space-y-6 lg:sticky lg:top-28 lg:self-start">
                     {club.photo?.ready && (
                       <div data-anim="card" className="relative aspect-[4/3] overflow-hidden rounded-2xl [container-type:inline-size]">
-                        <SmartImage image={club.photo} accent={club.accent} sizes="(min-width: 1024px) 34vw, 90vw" />
+                        <Lens className="absolute inset-0"><SmartImage image={club.photo} accent={club.accent} sizes="(min-width: 1024px) 34vw, 90vw" /></Lens>
                       </div>
                     )}
                     <div data-anim="card" className="light-ctx rounded-2xl p-6 text-primary" style={{ backgroundColor: club.accent }}>

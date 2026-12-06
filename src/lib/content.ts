@@ -28,61 +28,61 @@ import { cmsAssetUrl, cmsFetch, cmsFetchOne, cmsFetchOneBy, cmsImage } from "./c
 import { getContactInfo } from "./site-data";
 import { resolveFontStack } from "./fonts";
 import { getCmsDocumentsByCategory } from "./page-content";
-import { centres } from "@/data/centres/centres";
-import { programs as programCatalogue } from "@/data/programs/programs";
-import { btech as localBtech } from "@/data/programs/btech";
-import { mtech as localMtech } from "@/data/programs/mtech";
-import { bca as localBca } from "@/data/programs/bca";
-import { mca as localMca } from "@/data/programs/mca";
-import { bba as localBba } from "@/data/programs/bba";
-import { mba as localMba } from "@/data/programs/mba";
-import { featuredCentreIds } from "@/data/home/centres";
-import { featuredEventIds, eventsSection } from "@/data/home/events";
-import { featuredClubIds } from "@/data/home/clubs";
-import { featuredEpisodeIds } from "@/data/home/podcasts";
-import { featuredProjectIds } from "@/data/home/studentWork";
-import { featuredRecruiterIds, featuredStatisticIds } from "@/data/home/placements";
-import { featuredStoryIds } from "@/data/home/stories";
-import { campusMoments } from "@/data/home/campusLife";
-import { placementStatistics } from "@/data/placements/statistics";
-import { recruiters } from "@/data/placements/recruiters";
-import { successStories } from "@/data/placements/successStories";
-import { placementProcess } from "@/data/placements/process";
-import { placementPolicy } from "@/data/placements/policy";
-import { highestPerformers } from "@/data/placements/achievements";
-import { alumniRecords, packageLpa } from "@/data/alumni/alumni";
-import { placementGallery } from "@/data/placements/gallery";
-import { studentProjects } from "@/data/students/projects";
-import { studentTestimonials } from "@/data/students/testimonials";
-import { events } from "@/data/events/events";
-import { announcements } from "@/data/events/announcements";
-import type { Announcement } from "@/types/data/events/announcements";
-import { clubs } from "@/data/clubs/clubs";
-import { professionalSocieties } from "@/data/clubs/societies";
-import { celebrities } from "@/data/celebrities/celebrities";
-import { featuredCelebrityIds } from "@/data/home/celebrities";
-import { episodes } from "@/data/podcasts/episodes";
-import { speakers } from "@/data/podcasts/speakers";
-import { leadershipMessages } from "@/data/about/messages";
-import { heroSlides } from "@/data/home/hero";
-import type { HeroSlide, ResolvedHeroSlide, TimeTheme } from "@/types/data/home/hero";
-import { departmentMessages } from "@/data/departments/hod-messages";
-import { history } from "@/data/about/history";
-import { governingBody } from "@/data/about/governance";
-import { approvals } from "@/data/about/approvals";
-import { committees } from "@/data/about/committees";
-import type { CommitteeSlug } from "@/types/data/about/committees";
-import { mandatoryDisclosure } from "@/data/about/disclosure";
-import { placementMessages, studentsSpeak, recruitersSpeak } from "@/data/placements/testimonials";
-import { placementMous } from "@/data/placements/mous";
-import { placementActivities } from "@/data/placements/activities";
-import type { PlacementActivityKind } from "@/types/data/placements/activities";
-import { placementAchievements } from "@/data/placements/achievements";
-import { documents } from "@/data/site/documents";
+import { centres } from "@/lib/data/centres/centres";
+import { programs as programCatalogue } from "@/lib/data/programs/programs";
+import { btech as localBtech } from "@/lib/data/programs/btech";
+import { mtech as localMtech } from "@/lib/data/programs/mtech";
+import { bca as localBca } from "@/lib/data/programs/bca";
+import { mca as localMca } from "@/lib/data/programs/mca";
+import { bba as localBba } from "@/lib/data/programs/bba";
+import { mba as localMba } from "@/lib/data/programs/mba";
+import { featuredCentreIds } from "@/lib/data/home/centres";
+import { featuredEventIds, eventsSection } from "@/lib/data/home/events";
+import { featuredClubIds } from "@/lib/data/home/clubs";
+import { featuredEpisodeIds } from "@/lib/data/home/podcasts";
+import { featuredProjectIds } from "@/lib/data/home/studentWork";
+import { featuredRecruiterIds, featuredStatisticIds } from "@/lib/data/home/placements";
+import { featuredStoryIds } from "@/lib/data/home/stories";
+import { campusMoments } from "@/lib/data/home/campusLife";
+import { placementStatistics } from "@/lib/data/placements/statistics";
+import { recruiters } from "@/lib/data/placements/recruiters";
+import { successStories } from "@/lib/data/placements/successStories";
+import { placementProcess } from "@/lib/data/placements/process";
+import { placementPolicy } from "@/lib/data/placements/policy";
+import { highestPerformers } from "@/lib/data/placements/achievements";
+import { alumniRecords, packageLpa } from "@/lib/data/alumni/alumni";
+import { placementGallery } from "@/lib/data/placements/gallery";
+import { studentProjects } from "@/lib/data/students/projects";
+import { studentTestimonials } from "@/lib/data/students/testimonials";
+import { events } from "@/lib/data/events/events";
+import { announcements } from "@/lib/data/events/announcements";
+import type { Announcement } from "@/lib/data/events/announcements";
+import { clubs } from "@/lib/data/clubs/clubs";
+import { professionalSocieties } from "@/lib/data/clubs/societies";
+import { celebrities } from "@/lib/data/celebrities/celebrities";
+import { featuredCelebrityIds } from "@/lib/data/home/celebrities";
+import { episodes } from "@/lib/data/podcasts/episodes";
+import { speakers } from "@/lib/data/podcasts/speakers";
+import { leadershipMessages } from "@/lib/data/about/messages";
+import { heroSlides } from "@/lib/data/home/hero";
+import type { HeroSlide, ResolvedHeroSlide, TimeTheme } from "@/lib/data/home/hero";
+import { departmentMessages } from "@/lib/data/departments/hod-messages";
+import { history } from "@/lib/data/about/history";
+import { boardOfGovernors } from "@/lib/data/about/governance";
+import { approvals } from "@/lib/data/about/approvals";
+import { committees } from "@/lib/data/about/committees";
+import type { CommitteeSlug } from "@/lib/data/about/committees";
+import { mandatoryDisclosure } from "@/lib/data/about/disclosure";
+import { placementMessages, studentsSpeak, recruitersSpeak } from "@/lib/data/placements/testimonials";
+import { placementMous } from "@/lib/data/placements/mous";
+import { placementActivities } from "@/lib/data/placements/activities";
+import type { PlacementActivityKind } from "@/lib/data/placements/activities";
+import { placementAchievements } from "@/lib/data/placements/achievements";
+import { documents } from "@/lib/data/site/documents";
 import type { DocumentCategory } from "@/types";
 import {
   sampleAnnouncements, sampleApprovals, sampleCelebrities, sampleCentres, sampleClubs, sampleCommittees, sampleEpisodes,
-  sampleEvents, sampleGoverningBody, sampleHighestPerformers, sampleHistory, sampleLeadership, sampleMandatoryDisclosure,
+  sampleEvents, sampleBoardOfGovernors, sampleHighestPerformers, sampleHistory, sampleLeadership, sampleMandatoryDisclosure,
   sampleDepartmentMessages, sampleMoments, samplePlacementActivities, samplePlacementGallery, samplePlacementMessages, samplePlacementMous,
   samplePlacementPolicy, samplePlacementProcess, sampleProgramDetails, sampleProjects, sampleRecruiters, sampleRecruitersSpeak,
   sampleSocial, sampleSocieties, sampleSpeakers, sampleStatistics, sampleStories, sampleStudentsSpeak, sampleTestimonials,
@@ -90,59 +90,59 @@ import {
   sampleScholarships, sampleAcademicCalendars, sampleCirculars, sampleLibraryResources, sampleJobOpenings, sampleResearchCells,
   sampleRdCommittee, sampleFacultyDevelopmentPrograms, sampleResearchMous, samplePatents, sampleJournalPapers, sampleConferencePapers,
   sampleBooksAndChapters, sampleAntiRaggingPolicy,
-} from "@/data/samples";
-import type { ProgramDetail, ProgramSlug } from "@/types/data/programs/programs";
-import { socialLinks } from "@/data/site/social";
-import { documentChecklist } from "@/data/admissions/checklist";
-import { entranceExams } from "@/data/admissions/entranceExams";
-import { feeStructures } from "@/data/admissions/fees";
-import { admissionPolicies } from "@/data/admissions/policies";
-import { admissionProcedure } from "@/data/admissions/procedure";
-import { scholarships } from "@/data/admissions/scholarships";
-import { academicCalendars } from "@/data/academics/calendar";
-import { circulars } from "@/data/academics/circulars";
-import { libraryResources } from "@/data/campus/library";
-import { antiRaggingPolicy } from "@/data/campus/antiRagging";
-import { jobOpenings } from "@/data/careers/openings";
-import { researchCells } from "@/data/research/cells";
-import type { ResearchCellSlug } from "@/types/data/research/cells";
-import { rdCommittee } from "@/data/research/committee";
-import { facultyDevelopmentPrograms } from "@/data/research/fdp";
-import { researchMous } from "@/data/research/mous";
-import { patents, patents as localPatents } from "@/data/research/patents";
-import { journalPapers, conferencePapers, booksAndChapters } from "@/data/research/publications";
+} from "@/lib/data/samples";
+import type { ProgramDetail, ProgramSlug } from "@/lib/data/programs/programs";
+import { socialLinks } from "@/lib/data/site/social";
+import { documentChecklist } from "@/lib/data/admissions/checklist";
+import { entranceExams } from "@/lib/data/admissions/entranceExams";
+import { feeStructures } from "@/lib/data/admissions/fees";
+import { admissionPolicies } from "@/lib/data/admissions/policies";
+import { admissionProcedure } from "@/lib/data/admissions/procedure";
+import { scholarships } from "@/lib/data/admissions/scholarships";
+import { academicCalendars } from "@/lib/data/academics/calendar";
+import { circulars } from "@/lib/data/academics/circulars";
+import { libraryResources } from "@/lib/data/campus/library";
+import { antiRaggingPolicy } from "@/lib/data/campus/antiRagging";
+import { jobOpenings } from "@/lib/data/careers/openings";
+import { researchCells } from "@/lib/data/research/cells";
+import type { ResearchCellSlug } from "@/lib/data/research/cells";
+import { rdCommittee } from "@/lib/data/research/committee";
+import { facultyDevelopmentPrograms } from "@/lib/data/research/fdp";
+import { researchMous } from "@/lib/data/research/mous";
+import { patents, patents as localPatents } from "@/lib/data/research/patents";
+import { journalPapers, conferencePapers, booksAndChapters } from "@/lib/data/research/publications";
 import type { Testimonial, LeadershipMessage, GalleryImage, Mou, CommitteeMember } from "@/types";
-import type { Centre } from "@/types/data/centres/centres";
-import type { Recruiter } from "@/types/data/placements/recruiters";
-import type { StudentProject } from "@/types/data/students/projects";
-import type { EitEvent } from "@/types/data/events/events";
-import type { Club } from "@/types/data/clubs/clubs";
-import type { PodcastSpeaker } from "@/types/data/podcasts/speakers";
-import type { PodcastEpisode } from "@/types/data/podcasts/episodes";
-import type { CampusMoment } from "@/types/data/home/campusLife";
-import type { Celebrity } from "@/types/data/celebrities/celebrities";
-import type { HighestPerformer } from "@/types/data/placements/achievements";
-import type { ProfessionalSociety } from "@/types/data/clubs/societies";
-import type { HistoryMilestone } from "@/types/data/about/history";
-import type { GoverningBodyMember } from "@/types/data/about/governance";
-import type { Approval } from "@/types/data/about/approvals";
-import type { Committee } from "@/types/data/about/committees";
-import type { DisclosureItem } from "@/types/data/about/disclosure";
-import type { PlacementActivity } from "@/types/data/placements/activities";
-import type { ChecklistItem } from "@/types/data/admissions/checklist";
-import type { EntranceExam } from "@/types/data/admissions/entranceExams";
-import type { Scholarship } from "@/types/data/admissions/scholarships";
-import type { AcademicCalendarEntry } from "@/types/data/academics/calendar";
-import type { Circular } from "@/types/data/academics/circulars";
-import type { LibraryResource } from "@/types/data/campus/library";
-import type { JobOpening } from "@/types/data/careers/openings";
-import type { ResearchCell } from "@/types/data/research/cells";
-import type { FacultyDevelopmentProgram } from "@/types/data/research/fdp";
-import type { Patent } from "@/types/data/research/patents";
-import type { AdmissionPolicy } from "@/types/data/admissions/policies";
-import type { FeeStructure } from "@/types/data/admissions/fees";
-import type { PolicySection } from "@/types/data/placements/policy";
-import type { Publication } from "@/types/data/research/publications";
+import type { Centre } from "@/lib/data/centres/centres";
+import type { Recruiter } from "@/lib/data/placements/recruiters";
+import type { StudentProject } from "@/lib/data/students/projects";
+import type { EitEvent } from "@/lib/data/events/events";
+import type { Club } from "@/lib/data/clubs/clubs";
+import type { PodcastSpeaker } from "@/lib/data/podcasts/speakers";
+import type { PodcastEpisode } from "@/lib/data/podcasts/episodes";
+import type { CampusMoment } from "@/lib/data/home/campusLife";
+import type { Celebrity } from "@/lib/data/celebrities/celebrities";
+import type { HighestPerformer } from "@/lib/data/placements/achievements";
+import type { ProfessionalSociety } from "@/lib/data/clubs/societies";
+import type { HistoryMilestone } from "@/lib/data/about/history";
+import type { BoardMember } from "@/lib/data/about/governance";
+import type { Approval } from "@/lib/data/about/approvals";
+import type { Committee } from "@/lib/data/about/committees";
+import type { DisclosureItem } from "@/lib/data/about/disclosure";
+import type { PlacementActivity } from "@/lib/data/placements/activities";
+import type { ChecklistItem } from "@/lib/data/admissions/checklist";
+import type { EntranceExam } from "@/lib/data/admissions/entranceExams";
+import type { Scholarship } from "@/lib/data/admissions/scholarships";
+import type { AcademicCalendarEntry } from "@/lib/data/academics/calendar";
+import type { Circular } from "@/lib/data/academics/circulars";
+import type { LibraryResource } from "@/lib/data/campus/library";
+import type { JobOpening } from "@/lib/data/careers/openings";
+import type { ResearchCell } from "@/lib/data/research/cells";
+import type { FacultyDevelopmentProgram } from "@/lib/data/research/fdp";
+import type { Patent } from "@/lib/data/research/patents";
+import type { AdmissionPolicy } from "@/lib/data/admissions/policies";
+import type { FeeStructure } from "@/lib/data/admissions/fees";
+import type { PolicySection } from "@/lib/data/placements/policy";
+import type { Publication } from "@/lib/data/research/publications";
 
 /** The EIT pastels, used in turn as accents when a data entry does not name one. */
 const PASTELS = ["#CFE7EC", "#D3E9DC", "#F3C4AA", "#C8A5C9", "#F5ED8F", "#E79BB2", "#DDAFBD", "#E4D3BC"];
@@ -161,7 +161,7 @@ const exists = publicFileExists;
  *     URL so the browser loads it straight from there.
  *  3. Neither (no CMS configured, or a bad/placeholder path) — ready: false, and the component
  *     falls back to its initials/placeholder treatment, same as before this function existed.
- * Fixes real CMS-uploaded photos (Chairman/Director, Governing Body, Celebrities, etc.) not
+ * Fixes real CMS-uploaded photos (Chairman/Director, Board of Governors, Celebrities, etc.) not
  * showing on the live site even once their text fields were updating correctly — this function
  * was written back when every image was assumed to already live under this site's own /public.
  */
@@ -330,7 +330,7 @@ export interface PlacedStudentView {
 export async function getPlacedStudents(): Promise<PlacedStudentView[]> {
   const rows = await cmsFetch<CmsRow>("placed-students");
   if (rows.length === 0) {
-    // No CMS: the Alumni Placement Record in data.js (alumni.records).
+    // No CMS: the Alumni Placement Record in src/data (alumni.records).
     return alumniRecords
       .map((r) => ({ id: r.id, name: r.name, batch: r.batch, company: r.company || r.role, role: r.company ? r.role || undefined : undefined, packageLpa: packageLpa(r.package), location: r.location || undefined }))
       .sort((a, b) => b.batch.localeCompare(a.batch) || (b.packageLpa ?? 0) - (a.packageLpa ?? 0) || a.name.localeCompare(b.name));
@@ -379,7 +379,7 @@ export async function getPlacementStats(): Promise<StatView[]> {
   const rows = await cmsFetch<CmsRow>("placement-statistics");
   const real: StatView[] = rows.map((r) => ({ id: r.id, label: r.label, value: r.value, note: r.academicYear ?? r.note ?? undefined }));
   if (real.length > 0) return featured(real, featuredStatisticIds);
-  // The headline figures in data.js (placements.statistics) come next: they are the institute's own published numbers.
+  // The headline figures in src/data (placements.statistics) come next: they are the institute's own published numbers.
   const local: StatView[] = placementStatistics.map((stat) => ({ id: stat.id, label: stat.label, value: stat.value, note: stat.academicYear ?? stat.note }));
   if (local.length > 0) return featured(local, featuredStatisticIds);
   const computed = computePlacementStats(await getPlacedStudents());
@@ -642,11 +642,11 @@ export async function getHistory() {
   return [...pick(real, history, sampleHistory)].sort((a, b) => a.year.localeCompare(b.year));
 }
 
-/** Governing Body members, for the About page. */
-export async function getGoverningBody() {
+/** Board of Governors members (CMS collection "governing-body"), for the About and Board of Governors pages. */
+export async function getBoardOfGovernors() {
   const rows = await cmsFetch<CmsRow>("governing-body");
-  const real: GoverningBodyMember[] = rows.map((r) => ({ id: r.id, name: r.name, role: r.role, organisation: r.organisation ?? undefined, photo: cmsImage(r, "photo") }));
-  return pick(real, governingBody, sampleGoverningBody).map((member) => ({ ...member, photo: resolveImage(member.photo) }));
+  const real: BoardMember[] = rows.map((r) => ({ id: r.id, name: r.name, role: r.role, organisation: r.organisation ?? undefined, photo: cmsImage(r, "photo") }));
+  return pick(real, boardOfGovernors, sampleBoardOfGovernors).map((member) => ({ ...member, photo: resolveImage(member.photo) }));
 }
 
 /** Approvals & affiliations list (structured entries), for the About page. */
@@ -1321,7 +1321,7 @@ export async function getResearchTotals(): Promise<ResearchTotals> {
     cmsFetch<CmsRow>("research-projects"),
   ]);
   const kind = (k: string[]) => pubs.filter((p) => k.includes(p.kind)).length;
-  // Without CMS rows, count the local data.js lists so the numbers match what the pages show.
+  // Without CMS rows, count the local src/data lists so the numbers match what the pages show.
   const or = (cms: number, local: number) => (cms > 0 ? cms : local);
   return {
     journal: or(kind(["journal"]), journalPapers.length),
@@ -1369,7 +1369,7 @@ export async function getResearchProjects(): Promise<ResearchProjectView[]> {
 
 /** The PDD overview and its head's message, with the head's photo resolved (initials when missing). */
 export async function getPddDivision() {
-  const { pddDivision } = await import("@/data/pdd/pdd");
+  const { pddDivision } = await import("@/lib/data/pdd/pdd");
   return { ...pddDivision, head: { ...pddDivision.head, photo: resolveImage(pddDivision.head.photo) } };
 }
 
@@ -1377,7 +1377,7 @@ export async function getPddDivision() {
 
 /** One club in full — head's message (photo resolved), sub-societies, activities, achievements and upcoming plans. */
 export async function getClubDetail(slug: string) {
-  const [{ clubs: allClubs, clubsUpcoming }, { clubActivities }] = await Promise.all([import("@/data/clubs/clubs"), import("@/data/clubs/activities")]);
+  const [{ clubs: allClubs, clubsUpcoming }, { clubActivities }] = await Promise.all([import("@/lib/data/clubs/clubs"), import("@/lib/data/clubs/activities")]);
   const index = allClubs.findIndex((c) => c.slug === slug);
   if (index < 0) return null;
   const club = allClubs[index];

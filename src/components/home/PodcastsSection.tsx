@@ -5,7 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, Headphones } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { Button } from "@/components/ui/button";
-import { podcastsSection } from "@/data/home/podcasts";
+import { podcastsSection } from "@/lib/data/home/podcasts";
 import { useCarousel } from "@/hooks/use-carousel";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { easing } from "@/lib/animations";

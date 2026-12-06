@@ -2,9 +2,9 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Container } from "@/components/layout/Container";
-import { aboutContent } from "@/data/home/about";
-import { heroSettings, heroTimeThemes } from "@/data/home/hero";
-import type { ResolvedHeroSlide } from "@/types/data/home/hero";
+import { aboutContent } from "@/lib/data/home/about";
+import { heroSettings, heroTimeThemes } from "@/lib/data/home/hero";
+import type { ResolvedHeroSlide } from "@/lib/data/home/hero";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { AboutCard, AboutContent } from "./AboutContent";
 import { HeroBackground } from "./HeroBackground";

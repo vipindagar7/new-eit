@@ -6,7 +6,7 @@ import { PageContentBlocks } from "@/components/pages/PageContentBlocks";
 import { PageSection } from "@/components/pages/PageSection";
 import { SectionPageShell } from "@/components/pages/SectionPageShell";
 import { RichHtml } from "@/components/ui/RichHtml";
-import { placements } from "@/data/data.js";
+import { policyDocument as policyDocumentData } from "@/data/placements/policy-document";
 import { getSeoMetadata } from "@/lib/seo";
 
 const path = "/placements/policy";
@@ -15,7 +15,7 @@ export const generateMetadata = () => getSeoMetadata(path);
 
 /** The full Internship, Placement & Career Development Policy (CDOD): contents list, then every section and annexure. */
 export default function Page() {
-  const doc = placements.policyDocument;
+  const doc = policyDocumentData;
   const front = doc.sections.filter((s) => s.kind === "front");
   const numbered = doc.sections.filter((s) => s.kind === "numbered");
   const annexures = doc.sections.filter((s) => s.kind === "annexure");

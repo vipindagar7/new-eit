@@ -6,7 +6,7 @@ import { PageHero } from "@/components/pages/PageHero";
 import { PageSection } from "@/components/pages/PageSection";
 import { PageSections } from "@/components/pages/PageSections";
 import { SectionNote } from "@/components/pages/SectionNote";
-import { trainingPathways } from "@/data/training/training";
+import { trainingPathways } from "@/lib/data/training/training";
 import { getAllEvents } from "@/lib/events";
 import { getSeoMetadata } from "@/lib/seo";
 import { getConductedTrainings, type ConductedType } from "@/lib/training";

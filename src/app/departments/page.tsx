@@ -4,7 +4,7 @@ import { PageContentSection } from "@/components/pages/PageContentBlocks";
 import { PageSection } from "@/components/pages/PageSection";
 import { QuickLinksGrid, type QuickLink } from "@/components/pages/QuickLinksGrid";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
-import { departments } from "@/data/departments/departments";
+import { departments } from "@/lib/data/departments/departments";
 import { getSeoMetadata } from "@/lib/seo";
 
 const path = "/departments";

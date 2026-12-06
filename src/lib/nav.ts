@@ -5,8 +5,8 @@
  *  - "Menu Edits" can rename, hide or re-order any top-level item or any dropdown link (key = its address).
  * With nothing in the CMS the result is exactly the built-in navigation.
  */
-import { departments as builtInDepartments } from "@/data/departments/departments";
-import { headerCta as defaultCta, mainNav, menuNav, utilityNav } from "@/data/site/navigation";
+import { departments as builtInDepartments } from "@/lib/data/departments/departments";
+import { headerCta as defaultCta, mainNav, menuNav, utilityNav } from "@/lib/data/site/navigation";
 import type { NavItem, NavLink, NavSection } from "@/types";
 import { cmsFetch } from "./cms";
 import { centreSlug, getCmsOnlyPrograms, getPrimaryNavExtra } from "./content";

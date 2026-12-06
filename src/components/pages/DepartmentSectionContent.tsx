@@ -1,5 +1,5 @@
 import { Check, Download, FlaskConical, GraduationCap } from "lucide-react";
-import type { DepartmentContent, Issue } from "@/types/data/departments/content";
+import type { DepartmentContent, Issue } from "@/lib/data/departments/content";
 import { cn } from "@/lib/utils";
 
 const card = "rounded-2xl border border-primary/10 bg-card p-6";
@@ -79,7 +79,7 @@ function IssueCards({ issues }: { issues: Issue[] }) {
 
 /**
  * The body of one department sub-page, picked by the section's slug. Every piece of wording comes from
- * data.js (departments.content). Returns null when the department has nothing for that kind of section.
+ * src/data (departments.content). Returns null when the department has nothing for that kind of section.
  */
 export function DepartmentSectionContent({ slug, content }: { slug: string; content: DepartmentContent | undefined }) {
   if (!content) return null;

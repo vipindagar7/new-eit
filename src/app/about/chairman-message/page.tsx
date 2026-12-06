@@ -1,4 +1,5 @@
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
+import { Lens } from "@/components/ui/Lens";
 import { SmartImage, initials } from "@/components/home/SmartImage";
 import { PageHero } from "@/components/pages/PageHero";
 import { PageSection } from "@/components/pages/PageSection";
@@ -30,7 +31,7 @@ export default async function Page() {
                   {chairman ? (
                     <div data-anim="card" className="flex flex-col gap-8 rounded-2xl border border-primary/10 bg-eit-surface p-8 sm:flex-row sm:items-start sm:p-10">
                       <div className="relative aspect-square w-24 shrink-0 overflow-hidden rounded-full [container-type:inline-size]">
-                        <SmartImage image={chairman.photo} accent="#CFE7EC" label={initials(chairman.name)} sizes="96px" />
+                        <Lens className="absolute inset-0" lensSize={64} zoomFactor={2.2}><SmartImage image={chairman.photo} accent="#CFE7EC" label={initials(chairman.name)} sizes="96px" /></Lens>
                       </div>
                       <div>
                         <p className="text-xl font-semibold text-primary">{chairman.name}</p>

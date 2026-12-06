@@ -1,13 +1,25 @@
-// Content for this area lives here — never inside components.
-// The content shown by this area lives in src/data/content/ (file named below) and reaches here through src/data/data.js.
-// Section in data.js: campus.library
-// File: src/data/content/campus/library.json
-/** @typedef {import("@/types/data/campus/library").LibraryResource} LibraryResource */
-
-import { campus as campusData } from "../data.js";
-/**
- * @type {LibraryResource[]}
- */
-export const libraryResources = campusData.library;
-/** Campus life intro, chairman's quote, student societies and Star Night (data.js campus.intro). */
-export const campusIntro = campusData.intro;
+// campus.library
+// Edit the values below (JSON format). The site picks up changes automatically.
+export const library = [
+  {
+    "id": "lib-1",
+    "title": "Online catalogue",
+    "description": "Search books, journals and theses held in the library.",
+    "href": "/campus-life/library"
+  },
+  {
+    "id": "lib-2",
+    "title": "Digital library (e-books and journals)",
+    "description": "Access licensed e-journals and e-books from campus and by login."
+  },
+  {
+    "id": "lib-3",
+    "title": "Previous-year question papers",
+    "description": "University papers by programme and semester."
+  },
+  {
+    "id": "lib-4",
+    "title": "Library rules and timings",
+    "description": "Borrowing limits, fines and opening hours."
+  }
+];

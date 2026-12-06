@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Lens } from "@/components/ui/Lens";
 import { ArrowRight } from "lucide-react";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { SmartImage, initials } from "@/components/home/SmartImage";
@@ -11,7 +12,7 @@ import { PageSections } from "@/components/pages/PageSections";
 import { QuickLinksGrid } from "@/components/pages/QuickLinksGrid";
 import { SectionNote } from "@/components/pages/SectionNote";
 import { getAlumniDirectory } from "@/lib/campus";
-import { alumniSpotlight, alumniSummary, alumniThroughTheYears } from "@/data/alumni/alumni";
+import { alumniSpotlight, alumniSummary, alumniThroughTheYears } from "@/lib/data/alumni/alumni";
 import { AlumniSpotlight } from "@/components/pages/AlumniSpotlight";
 import { getCelebrities } from "@/lib/content";
 import { toResolved } from "@/lib/events";
@@ -71,7 +72,7 @@ export default async function Page() {
                       {alumniThroughTheYears.map((a, i) => (
                         <li key={a.id} data-anim="card" className="overflow-hidden rounded-2xl border border-primary/10 bg-card">
                           <div className="relative aspect-[4/5] [container-type:inline-size]">
-                            <SmartImage image={toResolved(a.photo)} accent={ACCENTS[i % ACCENTS.length]} label={initials(a.name)} sizes="(min-width: 1024px) 18vw, 45vw" />
+                            <Lens className="absolute inset-0"><SmartImage image={toResolved(a.photo)} accent={ACCENTS[i % ACCENTS.length]} label={initials(a.name)} sizes="(min-width: 1024px) 18vw, 45vw" /></Lens>
                           </div>
                           <div className="p-4">
                             <p className="font-bold text-primary">{a.name}</p>

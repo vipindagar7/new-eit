@@ -1,23 +1,20 @@
-/** @typedef {import("@/types/data/site/social").SocialPlatform} SocialPlatform */
-/** @typedef {import("@/types/data/site/social").SocialLink} SocialLink */
-
-/**
- * EIT's social profiles. Fill in the real URLs; an empty list hides every social icon on the site
- * (the side rail, the footer and the menu). Nothing here is guessed.
- */
-import { site as siteData } from "../data.js";
-/**
- * @type {Record<SocialPlatform, string>}
- */
-export const socialLabels = {
-    facebook: "Facebook",
-    instagram: "Instagram",
-    linkedin: "LinkedIn",
-    youtube: "YouTube",
-    x: "X",
-};
-// Example: { platform: "instagram", href: "https://www.instagram.com/your-handle" }
-/**
- * @type {SocialLink[]}
- */
-export const socialLinks = siteData.social;
+// site.social
+// Edit the values below (JSON format). The site picks up changes automatically.
+export const social = [
+  {
+    "platform": "instagram",
+    "href": "https://www.instagram.com/echeloninstituteoftechnology"
+  },
+  {
+    "platform": "linkedin",
+    "href": "https://www.linkedin.com/school/echelon-institute-of-technology"
+  },
+  {
+    "platform": "youtube",
+    "href": "https://www.youtube.com/@echeloninstituteoftechnology"
+  },
+  {
+    "platform": "x",
+    "href": "https://x.com/eit_faridabad"
+  }
+];

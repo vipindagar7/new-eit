@@ -4,7 +4,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, MapPin } from "lucide-react";
 import { Container } from "@/components/layout/Container";
-import { eventsSection } from "@/data/home/events";
+import { eventsSection } from "@/lib/data/home/events";
 import { useCarousel } from "@/hooks/use-carousel";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { easing } from "@/lib/animations";

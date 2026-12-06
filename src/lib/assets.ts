@@ -5,9 +5,9 @@
  * Do not import this file from a Client Component.
  */
 import { publicFileExists } from "@/lib/public-files";
-import { featuredProgramSlugs } from "@/data/home/programs";
-import { programs } from "@/data/programs/programs";
-import type { ResolvedProgram } from "@/types/data/programs/programs";
+import { featuredProgramSlugs } from "@/lib/data/home/programs";
+import { programs } from "@/lib/data/programs/programs";
+import type { ResolvedProgram } from "@/lib/data/programs/programs";
 
 const exists = publicFileExists;
 

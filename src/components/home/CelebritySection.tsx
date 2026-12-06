@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Dialog } from "radix-ui";
 import { ArrowUpRight, ChevronLeft, ChevronRight, Maximize2, Pause, Play, X } from "lucide-react";
 import { Container } from "@/components/layout/Container";
-import { celebritiesSection } from "@/data/home/celebrities";
+import { celebritiesSection } from "@/lib/data/home/celebrities";
 import { useCarousel } from "@/hooks/use-carousel";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { easing } from "@/lib/animations";

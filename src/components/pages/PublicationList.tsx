@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ExternalLink, FileText } from "lucide-react";
-import type { Publication } from "@/types/data/research/publications";
+import type { Publication } from "@/lib/data/research/publications";
 import { cn } from "@/lib/utils";
 
 interface PublicationListProps {

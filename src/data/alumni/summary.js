@@ -1,0 +1,43 @@
+// alumni.summary
+// Edit the values below (JSON format). The site picks up changes automatically.
+export const summary = {
+  "alumniPlaced": "10,000+",
+  "companies": "1,500+",
+  "batches": "15",
+  "range": "2011 – 2025",
+  "quote": "Education is not the filling of a pail, but the lighting of a fire. At Echelon, we light that fire and watch our alumni illuminate the world.",
+  "placedAt": [
+    "Microsoft",
+    "TCS",
+    "Infosys",
+    "Wipro",
+    "Accenture",
+    "HCL",
+    "Tech Mahindra",
+    "Capgemini",
+    "Deloitte",
+    "PwC",
+    "KPMG",
+    "EY",
+    "Reliance",
+    "Maruti Suzuki",
+    "HSBC",
+    "NatWest",
+    "Airbus",
+    "Qualcomm",
+    "Intel",
+    "Oracle",
+    "Samsung",
+    "Bain & Company",
+    "Nagarro",
+    "GoDaddy",
+    "BYJU'S",
+    "Flipkart",
+    "Physics Wallah",
+    "Paytm",
+    "Pine Labs",
+    "Zoho",
+    "IndiGo",
+    "GlobalLogic"
+  ]
+};

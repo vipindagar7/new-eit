@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
-import type { HistoryMilestone } from "@/types/data/about/history";
+import type { HistoryMilestone } from "@/lib/data/about/history";
 import { RichHtml } from "@/components/ui/RichHtml";
 import { cn } from "@/lib/utils";
 

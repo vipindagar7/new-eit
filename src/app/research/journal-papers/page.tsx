@@ -7,8 +7,8 @@ import { PublicationList } from "@/components/pages/PublicationList";
 import { QuickLinksGrid, type QuickLink } from "@/components/pages/QuickLinksGrid";
 import { SectionNote } from "@/components/pages/SectionNote";
 import { SectionPageShell } from "@/components/pages/SectionPageShell";
-import { journalPaperDepartments } from "@/data/departments/departments";
-import { getRoutesInGroup } from "@/data/site/routes";
+import { journalPaperDepartments } from "@/lib/data/departments/departments";
+import { getRoutesInGroup } from "@/lib/data/site/routes";
 import { getJournalPapers } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
 

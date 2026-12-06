@@ -8,9 +8,9 @@ import { PageSection } from "@/components/pages/PageSection";
 import { PageSections } from "@/components/pages/PageSections";
 import { SectionNote } from "@/components/pages/SectionNote";
 import { SectionPageShell } from "@/components/pages/SectionPageShell";
-import { disclosureFeeTable, disclosureProgrammeRows, mandatoryDisclosureDetails } from "@/data/about/disclosure";
-import type { DisclosureFact, DisclosureSection } from "@/types/data/about/disclosure";
-import { getCommittee, getGoverningBody, getMandatoryDisclosure } from "@/lib/content";
+import { disclosureFeeTable, disclosureProgrammeRows, mandatoryDisclosureDetails } from "@/lib/data/about/disclosure";
+import type { DisclosureFact, DisclosureSection } from "@/lib/data/about/disclosure";
+import { getCommittee, getBoardOfGovernors, getMandatoryDisclosure } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
 import type { CommitteeMember } from "@/types";
 
@@ -71,7 +71,7 @@ function Block({ section, index, children }: { section: DisclosureSection; index
 export default async function Page() {
   const { tagline, sections } = mandatoryDisclosureDetails;
   const slugs = [...new Set(sections.flatMap((s) => (s.kind === "committee" && s.committee ? [s.committee] : [])))];
-  const [committeeList, board, documents] = await Promise.all([Promise.all(slugs.map((slug) => getCommittee(slug))), getGoverningBody(), getMandatoryDisclosure()]);
+  const [committeeList, board, documents] = await Promise.all([Promise.all(slugs.map((slug) => getCommittee(slug))), getBoardOfGovernors(), getMandatoryDisclosure()]);
   const committeeMembers = new Map(slugs.map((slug, i) => [slug, committeeList[i]?.members ?? []]));
   const programmeRows = disclosureProgrammeRows();
   const fees = disclosureFeeTable();

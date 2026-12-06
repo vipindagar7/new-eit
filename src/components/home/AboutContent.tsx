@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { BrandMark } from "@/components/layout/BrandMark";
 import { Button } from "@/components/ui/button";
 import { RichHtml } from "@/components/ui/RichHtml";
-import type { AboutContent as AboutContentData } from "@/types/data/home/about";
+import type { AboutContent as AboutContentData } from "@/lib/data/home/about";
 import { cn } from "@/lib/utils";
 
 /** Heading, copy and actions. Every piece carries `data-about-item` so the scroll timeline can stagger it in. */
@@ -27,9 +27,9 @@ export function AboutContent({ content, className }: { content: AboutContentData
       </div>
 
       {(content.primaryAction || content.secondaryAction) && (
-        <div data-about-item className="mt-8 flex flex-wrap items-center gap-3">
+        <div data-about-item className="mt-8 flex flex-wrap items-center gap-2 sm:gap-2.5">
           {content.primaryAction && (
-            <Button asChild size="lg" className="rounded-full">
+            <Button asChild className="h-11 rounded-full px-5 text-sm">
               <Link href={content.primaryAction.href}>
                 {content.primaryAction.label}
                 <ArrowRight aria-hidden />
@@ -37,8 +37,13 @@ export function AboutContent({ content, className }: { content: AboutContentData
             </Button>
           )}
           {content.secondaryAction && (
-            <Button asChild size="lg" variant="ghost" className="rounded-full border border-primary/25 hover:bg-primary/5">
+            <Button asChild variant="ghost" className="h-11 rounded-full border border-primary/25 px-4 text-sm hover:bg-primary/5">
               <Link href={content.secondaryAction.href}>{content.secondaryAction.label}</Link>
+            </Button>
+          )}
+          {content.chairmanAction && (
+            <Button asChild variant="ghost" className="h-11 rounded-full border border-primary/25 px-4 text-sm hover:bg-primary/5">
+              <Link href={content.chairmanAction.href}>{content.chairmanAction.label}</Link>
             </Button>
           )}
         </div>

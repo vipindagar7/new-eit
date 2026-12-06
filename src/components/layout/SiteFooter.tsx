@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { footerColumns, getCopyright, legalLinks } from "@/data/site/footer";
-import { siteConfig } from "@/data/site/site";
+import { footerColumns, getCopyright, legalLinks } from "@/lib/data/site/footer";
+import { siteConfig } from "@/lib/data/site/site";
 import { getLogoAssets } from "@/lib/assets";
 import { getFooterNavExtra, getSocialLinks } from "@/lib/content";
 import { applyOverrides, getBadges, getContactInfo, getLegalPages, getMenuOverrides, getSiteSettings } from "@/lib/site-data";

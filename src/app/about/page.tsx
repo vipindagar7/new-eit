@@ -14,9 +14,9 @@ import { SectionNote } from "@/components/pages/SectionNote";
 import { SectionPageShell } from "@/components/pages/SectionPageShell";
 import { VisionMission } from "@/components/pages/VisionMission";
 import { WhyEitCards } from "@/components/pages/WhyEitCards";
-import { allWhyEitPoints } from "@/data/about/why-eit";
-import { visionMission } from "@/data/about/vision-mission";
-import { getApprovals, getGoverningBody, getHistory, getLeadershipMessages } from "@/lib/content";
+import { allWhyEitPoints } from "@/lib/data/about/why-eit";
+import { visionMission } from "@/lib/data/about/vision-mission";
+import { getApprovals, getBoardOfGovernors, getHistory, getLeadershipMessages } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
 
 const path = "/about";
@@ -55,11 +55,11 @@ function Block({ id, eyebrow, title, more, children }: { id: string; eyebrow: st
 
 /**
  * About EIT: the About sidebar on the left (same as every About page) and the full overview on the right:
- * the pinned-card timeline, Vision & Mission, the Chairman's and Director's messages, Why EIT, the Governing Body,
+ * the pinned-card timeline, Vision & Mission, the Chairman's and Director's messages, Why EIT, the Board of Governors,
  * approvals and the committees. Each block links to its own full page in the About menu.
  */
 export default async function Page() {
-  const [history, messages, members, approvals] = await Promise.all([getHistory(), getLeadershipMessages(), getGoverningBody(), getApprovals()]);
+  const [history, messages, members, approvals] = await Promise.all([getHistory(), getLeadershipMessages(), getBoardOfGovernors(), getApprovals()]);
   const messageHref = (designation: string) => (designation.toLowerCase().includes("chairman") ? "/about/chairman-message" : "/about/director-message");
 
   return (
@@ -121,7 +121,7 @@ export default async function Page() {
                       <WhyEitCards points={allWhyEitPoints} initialVisible={6} columns={2} />
                     </Block>
 
-                    <Block id="governing-body" eyebrow="Governance" title={["Governing", "Body"]} more={{ href: "/about/governing-body", label: "Governing Body page" }}>
+                    <Block id="board-of-governors" eyebrow="Governance" title={["Board of", "Governors"]} more={{ href: "/about/board-of-governors", label: "Board of Governors page" }}>
                       {members.length > 0 ? (
                         <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
                           {members.map((member) => (
@@ -137,7 +137,7 @@ export default async function Page() {
                           ))}
                         </ul>
                       ) : (
-                        <SectionNote title="The Governing Body list is being finalised">Names and roles will appear here once supplied.</SectionNote>
+                        <SectionNote title="The Board of Governors list is being finalised">Names and roles will appear here once supplied.</SectionNote>
                       )}
                     </Block>
 

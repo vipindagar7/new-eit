@@ -1,4 +1,5 @@
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
+import { Lens } from "@/components/ui/Lens";
 import { SmartImage } from "@/components/home/SmartImage";
 import { PageHero } from "@/components/pages/PageHero";
 import { PageSections } from "@/components/pages/PageSections";
@@ -35,7 +36,7 @@ export default async function Page() {
                         <li key={lecture.id} data-anim="card" className="overflow-hidden rounded-2xl border border-primary/10 bg-card">
                           {lecture.images?.[0] && (
                             <div className="relative aspect-[16/9] overflow-hidden [container-type:inline-size]">
-                              <SmartImage image={lecture.images[0]} accent="#C8A5C9" sizes="(min-width: 1024px) 45vw, 90vw" />
+                              <Lens className="absolute inset-0"><SmartImage image={lecture.images[0]} accent="#C8A5C9" sizes="(min-width: 1024px) 45vw, 90vw" /></Lens>
                             </div>
                           )}
                           <div className="p-6">

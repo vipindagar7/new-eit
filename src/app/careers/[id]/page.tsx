@@ -9,7 +9,7 @@ import { PageSection } from "@/components/pages/PageSection";
 import { PageSections } from "@/components/pages/PageSections";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { RichHtml } from "@/components/ui/RichHtml";
-import { getDepartment } from "@/data/departments/departments";
+import { getDepartment } from "@/lib/data/departments/departments";
 import { getOpenings } from "@/lib/campus";
 import { SITE_URL } from "@/lib/constants";
 import { formatDay } from "@/lib/dates";

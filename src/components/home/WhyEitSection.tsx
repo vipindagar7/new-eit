@@ -4,7 +4,7 @@ import { Container } from "@/components/layout/Container";
 import { WhyEitCards } from "@/components/pages/WhyEitCards";
 import { WhyEitList } from "@/components/pages/WhyEitList";
 import { Button } from "@/components/ui/button";
-import { whyEitSection } from "@/data/home/whyEit";
+import { whyEitSection } from "@/lib/data/home/whyEit";
 import { getWhyEitPoints } from "@/lib/design-content";
 import { SectionHeading } from "./SectionHeading";
 

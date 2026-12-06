@@ -4,7 +4,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, ArrowUpRight, Lightbulb } from "lucide-react";
 import { Container } from "@/components/layout/Container";
-import { studentWorkSection } from "@/data/home/studentWork";
+import { studentWorkSection } from "@/lib/data/home/studentWork";
 import { useCarousel } from "@/hooks/use-carousel";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { easing } from "@/lib/animations";

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { getRoutesInGroup } from "@/data/site/routes";
+import { getRoutesInGroup } from "@/lib/data/site/routes";
 import type { RouteGroup } from "@/types";
 import { cn } from "@/lib/utils";
 

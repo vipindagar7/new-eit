@@ -7,7 +7,7 @@ import { currentSessionKey } from "@/lib/promos";
 import { PageSection } from "@/components/pages/PageSection";
 import { SectionPageShell } from "@/components/pages/SectionPageShell";
 import { SectionNote } from "@/components/pages/SectionNote";
-import { programs } from "@/data/programs/programs";
+import { programs } from "@/lib/data/programs/programs";
 import { getFeeStructures, getFeeTables } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
 

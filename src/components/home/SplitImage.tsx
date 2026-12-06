@@ -3,8 +3,8 @@
 import Image from "next/image";
 import type { CSSProperties, ReactNode, Ref } from "react";
 import { motion } from "framer-motion";
-import { heroTimeThemes } from "@/data/home/hero";
-import type { ResolvedHeroSlide } from "@/types/data/home/hero";
+import { heroTimeThemes } from "@/lib/data/home/hero";
+import type { ResolvedHeroSlide } from "@/lib/data/home/hero";
 import { cn } from "@/lib/utils";
 
 interface SplitImageProps {

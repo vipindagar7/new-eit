@@ -1,11 +1,11 @@
 import { CalendarDays, Sparkles, Trophy } from "lucide-react";
-import { clubActivities } from "@/data/clubs/activities";
-import { clubs, clubsUpcoming } from "@/data/clubs/clubs";
+import { clubActivities } from "@/lib/data/clubs/activities";
+import { clubs, clubsUpcoming } from "@/lib/data/clubs/clubs";
 import { formatDay } from "@/lib/dates";
 
 const ACCENTS = ["#CFE7EC", "#E6D9F2", "#F6E0C8", "#D9EBDD", "#F4D4D4", "#F3E7B5", "#D6E4F5"];
 
-/** Each society in full: tagline, about, sub-societies, activities and achievements, from data.js clubs. */
+/** Each society in full: tagline, about, sub-societies, activities and achievements, from src/data clubs. */
 export function ClubsDetail() {
   return (
     <div className="space-y-8">

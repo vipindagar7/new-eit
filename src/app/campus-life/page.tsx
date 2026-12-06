@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Lens } from "@/components/ui/Lens";
 import { ArrowRight, Bus, Dumbbell, Home, Utensils, View } from "lucide-react";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { SmartImage } from "@/components/home/SmartImage";
@@ -11,14 +12,14 @@ import { QuickLinksGrid } from "@/components/pages/QuickLinksGrid";
 import { SectionNote } from "@/components/pages/SectionNote";
 import { SectionPageShell } from "@/components/pages/SectionPageShell";
 import { RichHtml } from "@/components/ui/RichHtml";
-import { campusLifeSection } from "@/data/home/campusLife";
+import { campusLifeSection } from "@/lib/data/home/campusLife";
 import { getCampusMoments } from "@/lib/content";
 import { FACILITY_SECTIONS, getFacilities } from "@/lib/campus";
 import { getGalleries, groupAlbums, toResolved } from "@/lib/events";
 import { getSeoMetadata } from "@/lib/seo";
 import { getSiteSettings } from "@/lib/site-data";
 
-import { campusIntro } from "@/data/campus/library";
+import { campusIntro } from "@/lib/data/campus/library";
 const path = "/campus-life";
 
 export const generateMetadata = () => getSeoMetadata(path);
@@ -69,7 +70,7 @@ export default async function Page() {
                   <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
                     {moments.map((moment) => (
                       <li key={moment.id} data-anim="card" className="relative aspect-[3/4] overflow-hidden rounded-xl [container-type:inline-size]">
-                        <SmartImage image={moment.image} accent={moment.accent} sizes="(min-width: 1024px) 24vw, 45vw" />
+                        <Lens className="absolute inset-0"><SmartImage image={moment.image} accent={moment.accent} sizes="(min-width: 1024px) 24vw, 45vw" /></Lens>
                         {(moment.title || moment.caption) && (
                           <div className="absolute right-0 bottom-0 left-0 bg-gradient-to-t from-primary/80 to-transparent p-3 text-white">
                             <p className="text-sm font-semibold">{moment.title}</p>
@@ -106,7 +107,7 @@ export default async function Page() {
                               <li key={item.id} data-anim="card" className="overflow-hidden rounded-2xl border border-primary/10 bg-card">
                                 {item.image && (
                                   <div className="relative aspect-[16/10] [container-type:inline-size]">
-                                    <SmartImage image={toResolved(item.image)} accent="#CFE7EC" sizes="(min-width: 1024px) 30vw, 90vw" />
+                                    <Lens className="absolute inset-0"><SmartImage image={toResolved(item.image)} accent="#CFE7EC" sizes="(min-width: 1024px) 30vw, 90vw" /></Lens>
                                   </div>
                                 )}
                                 <div className="p-5">

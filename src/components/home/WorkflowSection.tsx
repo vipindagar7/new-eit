@@ -19,7 +19,7 @@ export async function WorkflowSection() {
           <p className="text-[clamp(1.75rem,3.4vw,2.75rem)] font-extrabold tracking-tight text-eit-brick">Breaking News</p>
           <h2 className="mt-1 text-[clamp(1.25rem,2.6vw,2rem)] font-extrabold tracking-tight text-primary uppercase">Global industry has a new face: that is you</h2>
         </div>
-        <div className="mx-auto mt-8 max-w-6xl rounded-[2rem] border border-primary/10 bg-card px-5 py-10 shadow-[0_24px_48px_-36px_rgba(23,50,77,0.5)] sm:px-8 lg:py-14">
+        <div className="mt-8 rounded-[2rem] border border-primary/10 bg-card px-5 py-10 shadow-[0_24px_48px_-36px_rgba(23,50,77,0.5)] sm:px-8 lg:py-14">
           <WorkflowStrip />
         </div>
       </Container>

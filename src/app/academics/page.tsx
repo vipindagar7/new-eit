@@ -5,9 +5,9 @@ import { PageContentSection } from "@/components/pages/PageContentBlocks";
 import { PageHero } from "@/components/pages/PageHero";
 import { PageSection } from "@/components/pages/PageSection";
 import { PageSections } from "@/components/pages/PageSections";
-import { academicCalendar, currentSessionId, entryTypes } from "@/data/academics/academic-calendar";
-import { departments } from "@/data/departments/departments";
-import { programLevelLabel, programs } from "@/data/programs/programs";
+import { academicCalendar, currentSessionId, entryTypes } from "@/lib/data/academics/academic-calendar";
+import { departments } from "@/lib/data/departments/departments";
+import { programLevelLabel, programs } from "@/lib/data/programs/programs";
 import { getSeoMetadata } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 

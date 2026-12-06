@@ -1,11 +1,14 @@
 import Image from "next/image";
+import { Lens } from "@/components/ui/Lens";
 import Link from "next/link";
 import { ArrowRight, Award } from "lucide-react";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { PageHero } from "@/components/pages/PageHero";
 import { PageSection } from "@/components/pages/PageSection";
 import { PageSections } from "@/components/pages/PageSections";
-import { students } from "@/data/data.js";
+import { academicDistinctions as academicDistinctionsData } from "@/data/students/academic-distinctions";
+import { achievements as achievementsData } from "@/data/students/achievements";
+import { prashasti2026 as prashasti2026Data } from "@/data/students/prashasti-2026";
 import { publicFileExists } from "@/lib/public-files";
 import { getSeoMetadata } from "@/lib/seo";
 
@@ -15,8 +18,8 @@ export const generateMetadata = () => getSeoMetadata(path);
 
 /** Academic distinctions, students' achievements (with photos) and the Prashasti 2K26 recognition list. */
 export default function Page() {
-  const d = students.academicDistinctions;
-  const prashasti = students.prashasti2026;
+  const d = academicDistinctionsData;
+  const prashasti = prashasti2026Data;
   const awardCount = prashasti.categories.reduce((n, c) => n + c.awards.length, 0);
 
   return (
@@ -31,13 +34,13 @@ export default function Page() {
             node: (
               <PageSection name="default" eyebrow="Students' achievements" title={["Celebrating", "excellence"]}>
                 <ul className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-                  {students.achievements.map((a) => {
+                  {achievementsData.map((a) => {
                     const img = "image" in a && a.image && publicFileExists(a.image.src) ? a.image : null;
                     return (
                       <li key={a.id} data-anim="card" className="flex flex-col overflow-hidden rounded-[1.5rem] border border-primary/10 bg-card">
                         {img ? (
                           <div className="relative aspect-[4/3] bg-eit-surface">
-                            <Image src={img.src} alt={img.alt} fill sizes="(min-width: 1280px) 30vw, (min-width: 768px) 45vw, 100vw" className="object-cover" />
+                            <Lens className="absolute inset-0"><Image src={img.src} alt={img.alt} fill sizes="(min-width: 1280px) 30vw, (min-width: 768px) 45vw, 100vw" className="object-cover" /></Lens>
                           </div>
                         ) : (
                           <div className="grid aspect-[4/3] place-items-center bg-eit-mist text-primary">

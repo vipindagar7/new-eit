@@ -1,5 +1,5 @@
 import { JsonLd } from "@/components/seo/JsonLd";
-import { getRoute } from "@/data/site/routes";
+import { getRoute } from "@/lib/data/site/routes";
 import { SITE_URL } from "@/lib/constants";
 import { getCmsSeoSettings } from "@/lib/content";
 

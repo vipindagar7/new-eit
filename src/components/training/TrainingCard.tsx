@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, ExternalLink } from "lucide-react";
-import { centres } from "@/data/centres/centres";
-import type { Training } from "@/types/data/training/training";
+import { centres } from "@/lib/data/centres/centres";
+import type { Training } from "@/lib/data/training/training";
 import { cn } from "@/lib/utils";
 
 const kindLabel: Record<Training["kind"], string> = {

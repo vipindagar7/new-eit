@@ -1,4 +1,5 @@
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
+import { Lens } from "@/components/ui/Lens";
 import { SmartImage } from "@/components/home/SmartImage";
 import { PageHero } from "@/components/pages/PageHero";
 import { PageSections } from "@/components/pages/PageSections";
@@ -32,7 +33,7 @@ export default async function Page() {
                     <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
                       {gallery.map((entry, index) => (
                         <li key={index} data-anim="card" className="relative aspect-[4/3] overflow-hidden rounded-xl [container-type:inline-size]">
-                          <SmartImage image={entry.image} accent="#CFE7EC" sizes="(min-width: 1024px) 24vw, 45vw" />
+                          <Lens className="absolute inset-0"><SmartImage image={entry.image} accent="#CFE7EC" sizes="(min-width: 1024px) 24vw, 45vw" /></Lens>
                           {entry.caption && (
                             <p className="absolute right-0 bottom-0 left-0 bg-gradient-to-t from-primary/80 to-transparent p-3 text-xs font-medium text-white">{entry.caption}</p>
                           )}

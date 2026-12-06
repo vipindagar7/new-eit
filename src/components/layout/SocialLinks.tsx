@@ -1,5 +1,5 @@
-import { socialLabels } from "@/data/site/social";
-import type { SocialLink } from "@/types/data/site/social";
+import { socialLabels } from "@/lib/data/site/social";
+import type { SocialLink } from "@/lib/data/site/social";
 import { cn } from "@/lib/utils";
 import { socialPaths } from "./social-paths";
 

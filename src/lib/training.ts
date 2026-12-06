@@ -1,5 +1,5 @@
-import { trainingDomains, trainings } from "@/data/training/training";
-import type { Training, TrainingDomain } from "@/types/data/training/training";
+import { trainingDomains, trainings } from "@/lib/data/training/training";
+import type { Training, TrainingDomain } from "@/lib/data/training/training";
 
 /** Every training domain with its trainings, in data order. Domains with no training are left out. */
 export function getTrainingGroups(): { domain: TrainingDomain; items: Training[] }[] {

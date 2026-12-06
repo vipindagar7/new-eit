@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 import { spawn } from "node:child_process";
-import { legacyRedirects } from "./src/data/legacy/redirects";
+import { legacyRedirects } from "./src/lib/data/legacy/redirects";
 
 /**
  * Pictures uploaded in the CMS are served from the CMS's own address (derived from CMS_API_URL),

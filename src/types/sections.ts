@@ -29,7 +29,7 @@ export interface CentreView {
   partner?: string;
   vision?: string;
   closing?: string;
-  sections?: import("@/types/data/centres/centres").LabSection[];
+  sections?: import("@/lib/data/centres/centres").LabSection[];
 }
 
 export interface StoryView {

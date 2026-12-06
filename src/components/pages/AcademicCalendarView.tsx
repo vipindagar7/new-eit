@@ -2,8 +2,8 @@
 
 import { useMemo, useState } from "react";
 import { CalendarDays, ChevronLeft, ChevronRight, Download, ExternalLink, LayoutGrid, List } from "lucide-react";
-import { entryTypes } from "@/data/academics/academic-calendar";
-import type { CalendarEntry, CalendarEntryType, CalendarSession } from "@/types/data/academics/academic-calendar";
+import { entryTypes } from "@/lib/data/academics/academic-calendar";
+import type { CalendarEntry, CalendarEntryType, CalendarSession } from "@/lib/data/academics/academic-calendar";
 import { cn } from "@/lib/utils";
 
 const WEEK = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];

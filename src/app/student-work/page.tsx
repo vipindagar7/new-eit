@@ -7,12 +7,12 @@ import { PageSections } from "@/components/pages/PageSections";
 import { PageContentSection } from "@/components/pages/PageContentBlocks";
 import { PageSection } from "@/components/pages/PageSection";
 import { SectionNote } from "@/components/pages/SectionNote";
-import { studentWorkSection } from "@/data/home/studentWork";
+import { studentWorkSection } from "@/lib/data/home/studentWork";
 import { getProjects } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
 
-import { innovationIntro } from "@/data/students/projects";
-import { videoTestimonials } from "@/data/students/testimonials";
+import { innovationIntro } from "@/lib/data/students/projects";
+import { videoTestimonials } from "@/lib/data/students/testimonials";
 import { VideoTestimonials } from "@/components/pages/VideoTestimonials";
 const path = "/student-work";
 

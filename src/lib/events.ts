@@ -4,9 +4,9 @@
  */
 import { cmsAssetUrl, cmsFetch } from "./cms";
 import { slugify, todayIso, yearOf } from "./dates";
-import { events as localEvents } from "@/data/events/events";
-import { announcements as localNotices } from "@/data/events/announcements";
-import { galleries as localGalleries } from "@/data/campus/galleries";
+import { events as localEvents } from "@/lib/data/events/events";
+import { announcements as localNotices } from "@/lib/data/events/announcements";
+import { galleries as localGalleries } from "@/lib/data/campus/galleries";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Row = Record<string, any>;
@@ -47,7 +47,7 @@ const img = (src: unknown, alt: unknown, caption?: unknown): Img | undefined => 
   return url ? { src: url, alt: str(alt) ?? "", caption: str(caption) } : undefined;
 };
 
-/** Event type for the filters, worked out from the title of an event in data.js. */
+/** Event type for the filters, worked out from the title of an event in src/data. */
 const eventTypeOf = (title: string): string => {
   const t = title.toLowerCase();
   if (/fest|echiesta|dandiya|tashanbaaz|thanksgiving|independence|yoga|homecoming|aarohan/.test(t)) return "Cultural & celebrations";
@@ -60,7 +60,7 @@ const eventTypeOf = (title: string): string => {
   return "Workshops & talks";
 };
 
-/** Without a CMS the events come from data.js (events.events). */
+/** Without a CMS the events come from src/data (events.events). */
 function eventsFromData(): EventFull[] {
   const today = todayIso();
   return localEvents
@@ -172,7 +172,7 @@ export interface NoticeFull {
 export async function getAllNotices(): Promise<NoticeFull[]> {
   const rows = await cmsFetch<Row>("notices");
   if (rows.length === 0) {
-    // Without a CMS: data.js events.announcements.
+    // Without a CMS: src/data events.announcements.
     return localNotices
       .map((n) => ({ id: n.id, title: n.title, date: n.date, href: n.href, important: Boolean(n.important), pinned: false, departmentSlugs: [] as string[] }))
       .sort((a, b) => Number(b.important) - Number(a.important) || b.date.localeCompare(a.date));
@@ -214,7 +214,7 @@ export interface GalleryAlbum {
 export async function getGalleries(): Promise<GalleryAlbum[]> {
   const rows = await cmsFetch<Row>("galleries");
   if (rows.length === 0) {
-    // Without a CMS: data.js campus.galleries.
+    // Without a CMS: src/data campus.galleries.
     return localGalleries.map((g) => {
       const photos = g.images.map((i) => ({ src: i.image.src, alt: i.image.alt, caption: i.caption }));
       const years = g.images.map((i) => i.year).filter((y): y is number => typeof y === "number");

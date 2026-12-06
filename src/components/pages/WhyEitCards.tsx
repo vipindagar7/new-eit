@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import { RichHtml } from "@/components/ui/RichHtml";
-import type { WhyEitPoint } from "@/types/data/home/whyEit";
+import type { WhyEitPoint } from "@/lib/data/home/whyEit";
 import { cn } from "@/lib/utils";
 
 const pad = (value: number) => String(value).padStart(2, "0");

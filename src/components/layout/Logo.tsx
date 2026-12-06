@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { siteConfig } from "@/data/site/site";
+import { siteConfig } from "@/lib/data/site/site";
 import type { LogoAssets } from "@/lib/assets";
 import { cn } from "@/lib/utils";
 

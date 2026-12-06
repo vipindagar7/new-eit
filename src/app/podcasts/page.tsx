@@ -5,7 +5,7 @@ import { PageSections } from "@/components/pages/PageSections";
 import { PageContentSection } from "@/components/pages/PageContentBlocks";
 import { PageSection } from "@/components/pages/PageSection";
 import { SectionNote } from "@/components/pages/SectionNote";
-import { podcastsSection } from "@/data/home/podcasts";
+import { podcastsSection } from "@/lib/data/home/podcasts";
 import { getEpisodes } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
 

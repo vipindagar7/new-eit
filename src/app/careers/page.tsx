@@ -7,7 +7,7 @@ import { PageHero } from "@/components/pages/PageHero";
 import { PageSection } from "@/components/pages/PageSection";
 import { PageSections } from "@/components/pages/PageSections";
 import { SectionNote } from "@/components/pages/SectionNote";
-import { getDepartment } from "@/data/departments/departments";
+import { getDepartment } from "@/lib/data/departments/departments";
 import { getOpenings, type Opening } from "@/lib/campus";
 import { formatDay } from "@/lib/dates";
 import { getContactInfo } from "@/lib/site-data";

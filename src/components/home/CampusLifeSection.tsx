@@ -4,7 +4,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/layout/Container";
-import { campusLifeSection } from "@/data/home/campusLife";
+import { campusLifeSection } from "@/lib/data/home/campusLife";
 import { useCarousel } from "@/hooks/use-carousel";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { cn } from "@/lib/utils";

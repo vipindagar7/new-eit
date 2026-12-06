@@ -4,7 +4,7 @@
  * badges and menu edits. Every getter fails open: no CMS (or no row) gives the defaults the site
  * already had, so nothing changes until an editor changes it.
  */
-import { siteConfig } from "@/data/site/site";
+import { siteConfig } from "@/lib/data/site/site";
 import { cmsAssetUrl, cmsFetch } from "./cms";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any

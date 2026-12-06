@@ -5,7 +5,7 @@ import { useState } from "react";
 import { ArrowRight, Pause, Play } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { Button } from "@/components/ui/button";
-import { clubsSection } from "@/data/home/clubs";
+import { clubsSection } from "@/lib/data/home/clubs";
 import type { ClubView } from "@/types/sections";
 import { Marquee } from "./Marquee";
 import { SectionHeading } from "./SectionHeading";

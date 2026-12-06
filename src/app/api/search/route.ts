@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { allRoutes } from "@/data/site/routes";
+import { allRoutes } from "@/lib/data/site/routes";
 import { cmsFetch } from "@/lib/cms";
 import { getAllEvents, getUniversityNotices } from "@/lib/events";
 import { getSiteSettings } from "@/lib/site-data";

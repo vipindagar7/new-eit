@@ -3,7 +3,7 @@
  * A page with no SEO row (or no CMS) gets exactly the metadata its route entry already gave it.
  */
 import type { Metadata } from "next";
-import { hasRoute } from "@/data/site/routes";
+import { hasRoute } from "@/lib/data/site/routes";
 import { getCmsSeoSettings } from "./content";
 import { getRouteMetadata } from "./metadata";
 

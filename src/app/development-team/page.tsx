@@ -1,7 +1,7 @@
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { PageHero } from "@/components/pages/PageHero";
 import { PageSection } from "@/components/pages/PageSection";
-import { teamMembers, teamPage } from "@/data/team/team";
+import { teamMembers, teamPage } from "@/lib/data/team/team";
 import { getSeoMetadata } from "@/lib/seo";
 
 const path = "/development-team";
@@ -16,7 +16,7 @@ const initialsOf = (name: string) =>
     .slice(0, 2)
     .toUpperCase();
 
-/** The Development Team: name and role only. Members come from data.js (team.members). */
+/** The Development Team: name and role only. Members come from src/data (team.members). */
 export default function Page() {
   return (
     <>

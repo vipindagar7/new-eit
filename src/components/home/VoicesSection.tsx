@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Quote } from "lucide-react";
 import { BrandMark } from "@/components/layout/BrandMark";
 import { Container } from "@/components/layout/Container";
-import { storiesSection } from "@/data/home/stories";
+import { storiesSection } from "@/lib/data/home/stories";
 import { useCarousel } from "@/hooks/use-carousel";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { easing } from "@/lib/animations";
@@ -95,7 +95,7 @@ export function VoicesSection({ voices }: { voices: VoiceView[] }) {
             </div>
 
             <div className="relative">
-              <div data-anim="portraits" className="relative mx-auto h-[19rem] w-full max-w-[34rem] sm:h-[23rem]">
+              <div data-anim="portraits" className="relative mx-auto h-[19rem] w-full max-w-[34rem] overflow-x-clip sm:h-[23rem]">
                   {voices.map((voice, index) => {
                     const offset = offsetOf(index, carousel.index, total);
                     const pose = poses[Math.max(-2, Math.min(2, offset))];

@@ -8,12 +8,12 @@ import { PageSection } from "@/components/pages/PageSection";
 import { PageSections } from "@/components/pages/PageSections";
 import { SectionNote } from "@/components/pages/SectionNote";
 import { RichHtml } from "@/components/ui/RichHtml";
-import { centresSection } from "@/data/home/centres";
+import { centresSection } from "@/lib/data/home/centres";
 import { getCentres } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
 import { getTrainingsForCentre } from "@/lib/training";
 import { LabsExplorer } from "@/components/pages/LabsExplorer";
-import { trainingDomains } from "@/data/training/training";
+import { trainingDomains } from "@/lib/data/training/training";
 import { cn } from "@/lib/utils";
 
 const path = "/centres";

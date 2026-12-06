@@ -112,6 +112,8 @@ export function HomeSnapItem({ children, first = false, className }: { children:
             minHeight: avail && fit < 1 ? avail / fit : avail || undefined,
             transform: fit < 1 ? `scale(${fit})` : undefined,
             transformOrigin: "top left",
+            // Lets .site-container widen by 1/fit, so after scaling the content is exactly as wide as on every other section.
+            ["--fit" as string]: fit,
           }}
         >
           <div className="home-fit-inner flex min-h-full flex-1 flex-col">{children}</div>

@@ -7,7 +7,7 @@ import { Dialog } from "radix-ui";
 import { ArrowRight, Search, X } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
-import type { SocialLink } from "@/types/data/site/social";
+import type { SocialLink } from "@/lib/data/site/social";
 import type { NavItem, NavLink } from "@/types";
 import { duration, easing } from "@/lib/animations";
 import type { LogoAssets } from "@/lib/assets";

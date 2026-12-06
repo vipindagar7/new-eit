@@ -5,8 +5,8 @@ import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { BrandMark } from "@/components/layout/BrandMark";
 import { Container } from "@/components/layout/Container";
-import { programsSection } from "@/data/home/programs";
-import type { ResolvedProgram } from "@/types/data/programs/programs";
+import { programsSection } from "@/lib/data/home/programs";
+import type { ResolvedProgram } from "@/lib/data/programs/programs";
 import { useCarousel } from "@/hooks/use-carousel";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { CarouselControls } from "./CarouselControls";
@@ -91,7 +91,7 @@ export function ProgramsSection({ programs }: { programs: ResolvedProgram[] }) {
             <motion.div
               data-anim="stage"
               data-cursor="Drag"
-              className="relative mt-4 h-[calc(var(--card-w)*1.22+4rem)] touch-pan-y [perspective:1800px]"
+              className="relative mt-4 h-[calc(var(--card-w)*1.22+4rem)] touch-pan-y overflow-x-clip [perspective:1800px]"
               onPanEnd={(_, info) => {
                 if (info.offset.x < -60) next();
                 else if (info.offset.x > 60) prev();

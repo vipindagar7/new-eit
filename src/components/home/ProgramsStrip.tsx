@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import type { ResolvedProgram } from "@/types/data/programs/programs";
+import type { ResolvedProgram } from "@/lib/data/programs/programs";
 import { cn } from "@/lib/utils";
 import { programIcons } from "./program-icons";
 

@@ -3,7 +3,7 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { BrandMark } from "@/components/layout/BrandMark";
 import { Container } from "@/components/layout/Container";
 import { Button } from "@/components/ui/button";
-import { admissionsCta } from "@/data/home/admissions";
+import { admissionsCta } from "@/lib/data/home/admissions";
 
 /** Slanted pastel bars echoing the split photograph in the About section. Purely decorative. */
 const bars = [

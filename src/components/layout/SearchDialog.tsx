@@ -6,8 +6,8 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Dialog } from "radix-ui";
 import { Search, X } from "lucide-react";
-import { allRoutes } from "@/data/site/routes";
-import { searchSuggestions } from "@/data/site/navigation";
+import { allRoutes } from "@/lib/data/site/routes";
+import { searchSuggestions } from "@/lib/data/site/navigation";
 import { duration, easing } from "@/lib/animations";
 
 interface SearchDialogProps {

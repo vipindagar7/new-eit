@@ -1,11 +1,24 @@
-// Content for this area lives here — never inside components.
-// The content shown by this area lives in src/data/content/ (file named below) and reaches here through src/data/data.js.
-// Section in data.js: placements.statistics
-// File: src/data/content/placements/statistics.json
-/** @typedef {import("@/types/data/placements/statistics").PlacementStatistic} PlacementStatistic */
-
-import { placements as placementsData } from "../data.js";
-/**
- * @type {PlacementStatistic[]}
- */
-export const placementStatistics = placementsData.statistics;
+// placements.statistics
+// Edit the values below (JSON format). The site picks up changes automatically.
+export const statistics = [
+  {
+    "id": "stat-highest",
+    "label": "Highest package",
+    "value": "52 LPA"
+  },
+  {
+    "id": "stat-offers",
+    "label": "Placement offers",
+    "value": "10,000+"
+  },
+  {
+    "id": "stat-internships",
+    "label": "Internships offered",
+    "value": "3,500+"
+  },
+  {
+    "id": "stat-recruiters",
+    "label": "Recruiting partners",
+    "value": "500+"
+  }
+];

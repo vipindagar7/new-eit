@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import { centres } from "@/data/centres/centres";
-import { getRoute } from "@/data/site/routes";
-import { trainings } from "@/data/training/training";
+import { centres } from "@/lib/data/centres/centres";
+import { getRoute } from "@/lib/data/site/routes";
+import { trainings } from "@/lib/data/training/training";
 
 /** A readable label for a page that has no registered route (a lab, a training), from its own data. */
 function fallbackLabel(segments: string[], index: number): string {

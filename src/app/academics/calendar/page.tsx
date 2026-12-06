@@ -1,14 +1,14 @@
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { AcademicCalendarView } from "@/components/pages/AcademicCalendarView";
 import { DocumentList } from "@/components/pages/DocumentList";
-import { academicCalendar, currentSessionId } from "@/data/academics/academic-calendar";
+import { academicCalendar, currentSessionId } from "@/lib/data/academics/academic-calendar";
 import { PageHero } from "@/components/pages/PageHero";
 import { PageSection } from "@/components/pages/PageSection";
 import { PageContentBlocks } from "@/components/pages/PageContentBlocks";
 import { SectionPageShell } from "@/components/pages/SectionPageShell";
 import { PageSections } from "@/components/pages/PageSections";
 import { QuickLinksGrid, type QuickLink } from "@/components/pages/QuickLinksGrid";
-import { getRoutesInGroup } from "@/data/site/routes";
+import { getRoutesInGroup } from "@/lib/data/site/routes";
 import { getAcademicCalendars, getDocumentsByCategory } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
 
