@@ -38,7 +38,7 @@ export interface SiteSettings {
 const DEFAULT_SETTINGS: SiteSettings = {
   headerCtaVisible: true,
   utilityBarEnabled: false,
-  cursorEnabled: true,
+  cursorEnabled: false,
   pageCurlEnabled: true,
   accessibilityBarEnabled: false,
   cookieBannerEnabled: false,
@@ -65,7 +65,7 @@ export async function getSiteSettings(): Promise<SiteSettings> {
     utilityApplyHref: text(row.utilityApplyHref),
     footerAbout: text(row.footerAbout),
     footerCopyright: text(row.footerCopyright),
-    cursorEnabled: on(row.cursorEnabled, true),
+    cursorEnabled: on(row.cursorEnabled, false),
     pageCurlEnabled: on(row.pageCurlEnabled, true),
     accessibilityBarEnabled: on(row.accessibilityBarEnabled, false),
     cookieBannerEnabled: on(row.cookieBannerEnabled, false),

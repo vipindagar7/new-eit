@@ -14,6 +14,8 @@ interface SectionShellFrameProps {
   titles: Record<string, string>;
   /** Normalized paths whose page setting turns the sidebar off. */
   hiddenPaths: string[];
+  /** Pages with no data yet: left out of the sidebar. */
+  exclude?: string[];
   children: ReactNode;
 }
 
@@ -23,13 +25,13 @@ interface SectionShellFrameProps {
  * the full width, and a page can carry its own sidebar title. The page content itself is passed in
  * as children from the server, so it is still rendered on the server.
  */
-export function SectionShellFrame({ group, label, items, titles, hiddenPaths, children }: SectionShellFrameProps) {
+export function SectionShellFrame({ group, label, items, titles, hiddenPaths, exclude, children }: SectionShellFrameProps) {
   const pathname = usePathname().replace(/\/+$/, "") || "/";
   if (hiddenPaths.includes(pathname)) return <div className="min-w-0">{children}</div>;
 
   return (
     <div className="grid grid-cols-1 gap-10 lg:grid-cols-[15rem_1fr] lg:gap-14">
-      <SectionSidebar group={group} label={label} items={items} title={titles[pathname]} />
+      <SectionSidebar group={group} label={label} items={items} title={titles[pathname]} exclude={exclude} />
       <div className="min-w-0">{children}</div>
     </div>
   );

@@ -1,3 +1,5 @@
+import { notFound } from "next/navigation";
+import { isEmptyPage } from "@/lib/empty-pages";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { PageHero } from "@/components/pages/PageHero";
 import { PageSections } from "@/components/pages/PageSections";
@@ -15,6 +17,7 @@ const path = "/admissions/ipu-cet";
 export const generateMetadata = () => getSeoMetadata(path);
 
 export default async function Page() {
+  if (await isEmptyPage(path)) notFound();
   const exam = await getEntranceExam("ipu-cet");
 
   return (

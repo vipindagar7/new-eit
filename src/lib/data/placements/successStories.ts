@@ -5,6 +5,8 @@ import { successStories as successStoriesSource } from "../../../data/placements
 
 export interface SuccessStory {
   id: string;
+  /** Serial number in PLACED_STUDENTS_DATA — also the photo's file name (public/images/placements/placed-students/<srNo>.webp). */
+  srNo?: number;
   studentName: string;
   batch?: string;
   company: string;

@@ -3,11 +3,12 @@
  *
  * Files are NOT copied yet. To publish one:
  *   1. Download it from the old site and save it at `file` (under /public/documents/...).
- *   2. Flip `available` to true.
+ *   2. Nothing else: `available` turns on by itself once the file exists in /public (checked from the public-files manifest).
  * Once available, the old `/pdf/...` URL is redirected automatically
  * (see data/legacy/redirects.ts).
  */
 import type { SiteDocument } from "../../../types";
+import { publicFileExists } from "../../public-files";
 
 const doc = (
   id: string,
@@ -21,7 +22,7 @@ const doc = (
   category,
   legacyPath,
   file: `/documents/${category}/${fileName}`,
-  available: false,
+  available: publicFileExists(`/documents/${category}/${fileName}`),
 });
 
 export const documents: SiteDocument[] = [

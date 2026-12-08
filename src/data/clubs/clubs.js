@@ -4,6 +4,10 @@ export const clubs = [
   {
     "id": "club-samvedna",
     "name": "Samvedna Society",
+    "logo": {
+      "src": "/images/clubs/logos/samvedna-society.png",
+      "alt": "Samvedna Society logo"
+    },
     "tagline": "Serve with Heart",
     "summary": "Samvedna Society embodies the essence of compassion, responsibility, and community spirit. It is dedicated to social causes and awareness programs that foster empathy among students.",
     "subSocieties": [
@@ -32,7 +36,7 @@ export const clubs = [
     "href": "/clubs/samvedna-society",
     "slug": "samvedna-society",
     "head": {
-      "name": "Faculty Coordinator",
+      "name": "Dr. Poonam Rani",
       "designation": "Faculty Coordinator, Samvedna Society",
       "message": [
         "Welcome to Samvedna Society — “Serve with Heart”.",
@@ -40,8 +44,8 @@ export const clubs = [
         "Every student is welcome to join. Come to our next activity, meet the student team and find where you fit in."
       ],
       "photo": {
-        "src": "/images/clubs/heads/faculty-coordinator.webp",
-        "alt": "Faculty Coordinator"
+        "src": "/images/clubs/heads/poonam-rani.webp",
+        "alt": "Dr. Poonam Rani"
       }
     },
     "photo": {
@@ -52,6 +56,10 @@ export const clubs = [
   {
     "id": "club-kshitij",
     "name": "Kshitij Cultural Society",
+    "logo": {
+      "src": "/images/clubs/logos/kshitij-cultural-society.png",
+      "alt": "Kshitij Cultural Society logo"
+    },
     "tagline": "Unleash Creativity",
     "summary": "Kshitij is the cultural heartbeat of the campus — where art, rhythm, and imagination meet. The society provides a vibrant platform for students to showcase their artistic and creative abilities across multiple domains.",
     "subSocieties": [
@@ -84,7 +92,7 @@ export const clubs = [
     "href": "/clubs/kshitij-cultural-society",
     "slug": "kshitij-cultural-society",
     "head": {
-      "name": "Faculty Coordinator",
+      "name": "Ms. Shefali Madan",
       "designation": "Faculty Coordinator, Kshitij Cultural Society",
       "message": [
         "Welcome to Kshitij Cultural Society — “Unleash Creativity”.",
@@ -92,8 +100,8 @@ export const clubs = [
         "Every student is welcome to join. Come to our next activity, meet the student team and find where you fit in."
       ],
       "photo": {
-        "src": "/images/clubs/heads/faculty-coordinator.webp",
-        "alt": "Faculty Coordinator"
+        "src": "/images/clubs/heads/shefali-madan.webp",
+        "alt": "Ms. Shefali Madan"
       }
     },
     "photo": {
@@ -104,12 +112,16 @@ export const clubs = [
   {
     "id": "club-literary",
     "name": "Literary Society (Carpe Diem)",
+    "logo": {
+      "src": "/images/clubs/logos/literary-society.png",
+      "alt": "Literary Society (Carpe Diem) logo"
+    },
     "tagline": "Words that Inspire",
     "summary": "The Literary Society, known as Carpe Diem, cultivates the art of communication and creative thinking among students. It organizes debates, poetry recitations, storytelling, and open mic sessions — nurturing eloquence and confidence.",
     "href": "/clubs/literary-society",
     "slug": "literary-society",
     "head": {
-      "name": "Faculty Coordinator",
+      "name": "Mr. Akshay Sangwan",
       "designation": "Faculty Coordinator, Literary Society (Carpe Diem)",
       "message": [
         "Welcome to Literary Society (Carpe Diem) — “Words that Inspire”.",
@@ -117,8 +129,8 @@ export const clubs = [
         "Every student is welcome to join. Come to our next activity, meet the student team and find where you fit in."
       ],
       "photo": {
-        "src": "/images/clubs/heads/faculty-coordinator.webp",
-        "alt": "Faculty Coordinator"
+        "src": "/images/clubs/heads/akshay-sangwan.webp",
+        "alt": "Mr. Akshay Sangwan"
       }
     },
     "photo": {
@@ -129,6 +141,10 @@ export const clubs = [
   {
     "id": "club-yuva-kreeda",
     "name": "Yuva Kreeda Society",
+    "logo": {
+      "src": "/images/clubs/logos/yuva-kreeda-society.png",
+      "alt": "Yuva Kreeda Society logo"
+    },
     "tagline": "Play with Passion",
     "summary": "Yuva Kreeda Society is the powerhouse of sports and fitness on campus. It encourages teamwork, discipline, and endurance through inter-house, inter-departmental, and inter-college sports events. Whether indoor games or outdoor tournaments, every match reflects energy, dedication, and the spirit of healthy competition.",
     "achievements": [
@@ -137,7 +153,7 @@ export const clubs = [
     "href": "/clubs/yuva-kreeda-society",
     "slug": "yuva-kreeda-society",
     "head": {
-      "name": "Faculty Coordinator",
+      "name": "Mr. Saransh Prakash",
       "designation": "Faculty Coordinator, Yuva Kreeda Society",
       "message": [
         "Welcome to Yuva Kreeda Society — “Play with Passion”.",
@@ -145,8 +161,8 @@ export const clubs = [
         "Every student is welcome to join. Come to our next activity, meet the student team and find where you fit in."
       ],
       "photo": {
-        "src": "/images/clubs/heads/faculty-coordinator.webp",
-        "alt": "Faculty Coordinator"
+        "src": "/images/clubs/heads/saransh-prakash.webp",
+        "alt": "Mr. Saransh Prakash"
       }
     },
     "photo": {
@@ -157,6 +173,10 @@ export const clubs = [
   {
     "id": "club-technovation",
     "name": "Technovation Club",
+    "logo": {
+      "src": "/images/clubs/logos/technovation-club.png",
+      "alt": "Technovation Club logo"
+    },
     "tagline": "Innovate to Inspire",
     "summary": "Technovation Club brings together the innovators, coders, and tech enthusiasts of Echelon. It fosters learning through innovation and experimentation, hosting workshops, competitions, and tech exhibitions.",
     "subSocieties": [
@@ -181,7 +201,7 @@ export const clubs = [
     "href": "/clubs/technovation-club",
     "slug": "technovation-club",
     "head": {
-      "name": "Faculty Coordinator",
+      "name": "Ms. Sankeeta Jha",
       "designation": "Faculty Coordinator, Technovation Club",
       "message": [
         "Welcome to Technovation Club — “Innovate to Inspire”.",
@@ -189,8 +209,8 @@ export const clubs = [
         "Every student is welcome to join. Come to our next activity, meet the student team and find where you fit in."
       ],
       "photo": {
-        "src": "/images/clubs/heads/faculty-coordinator.webp",
-        "alt": "Faculty Coordinator"
+        "src": "/images/clubs/heads/sankeeta-jha.webp",
+        "alt": "Ms. Sankeeta Jha"
       }
     },
     "photo": {
@@ -201,6 +221,10 @@ export const clubs = [
   {
     "id": "club-nss",
     "name": "NSS (National Service Scheme)",
+    "logo": {
+      "src": "/images/clubs/logos/nss.png",
+      "alt": "NSS (National Service Scheme) logo"
+    },
     "tagline": "Not Me, But You",
     "summary": "The National Service Scheme (NSS) cultivates a sense of social responsibility among students. Through camps, drives, and volunteering projects, NSS inspires youth to contribute selflessly to the community.",
     "achievements": [
@@ -209,7 +233,7 @@ export const clubs = [
     "href": "/clubs/nss",
     "slug": "nss",
     "head": {
-      "name": "Faculty Coordinator",
+      "name": "Dr. Poonam Rani",
       "designation": "Faculty Coordinator, NSS (National Service Scheme)",
       "message": [
         "Welcome to NSS (National Service Scheme) — “Not Me, But You”.",
@@ -217,8 +241,8 @@ export const clubs = [
         "Every student is welcome to join. Come to our next activity, meet the student team and find where you fit in."
       ],
       "photo": {
-        "src": "/images/clubs/heads/faculty-coordinator.webp",
-        "alt": "Faculty Coordinator"
+        "src": "/images/clubs/heads/poonam-rani.webp",
+        "alt": "Dr. Poonam Rani"
       }
     },
     "photo": {
@@ -229,6 +253,10 @@ export const clubs = [
   {
     "id": "club-computer",
     "name": "The Computer Club",
+    "logo": {
+      "src": "/images/clubs/logos/the-computer-club.png",
+      "alt": "The Computer Club logo"
+    },
     "tagline": "Code | Secure | Compete",
     "summary": "Coding, cybersecurity and competitive programming for students across programmes.",
     "href": "/clubs/the-computer-club",

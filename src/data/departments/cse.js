@@ -48,6 +48,11 @@ export const department = {
       "qualification": "Ph.D"
     },
     {
+      "name": "Dr. Manisha Vashisht",
+      "designation": "Professor",
+      "qualification": ""
+    },
+    {
       "name": "Dr. Rajeev Yadav",
       "designation": "Professor",
       "qualification": "Ph.D"
@@ -56,6 +61,11 @@ export const department = {
       "name": "Dr. Rajesh Kumar Singh",
       "designation": "Professor",
       "qualification": "Ph.D"
+    },
+    {
+      "name": "Ramesh Chandra Sahoo",
+      "designation": "Professor",
+      "qualification": ""
     },
     {
       "name": "Dr. Sheetal Chaudhary",
@@ -68,44 +78,9 @@ export const department = {
       "qualification": "Ph.D"
     },
     {
-      "name": "Dr. Mukesh Kumar Saini",
-      "designation": "Professor",
-      "qualification": "Ph.D"
-    },
-    {
-      "name": "Dr. Pramod Singh",
-      "designation": "Professor",
-      "qualification": "Ph.D"
-    },
-    {
-      "name": "Dr. Kailash Narayan",
-      "designation": "Professor",
-      "qualification": "Ph.D"
-    },
-    {
-      "name": "Dr. Sunil Verma",
-      "designation": "Professor",
-      "qualification": "Ph.D"
-    },
-    {
-      "name": "Dr. Anupama Jain",
-      "designation": "Professor",
-      "qualification": "Ph.D"
-    },
-    {
-      "name": "Dr. Md. Faiyazur Rahman Faizi",
-      "designation": "Professor",
-      "qualification": "Ph.D"
-    },
-    {
-      "name": "Dr. Shital Prasad",
-      "designation": "Professor",
-      "qualification": "Ph.D"
-    },
-    {
-      "name": "Dr. Vandana Agrawal",
-      "designation": "Professor",
-      "qualification": "Ph.D"
+      "name": "Kavita P. Moholkar",
+      "designation": "Associate Professor",
+      "qualification": ""
     },
     {
       "name": "Dr. Mahima Magon",
@@ -123,6 +98,16 @@ export const department = {
       "qualification": "Ph.D"
     },
     {
+      "name": "Roshni Golhar",
+      "designation": "Associate Professor",
+      "qualification": ""
+    },
+    {
+      "name": "Sankalp Mehandiratta",
+      "designation": "Associate Professor",
+      "qualification": ""
+    },
+    {
       "name": "Dr. Sneha Sehrawat",
       "designation": "Associate Professor",
       "qualification": "Ph.D"
@@ -133,14 +118,19 @@ export const department = {
       "qualification": "Ph.D"
     },
     {
-      "name": "Sufia Parween",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
+      "name": "Sudeep Pareek",
+      "designation": "Associate Professor",
+      "qualification": ""
     },
     {
       "name": "Anita Chauhan",
       "designation": "Assistant Professor",
       "qualification": "M.Tech"
+    },
+    {
+      "name": "Ashish Tanwar",
+      "designation": "Assistant Professor",
+      "qualification": ""
     },
     {
       "name": "Charu Rohilla",
@@ -168,6 +158,11 @@ export const department = {
       "qualification": "M.Tech"
     },
     {
+      "name": "Kirti V. Deshpande",
+      "designation": "Assistant Professor",
+      "qualification": ""
+    },
+    {
       "name": "Lavali",
       "designation": "Assistant Professor",
       "qualification": "M.Tech"
@@ -193,6 +188,16 @@ export const department = {
       "qualification": "M.Tech"
     },
     {
+      "name": "Parvinder Kumar",
+      "designation": "Assistant Professor",
+      "qualification": ""
+    },
+    {
+      "name": "Pooja Kumari",
+      "designation": "Assistant Professor",
+      "qualification": ""
+    },
+    {
       "name": "Preeti",
       "designation": "Assistant Professor",
       "qualification": "M.Tech"
@@ -213,9 +218,14 @@ export const department = {
       "qualification": "M.Tech"
     },
     {
-      "name": "Rahul Sharma",
+      "name": "Raushan Kumar",
       "designation": "Assistant Professor",
-      "qualification": "M.Tech"
+      "qualification": ""
+    },
+    {
+      "name": "Saine Dehingia",
+      "designation": "Assistant Professor",
+      "qualification": ""
     },
     {
       "name": "Sandeep Mittal",
@@ -223,19 +233,44 @@ export const department = {
       "qualification": "M.Tech"
     },
     {
+      "name": "Sanjeev Kumar",
+      "designation": "Assistant Professor",
+      "qualification": ""
+    },
+    {
+      "name": "Sanjib Dutta",
+      "designation": "Assistant Professor",
+      "qualification": ""
+    },
+    {
       "name": "Sankeeta Jha",
       "designation": "Assistant Professor",
       "qualification": "M.Tech"
     },
     {
-      "name": "Satyam Mishra",
+      "name": "Sarita Kumari",
       "designation": "Assistant Professor",
-      "qualification": "M.Tech"
+      "qualification": ""
+    },
+    {
+      "name": "Shabnam Vimal",
+      "designation": "Assistant Professor",
+      "qualification": ""
+    },
+    {
+      "name": "Shalu Khullar",
+      "designation": "Assistant Professor",
+      "qualification": ""
     },
     {
       "name": "Shikha Taneja",
       "designation": "Assistant Professor",
       "qualification": "M.Tech"
+    },
+    {
+      "name": "Sudha Gautam",
+      "designation": "Assistant Professor",
+      "qualification": ""
     },
     {
       "name": "Sunita Kumari",
@@ -249,61 +284,6 @@ export const department = {
     },
     {
       "name": "Varsha",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Vikalendu",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Vishakha Yadav",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Arti Kardam",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Meenu",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Moulima Das",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Radha",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Saif Abbas",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Shweta Singh",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Amita",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Pinki Devi (Rawat)",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Sakshi Gandhi",
       "designation": "Assistant Professor",
       "qualification": "M.Tech"
     }

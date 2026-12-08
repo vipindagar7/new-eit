@@ -186,8 +186,10 @@ function check(data, FIELDS, depts) {
   const years = new Map();
   walk(data, (text, path) => {
     if (path.startsWith("alumni.") || path.startsWith("events.") || path.startsWith("research.")) return;
+    // Bus coordinators and drivers have their own numbers; they are not the institute phone.
+    const personal = path.startsWith("campus.transport.routes");
     for (const m of text.matchAll(/Faridabad\s*[-,]?\s*(1\d{5})/g)) tally(pins, m[1], path);
-    for (const m of text.matchAll(/\+91[-\s]?(\d{5})[-\s]?(\d{5})/g)) tally(phones, m[1] + m[2], path);
+    if (!personal) for (const m of text.matchAll(/\+91[-\s]?(\d{5})[-\s]?(\d{5})/g)) tally(phones, m[1] + m[2], path);
     for (const m of text.matchAll(/\b(?:established|founded|since|set up)\s+(?:in\s+)?((?:19|20)\d{2})\b/gi)) tally(years, m[1], path);
   });
   const conflict = (label, map) => {

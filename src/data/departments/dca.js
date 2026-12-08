@@ -30,23 +30,15 @@ export const department = {
   "facultySession": "2026-27",
   "faculty": [
     {
+      "name": "Ms. Shallu Hassija",
+      "designation": "Head of Department"
+    },
+    {
       "name": "Jitender Singh Brar",
       "designation": "Professor"
     },
     {
       "name": "Lalit Kumar Khatri",
-      "designation": "Professor"
-    },
-    {
-      "name": "Sunil Khullar",
-      "designation": "Professor"
-    },
-    {
-      "name": "Vishal Soni",
-      "designation": "Professor"
-    },
-    {
-      "name": "Harish Srivastava",
       "designation": "Professor"
     },
     {
@@ -70,31 +62,11 @@ export const department = {
       "designation": "Associate Professor"
     },
     {
-      "name": "Poonam Rani",
-      "designation": "Associate Professor"
-    },
-    {
-      "name": "Shallu Hassija",
-      "designation": "Assistant Professor & HoD"
-    },
-    {
-      "name": "Aarti Sharma",
-      "designation": "Assistant Professor"
-    },
-    {
       "name": "Abhilasha Vimal Singh",
       "designation": "Assistant Professor"
     },
     {
-      "name": "Akash Vashisth",
-      "designation": "Assistant Professor"
-    },
-    {
       "name": "Anirudh Chaturvedi",
-      "designation": "Assistant Professor"
-    },
-    {
-      "name": "Ashish",
       "designation": "Assistant Professor"
     },
     {
@@ -126,6 +98,10 @@ export const department = {
       "designation": "Assistant Professor"
     },
     {
+      "name": "Rahul Sharma",
+      "designation": "Assistant Professor"
+    },
+    {
       "name": "Rajeev Sharma",
       "designation": "Assistant Professor"
     },
@@ -147,10 +123,6 @@ export const department = {
     },
     {
       "name": "Shabih Zehra",
-      "designation": "Assistant Professor"
-    },
-    {
-      "name": "Shahina Nasreen",
       "designation": "Assistant Professor"
     },
     {

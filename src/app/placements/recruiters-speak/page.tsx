@@ -1,3 +1,5 @@
+import { notFound } from "next/navigation";
+import { isEmptyPage } from "@/lib/empty-pages";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { SmartImage, initials } from "@/components/home/SmartImage";
 import { PageHero } from "@/components/pages/PageHero";
@@ -14,6 +16,7 @@ const path = "/placements/recruiters-speak";
 export const generateMetadata = () => getSeoMetadata(path);
 
 export default async function Page() {
+  if (await isEmptyPage(path)) notFound();
   const voices = await getRecruitersSpeak();
 
   return (

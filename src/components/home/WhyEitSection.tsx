@@ -1,3 +1,4 @@
+import { AdvantageBanner } from "@/components/advantage/AdvantageBanner";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Container } from "@/components/layout/Container";
@@ -30,6 +31,8 @@ export async function WhyEitSection({ variant }: { variant?: string }) {
         </div>
 
         <div className="mt-8 lg:mt-10">{variant === "list" ? <WhyEitList points={points} /> : <WhyEitCards points={points} columns={3} />}</div>
+
+        <AdvantageBanner className="mt-8 sm:p-7 lg:mt-10" />
       </Container>
     </section>
   );

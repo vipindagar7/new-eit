@@ -1,37 +1,49 @@
 import Link from "next/link";
-import { Images } from "lucide-react";
-import { SmartImage } from "@/components/home/SmartImage";
+import { ArrowUpRight, CalendarDays, Images, MapPin } from "lucide-react";
 import { dayOf, formatRange, monthShort } from "@/lib/dates";
-import { toResolved, type EventFull } from "@/lib/events";
+import type { EventFull } from "@/lib/events";
 
 const ACCENTS = ["#CFE7EC", "#E6D9F2", "#F6E0C8", "#D9EBDD", "#F4D4D4"];
 
-/** One event as a card: date badge, type, venue, short summary. The whole card is one link to the event's own page. */
+/**
+ * One event as a card, without a photo: a coloured date block, type, title, date and venue, and a short summary.
+ * The card links to the event's own page (photos live there); "View photos" opens the Google Photos album.
+ */
 export function EventCard({ event, index = 0 }: { event: EventFull; index?: number }) {
+  const accent = ACCENTS[index % ACCENTS.length];
   return (
-    <li data-anim="card" className="overflow-hidden rounded-2xl border border-primary/10 bg-card transition-shadow focus-within:shadow-lg hover:shadow-lg">
-      <Link href={`/events/${event.slug}`} className="block">
-        <div className="relative aspect-[16/10] overflow-hidden [container-type:inline-size]">
-          <SmartImage image={toResolved(event.image)} accent={ACCENTS[index % ACCENTS.length]} sizes="(min-width: 1024px) 30vw, 90vw" />
-          <div className="absolute top-3 left-3 rounded-lg bg-card/95 px-3 py-1.5 text-center leading-tight shadow-sm">
-            <p className="text-lg font-extrabold text-primary">{dayOf(event.date)}</p>
-            <p className="text-[0.6875rem] font-semibold tracking-wide text-eit-slate uppercase">{monthShort(event.date)}</p>
-          </div>
-          {event.eventType && <p className="absolute top-3 right-3 rounded-full bg-primary/85 px-3 py-1 text-xs font-semibold text-white">{event.eventType}</p>}
+    <li className="group relative flex flex-col overflow-hidden rounded-[1.5rem] border border-primary/10 bg-card transition-all duration-300 focus-within:shadow-lg hover:-translate-y-1 hover:shadow-[0_24px_44px_-28px_rgba(23,50,77,0.55)]">
+      <div className="flex items-stretch gap-4 p-5 pb-0">
+        <div className="grid w-16 shrink-0 place-items-center rounded-2xl py-2 text-center leading-tight" style={{ backgroundColor: accent }}>
+          <span>
+            <span className="block text-2xl font-extrabold tracking-tight text-primary">{dayOf(event.date)}</span>
+            <span className="block text-[0.6875rem] font-bold tracking-wide text-primary/70 uppercase">{monthShort(event.date)}</span>
+          </span>
         </div>
-        <div className="p-6">
-          <p className="text-lg font-semibold text-primary">{event.title}</p>
-          <p className="mt-1 text-sm text-muted-foreground">{[formatRange(event.date, event.endDate), event.venue].filter(Boolean).join(" · ")}</p>
-          {event.summary && <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-muted-foreground">{event.summary}</p>}
+        <div className="min-w-0 flex-1 pt-0.5">
+          {event.eventType && <p className="w-fit rounded-full bg-primary/5 px-2.5 py-0.5 text-xs font-bold text-primary">{event.eventType}</p>}
+          <h3 className="mt-2 text-lg leading-snug font-extrabold tracking-tight text-primary">
+            <Link href={`/events/${event.slug}`} className="after:absolute after:inset-0">
+              {event.title}
+            </Link>
+          </h3>
         </div>
-      </Link>
-      {event.albumUrl && (
-        <a href={event.albumUrl} target="_blank" rel="noopener noreferrer" className="mx-6 mb-6 inline-flex items-center gap-2 rounded-full border border-primary/20 px-4 py-2 text-sm font-semibold text-primary hover:bg-eit-surface">
-          <Images aria-hidden className="size-4" />
-          View photos
-          <span className="sr-only">(Google Photos, opens in a new tab)</span>
-        </a>
-      )}
+        <ArrowUpRight aria-hidden className="size-5 shrink-0 text-primary opacity-0 transition-opacity group-hover:opacity-100" />
+      </div>
+      <div className="flex flex-1 flex-col p-5">
+        <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted-foreground">
+          <span className="inline-flex items-center gap-1.5"><CalendarDays aria-hidden className="size-4" />{formatRange(event.date, event.endDate)}</span>
+          {event.venue && <span className="inline-flex items-center gap-1.5"><MapPin aria-hidden className="size-4" />{event.venue}</span>}
+        </p>
+        {event.summary && <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-muted-foreground">{event.summary}</p>}
+        {event.albumUrl && (
+          <a href={event.albumUrl} target="_blank" rel="noopener noreferrer" className="relative z-10 mt-auto inline-flex w-fit items-center gap-2 self-start rounded-full border border-primary/20 px-4 py-2 text-sm font-semibold text-primary hover:bg-eit-surface [&:not(:first-child)]:mt-4">
+            <Images aria-hidden className="size-4" />
+            View photos
+            <span className="sr-only">(Google Photos, opens in a new tab)</span>
+          </a>
+        )}
+      </div>
     </li>
   );
 }

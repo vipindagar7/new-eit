@@ -1,17 +1,17 @@
 import { Check, Download, FlaskConical, GraduationCap } from "lucide-react";
 import type { DepartmentContent, Issue } from "@/lib/data/departments/content";
 import { cn } from "@/lib/utils";
+import { reportMissing } from "@/lib/missing-data";
 
 const card = "rounded-2xl border border-primary/10 bg-card p-6";
 
-/** Shown for any part of the department data set that is null (not available yet). */
-export function NotAvailable({ what }: { what: string }) {
-  return (
-    <div data-anim="card" className="rounded-2xl border border-dashed border-primary/25 bg-eit-surface/60 p-6">
-      <p className="text-base font-bold text-primary">{what}: not available yet</p>
-      <p className="mt-1 text-sm text-muted-foreground">This information will be added by the department soon.</p>
-    </div>
-  );
+/**
+ * A part of the department data set that is null. Nothing is shown on the page — the gap is written to the
+ * server log instead ("[data-missing] DMS: PEOs").
+ */
+export function NotAvailable({ what, where = "Department" }: { what: string; where?: string }) {
+  reportMissing(where, what);
+  return null;
 }
 
 function Heading({ children }: { children: string }) {
@@ -81,8 +81,12 @@ function IssueCards({ issues }: { issues: Issue[] }) {
  * The body of one department sub-page, picked by the section's slug. Every piece of wording comes from
  * src/data (departments.content). Returns null when the department has nothing for that kind of section.
  */
-export function DepartmentSectionContent({ slug, content }: { slug: string; content: DepartmentContent | undefined }) {
+export function DepartmentSectionContent({ slug, content, department = "Department" }: { slug: string; content: DepartmentContent | undefined; department?: string }) {
   if (!content) return null;
+  const na = (what: string) => {
+    reportMissing(department, what);
+    return null;
+  };
 
   switch (slug) {
     case "vision":
@@ -104,24 +108,33 @@ export function DepartmentSectionContent({ slug, content }: { slug: string; cont
             </ol>
           </article>
         </div>
-      ) : <NotAvailable what="Vision and mission" />;
+      ) : na("Vision and mission");
 
     case "peo":
     case "pos":
+      if (!content.peo) reportMissing(department, "PEOs");
+      if (!content.pos) reportMissing(department, "Program outcomes");
+      if (!content.psos) reportMissing(department, "PSOs");
       return (
         <div className="space-y-12">
-          <div>
-            <Heading>Program Educational Objectives (PEO)</Heading>
-            {content.peo ? <Checklist items={content.peo} /> : <div className="mt-5"><NotAvailable what="PEOs" /></div>}
-          </div>
-          <div>
-            <Heading>Program Outcomes (PO)</Heading>
-            {content.pos ? <Checklist items={content.pos} /> : <div className="mt-5"><NotAvailable what="Program outcomes" /></div>}
-          </div>
-          <div>
-            <Heading>Program Specific Outcomes (PSO)</Heading>
-            {content.psos ? <Checklist items={content.psos} /> : <div className="mt-5"><NotAvailable what="PSOs" /></div>}
-          </div>
+          {content.peo && (
+            <div>
+              <Heading>Program Educational Objectives (PEO)</Heading>
+              <Checklist items={content.peo} />
+            </div>
+          )}
+          {content.pos && (
+            <div>
+              <Heading>Program Outcomes (PO)</Heading>
+              <Checklist items={content.pos} />
+            </div>
+          )}
+          {content.psos && (
+            <div>
+              <Heading>Program Specific Outcomes (PSO)</Heading>
+              <Checklist items={content.psos} />
+            </div>
+          )}
         </div>
       );
 
@@ -145,7 +158,7 @@ export function DepartmentSectionContent({ slug, content }: { slug: string; cont
           ))}
         </ul>
       </>
-      ) : <NotAvailable what="Faculty list" />;
+      ) : na("Faculty list");
 
     case "dqac":
       return content.dqac ? (
@@ -176,7 +189,7 @@ export function DepartmentSectionContent({ slug, content }: { slug: string; cont
             </section>
           </div>
         </div>
-      ) : <NotAvailable what="DQAC" />;
+      ) : na("DQAC");
 
     case "labs":
       return content.labs ? (
@@ -196,19 +209,19 @@ export function DepartmentSectionContent({ slug, content }: { slug: string; cont
             </li>
           ))}
         </ul>
-      ) : <NotAvailable what="Laboratories" />;
+      ) : na("Laboratories");
 
     case "magazines":
-      return content.magazines ? <IssueCards issues={content.magazines} /> : <NotAvailable what="Magazines" />;
+      return content.magazines ? <IssueCards issues={content.magazines} /> : na("Magazines");
 
     case "newsletter":
-      return content.newsletter ? <IssueCards issues={content.newsletter} /> : <NotAvailable what="Newsletters" />;
+      return content.newsletter ? <IssueCards issues={content.newsletter} /> : na("Newsletters");
 
     case "teaching-learning-process":
-      return content.teachingLearning ? <Points {...content.teachingLearning} /> : <NotAvailable what="Teaching-learning process" />;
+      return content.teachingLearning ? <Points {...content.teachingLearning} /> : na("Teaching-learning process");
 
     case "innovation-in-teaching-learning":
-      return content.innovation ? <Points {...content.innovation} /> : <NotAvailable what="Innovation in teaching and learning" />;
+      return content.innovation ? <Points {...content.innovation} /> : na("Innovation in teaching and learning");
 
     default:
       return null;

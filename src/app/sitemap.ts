@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { allRoutes } from "@/lib/data/site/routes";
+import { getEmptyPages } from "@/lib/empty-pages";
 import { SITE_URL } from "@/lib/constants";
 import { cmsFetch } from "@/lib/cms";
 import { getOpenings } from "@/lib/campus";
@@ -30,6 +31,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ]);
 
   const noindex = new Set(seo.filter((r) => r.noIndex === true).map((r) => String(r.pagePath)));
+  for (const p of await getEmptyPages()) noindex.add(p); // no data yet: not listed
   const out = new Map<string, MetadataRoute.Sitemap[number]>();
   const add = (path: string, priority = 0.6, changeFrequency: "daily" | "weekly" | "monthly" = "monthly", lastModified?: string) => {
     if (!path || noindex.has(path) || out.has(path)) return;

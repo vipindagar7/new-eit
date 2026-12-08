@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { getEmptyPages } from "@/lib/empty-pages";
 import { ArrowRight } from "lucide-react";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { Marquee } from "@/components/home/Marquee";
@@ -26,6 +27,7 @@ const path = "/placements";
 export const generateMetadata = () => getSeoMetadata(path);
 
 export default async function Page() {
+  const empty = await getEmptyPages();
   const stats = await getPlacementStats();
   const stories = await getStories();
   const recruiters = await getRecruiters();
@@ -36,7 +38,7 @@ export default async function Page() {
 
   const hasAnyContent = stats.length > 0 || stories.length > 0 || recruiters.length > 0 || process.length > 0 || policy.length > 0 || performers.length > 0 || gallery.length > 0;
 
-  const links: QuickLink[] = getRoutesInGroup("placements", [path]).map((route) => ({ href: route.path, label: route.title }));
+  const links: QuickLink[] = getRoutesInGroup("placements", [path]).filter((route) => !empty.has(route.path)).map((route) => ({ href: route.path, label: route.title }));
 
   return (
     <>

@@ -1,3 +1,5 @@
+import { notFound } from "next/navigation";
+import { isEmptyPage } from "@/lib/empty-pages";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { Lens } from "@/components/ui/Lens";
 import { SmartImage } from "@/components/home/SmartImage";
@@ -16,6 +18,7 @@ const path = "/placements/industrial-visits";
 export const generateMetadata = () => getSeoMetadata(path);
 
 export default async function Page() {
+  if (await isEmptyPage(path)) notFound();
   const visits = await getPlacementActivities("industrial-visit");
 
   return (

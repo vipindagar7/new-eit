@@ -1,4 +1,5 @@
 import { VideoTestimonialsSection } from "@/components/home/VideoTestimonialsSection";
+import { getEmptyPages } from "@/lib/empty-pages";
 import { Fragment, type ReactNode } from "react";
 import { AdmissionsCta } from "@/components/home/AdmissionsCta";
 import { CampusLifeSection } from "@/components/home/CampusLifeSection";
@@ -14,7 +15,6 @@ import { PlacementsSection } from "@/components/home/PlacementsSection";
 import { PodcastsSection } from "@/components/home/PodcastsSection";
 import { ProgramsSection } from "@/components/home/ProgramsSection";
 import { StudentWorkSection } from "@/components/home/StudentWorkSection";
-import { VoicesSection } from "@/components/home/VoicesSection";
 import { WhyEitSection } from "@/components/home/WhyEitSection";
 import { WorkflowSection } from "@/components/home/WorkflowSection";
 import { PromoBanner } from "@/components/home/PromoBanner";
@@ -24,7 +24,7 @@ import { getPageSectionConfigs } from "@/lib/page-config";
 import { formatDate, getActivePromos, getAdmissionsStatus } from "@/lib/promos";
 import {
   getCampusMoments, getCelebrities, getCentres, getClubs, getEpisodes, getEvents, getHeroSlides, getHomepageSections, getNotices,
-  getPlacementStats, getProjects, getRecruiters, getStories, getVoices,
+  getPlacementStats, getProjects, getRecruiters, getStories,
 } from "@/lib/content";
 import { PageSchema } from "@/components/seo/PageSchema";
 import { placementHighlights as placementHighlightsData } from "@/data/home/placement-highlights";
@@ -61,6 +61,7 @@ export const generateMetadata = () => getSeoMetadata("/");
  * exactly like any of them.
  */
 export default async function Page() {
+  const empty = await getEmptyPages();
   // Backgrounds and alternate layouts per section come from Site Builder -> Page Sections (page path "/"); order and visibility stay with Homepage Sections.
   const pageConfigs = await getPageSectionConfigs("/");
   const promos = await getActivePromos();
@@ -71,12 +72,12 @@ export default async function Page() {
       ? `${admissions.next.name} admissions open on ${formatDate(admissions.next.startDate)}`
       : undefined;
   const sections: { slug: string; node: ReactNode }[] = [
-    { slug: "hero", node: <HomeIntro slides={await getHeroSlides()} /> },
+    { slug: "hero", node: <HomeIntro slides={(await getHeroSlides()).map((sl) => ({ ...sl, primaryAction: sl.primaryAction && !empty.has(sl.primaryAction.href) ? sl.primaryAction : undefined, secondaryAction: sl.secondaryAction && !empty.has(sl.secondaryAction.href) ? sl.secondaryAction : undefined }))} /> },
     { slug: "centres", node: <CentresSection centres={homeCentres(await getCentres())} variant={pageConfigs.get("centres")?.variant === "grid" ? "grid" : "ring"} /> },
     { slug: "why-eit", node: <WhyEitSection variant={pageConfigs.get("why-eit")?.variant} /> },
     { slug: "workflow", node: <WorkflowSection /> },
     { slug: "programs", node: <ProgramsSection programs={getPrograms()} /> },
-    { slug: "placements", node: <PlacementsSection stories={await getStories()} stats={await getPlacementStats()} recruiters={await getRecruiters()} highlights={placementHighlightsData} /> },
+    { slug: "placements", node: <PlacementsSection stories={await getStories()} stats={await getPlacementStats()} recruiters={await getRecruiters()} highlights={placementHighlightsData} hidden={[...empty]} /> },
     { slug: "training", node: <TrainingShowcase groups={getTrainingGroups()} logos={trainingLogos()} /> },
     { slug: "student-work", node: <StudentWorkSection projects={await getProjects(true)} /> },
     { slug: "events", node: <EventsSection events={await getEvents()} notices={await getNotices()} /> },
@@ -84,9 +85,9 @@ export default async function Page() {
     { slug: "podcasts", node: <PodcastsSection episodes={await getEpisodes()} /> },
     { slug: "celebrities", node: <CelebritySection people={await getCelebrities()} /> },
     { slug: "campus-life", node: <CampusLifeSection moments={await getCampusMoments()} /> },
-    { slug: "voices", node: <VoicesSection voices={await getVoices()} /> },
+    // "Stories That Inspire" (voices) is replaced on the home page by the video testimonials below; VoicesSection stays in the codebase.
     { slug: "video-testimonials", node: <VideoTestimonialsSection /> },
-    { slug: "admissions-cta", node: <AdmissionsCta statusLine={admissionsLine} /> },
+    { slug: "admissions-cta", node: <AdmissionsCta statusLine={admissionsLine} hidden={[...empty]} /> },
   ];
 
   const sectionConfigs = await getHomepageSections();

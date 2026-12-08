@@ -14,7 +14,7 @@ const bars = [
 ];
 
 /** Admissions call to action: a bold pastel band at the end of the page, with the quickest answers one click away. */
-export function AdmissionsCta({ statusLine }: { statusLine?: string }) {
+export function AdmissionsCta({ statusLine, hidden = [] }: { statusLine?: string; hidden?: string[] }) {
   const { eyebrow, title, description, primaryAction, secondaryAction, links, contactAction } = admissionsCta;
 
   return (
@@ -51,16 +51,18 @@ export function AdmissionsCta({ statusLine }: { statusLine?: string }) {
                     <ArrowRight aria-hidden />
                   </Link>
                 </Button>
-                <Button asChild size="lg" variant="ghost" className="rounded-full border border-primary/40 text-primary hover:bg-card/50 hover:text-primary">
-                  <Link href={secondaryAction.href}>{secondaryAction.label}</Link>
-                </Button>
+                {!hidden.includes(secondaryAction.href) && (
+                  <Button asChild size="lg" variant="ghost" className="rounded-full border border-primary/40 text-primary hover:bg-card/50 hover:text-primary">
+                    <Link href={secondaryAction.href}>{secondaryAction.label}</Link>
+                  </Button>
+                )}
               </div>
             </div>
 
             <div data-anim="panel-right" className="lg:relative lg:z-10 lg:rounded-2xl lg:bg-card lg:p-6 lg:shadow-[0_24px_48px_-28px_rgba(23,50,77,0.5)]">
               <h3 className="text-sm font-bold text-primary/75">Quick answers</h3>
               <ul className="mt-3 divide-y divide-primary/15">
-                {links.map((link) => (
+                {links.filter((link) => !hidden.includes(link.href)).map((link) => (
                   <li key={link.href}>
                     <Link href={link.href} className="group flex items-center justify-between gap-4 py-3 text-base font-semibold text-primary">
                       {link.label}

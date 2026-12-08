@@ -12,6 +12,7 @@ import { PageSections } from "@/components/pages/PageSections";
 import { RichHtml } from "@/components/ui/RichHtml";
 import { LabContent } from "@/components/centres/LabContent";
 import { TrainingCard } from "@/components/training/TrainingCard";
+import { LabLiveStrip } from "@/components/training/LabLiveStrip";
 import { getCentreBySlug, getCentres } from "@/lib/content";
 import { getDomain, getTrainingsForCentre } from "@/lib/training";
 import { getPageBlocks } from "@/lib/page-content";
@@ -51,6 +52,7 @@ export default async function Page(props: PageProps<"/centres/[slug]">) {
           secondaryAction={{ label: "All labs", href: "/centres" }}
           tone="sage"
         />
+        <LabLiveStrip slug={slug} accent={centre.accent} />
         <LabContent centre={centre} trainings={[...items].sort((a, b) => (a.kind === "program" ? -1 : b.kind === "program" ? 1 : (a.order ?? 0) - (b.order ?? 0)))} others={others} />
         <ScrollAnimator />
       </>
@@ -104,6 +106,10 @@ export default async function Page(props: PageProps<"/centres/[slug]">) {
                 },
               ]
             : []),
+          {
+            slug: "live-trainings",
+            node: <LabLiveStrip slug={slug} accent={centre.accent} />,
+          },
           {
             slug: "other-labs",
             node: (

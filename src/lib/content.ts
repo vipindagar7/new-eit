@@ -16,6 +16,7 @@
  * network I/O), so every caller must `await` it — this is a deliberate, site-wide change from
  * the previous all-synchronous version.
  */
+import { reportMissing } from "@/lib/missing-data";
 import { publicFileExists } from "@/lib/public-files";
 import type { ImageAsset, NavItem, NavLink, ResolvedImage } from "@/types";
 import type {
@@ -40,7 +41,7 @@ import { featuredCentreIds } from "@/lib/data/home/centres";
 import { featuredEventIds, eventsSection } from "@/lib/data/home/events";
 import { featuredClubIds } from "@/lib/data/home/clubs";
 import { featuredEpisodeIds } from "@/lib/data/home/podcasts";
-import { featuredProjectIds } from "@/lib/data/home/studentWork";
+import { featuredProjectIds, studentWorkSection } from "@/lib/data/home/studentWork";
 import { featuredRecruiterIds, featuredStatisticIds } from "@/lib/data/home/placements";
 import { featuredStoryIds } from "@/lib/data/home/stories";
 import { campusMoments } from "@/lib/data/home/campusLife";
@@ -51,6 +52,7 @@ import { placementProcess } from "@/lib/data/placements/process";
 import { placementPolicy } from "@/lib/data/placements/policy";
 import { highestPerformers } from "@/lib/data/placements/achievements";
 import { alumniRecords, packageLpa } from "@/lib/data/alumni/alumni";
+import { placedStudents as placedStudentsSource } from "@/data/placements/placed-students.js";
 import { placementGallery } from "@/lib/data/placements/gallery";
 import { studentProjects } from "@/lib/data/students/projects";
 import { studentTestimonials } from "@/lib/data/students/testimonials";
@@ -177,6 +179,7 @@ function resolveImage(image?: ImageAsset): ResolvedImage | undefined {
   if (exists(image.src)) return { src: image.src, alt: image.alt, ready: true };
   const cmsUrl = isCmsUpload(image.src) ? cmsAssetUrl(image.src) : undefined;
   if (cmsUrl) return { src: cmsUrl, alt: image.alt, ready: true };
+  reportMissing("Image", image.src);
   return { src: image.src, alt: image.alt, ready: false };
 }
 
@@ -278,6 +281,15 @@ export async function getCentreBySlug(slug: string): Promise<CentreView | null> 
   return (await getCentres()).find((c) => c.slug === slug) ?? null;
 }
 
+/** A placed student's photo, found by Sr No in public/images/placements/placed-students/ (.webp, .jpg, .jpeg or .png). Missing: logged, placeholder shown. */
+function placedPhoto(srNo: number, name: string): ResolvedImage {
+  const dir = "/images/placements/placed-students";
+  const hit = ["webp", "jpg", "jpeg", "png"].map((ext) => `${dir}/${srNo}.${ext}`).find((src) => exists(src));
+  if (hit) return { src: hit, alt: `${name}, placed EIT student`, ready: true };
+  reportMissing("Image", `${dir}/${srNo}.webp (${name})`);
+  return { src: `${dir}/${srNo}.webp`, alt: `${name}, placed EIT student`, ready: false };
+}
+
 export async function getStories(): Promise<StoryView[]> {
   // Closes the CMS gap: fetches the "success-stories" module (src/lib/registry.ts in eit-cms-portal).
   // This is brand-new content (not ported from a pre-existing local file with matching images
@@ -306,7 +318,7 @@ export async function getStories(): Promise<StoryView[]> {
     company: story.company,
     role: story.role,
     story: story.story,
-    photo: resolveImage(story.photo),
+    photo: story.srNo ? placedPhoto(story.srNo, story.studentName) : resolveImage(story.photo),
     accent: accentAt(index),
   }));
 }
@@ -314,7 +326,7 @@ export async function getStories(): Promise<StoryView[]> {
 export interface PlacedStudentView {
   id: string;
   name: string;
-  photo?: { src: string; alt: string };
+  photo?: { src: string; alt: string; ready?: boolean };
   batch: string;
   programSlug?: string;
   departmentSlug?: string;
@@ -329,8 +341,17 @@ export interface PlacedStudentView {
 /** Students the CMS allows on the public site (consent given, visible); private fields never arrive. Newest batch first, then highest package. */
 export async function getPlacedStudents(): Promise<PlacedStudentView[]> {
   const rows = await cmsFetch<CmsRow>("placed-students");
+  if (rows.length === 0 && placedStudentsSource.length > 0) {
+    // No CMS: the placed students in src/data/placements/placed-students.js (from PLACED_STUDENTS_DATA.xlsx).
+    return (placedStudentsSource as { srNo: number; name: string; programSlug?: string; batch: string; company: string; role?: string | null }[])
+      .map((r) => {
+        if (!r.role) reportMissing("Placed students", `designation of #${r.srNo} ${r.name}`);
+        return { id: `placed-${r.srNo}`, name: r.name, photo: placedPhoto(r.srNo, r.name), batch: r.batch, programSlug: r.programSlug, company: r.company, role: r.role || undefined };
+      })
+      .sort((a, b) => b.batch.localeCompare(a.batch) || a.name.localeCompare(b.name));
+  }
   if (rows.length === 0) {
-    // No CMS: the Alumni Placement Record in src/data (alumni.records).
+    // Nothing else: the Alumni Placement Record in src/data (alumni.records).
     return alumniRecords
       .map((r) => ({ id: r.id, name: r.name, batch: r.batch, company: r.company || r.role, role: r.company ? r.role || undefined : undefined, packageLpa: packageLpa(r.package), location: r.location || undefined }))
       .sort((a, b) => b.batch.localeCompare(a.batch) || (b.packageLpa ?? 0) - (a.packageLpa ?? 0) || a.name.localeCompare(b.name));
@@ -409,7 +430,7 @@ export async function getProjects(homeOnly = false): Promise<ProjectView[]> {
     team: project.team,
     year: project.year,
     summary: project.summary,
-    image: resolveImage(project.images?.[0]),
+    image: (studentWorkSection as { showImages?: boolean }).showImages ? resolveImage(project.images?.[0]) : undefined,
     url: project.url,
     accent: accentAt(index),
   }));
@@ -510,6 +531,7 @@ export async function getClubs(): Promise<ClubView[]> {
     href: club.href,
     sinceLabel: club.foundedOn ? `Since ${club.foundedOn.slice(0, 4)}` : undefined,
     tagline: club.tagline,
+    coordinator: club.head?.name,
     accent: accentAt(index),
   }));
 }

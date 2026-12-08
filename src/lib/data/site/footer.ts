@@ -53,6 +53,7 @@ export const footerColumns: FooterColumn[] = [
     links: [
       link("/about"),
       link("/about/why-eit"),
+      link("/eit-advantage"),
       link("/about/board-of-governors"),
       link("/about/approvals"),
       link("/about/iqac"),
@@ -67,6 +68,7 @@ export const footerColumns: FooterColumn[] = [
       link("/campus-life"),
       link("/clubs"),
       link("/events"),
+      link("/events/fdp"),
       link("/student-work"),
       link("/achievements"),
       link("/podcasts"),
@@ -78,6 +80,8 @@ export const footerColumns: FooterColumn[] = [
 
 /** Compliance links shown in the bottom bar. */
 export const legalLinks: NavLink[] = [
+  link("/privacy-policy"),
+  link("/terms-and-conditions"),
   link("/about/mandatory-disclosure"),
   link("/admissions/refund-policy"),
   link("/campus-life/anti-ragging"),

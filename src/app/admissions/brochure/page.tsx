@@ -1,3 +1,5 @@
+import { notFound } from "next/navigation";
+import { isEmptyPage } from "@/lib/empty-pages";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { DocumentList } from "@/components/pages/DocumentList";
 import { PageHero } from "@/components/pages/PageHero";
@@ -15,6 +17,7 @@ const path = "/admissions/brochure";
 export const generateMetadata = () => getSeoMetadata(path);
 
 export default async function Page() {
+  if (await isEmptyPage(path)) notFound();
   const brochures = await getDocumentsByCategory("brochures");
 
   return (

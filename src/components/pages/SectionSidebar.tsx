@@ -12,6 +12,8 @@ interface SectionSidebarProps {
   label: string;
   /** CMS-edited links (Sidebar Items). When given they replace the links built from the route registry. */
   items?: { path: string; title: string }[];
+  /** Paths to leave out (pages with no data yet). */
+  exclude?: string[];
   /** Optional heading shown above the links. */
   title?: string;
 }
@@ -28,9 +30,9 @@ interface SectionSidebarProps {
  * in a group gets the sidebar for free just by rendering <SectionPageShell group="...">, with no
  * per-page "which item is active" bookkeeping to keep in sync.
  */
-export function SectionSidebar({ group, label, items: cmsItems, title }: SectionSidebarProps) {
+export function SectionSidebar({ group, label, items: cmsItems, title, exclude = [] }: SectionSidebarProps) {
   const pathname = usePathname();
-  const items = cmsItems ?? getRoutesInGroup(group);
+  const items = (cmsItems ?? getRoutesInGroup(group)).filter((i) => !exclude.includes(i.path));
 
   return (
     <nav aria-label={label} className="lg:sticky lg:top-24 lg:self-start">

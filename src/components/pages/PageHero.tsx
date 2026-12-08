@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { getEmptyPages } from "@/lib/empty-pages";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
@@ -58,7 +59,11 @@ interface PageHeroProps {
  * It animates in on mount (it is visible immediately, so there is nothing to scroll-trigger) and deliberately
  * carries no `data-scroll-section`, so the first real section's rounded card visibly slides up over it.
  */
-export async function PageHero({ path, eyebrow, title, description, primaryAction, secondaryAction, tone = "mist", children }: PageHeroProps) {
+export async function PageHero({ path, eyebrow, title, description, primaryAction: primaryIn, secondaryAction: secondaryIn, tone = "mist", children }: PageHeroProps) {
+  // A button to a page that has no data yet is left out.
+  const empty = await getEmptyPages();
+  const primaryAction = primaryIn && !empty.has(primaryIn.href) ? primaryIn : undefined;
+  const secondaryAction = secondaryIn && !empty.has(secondaryIn.href) ? secondaryIn : undefined;
   const settings = await getPageSettings(path);
   const heading = headingSizes[settings.heroHeadingSize ?? "large"];
   const height = heroHeights[settings.heroHeight ?? "standard"];

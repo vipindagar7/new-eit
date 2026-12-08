@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useRef, useState } from "react";
 import { motion, useMotionValueEvent, useReducedMotion, useScroll } from "framer-motion";
-import { ArrowRight, ChevronRight, Menu, Search } from "lucide-react";
+import { ArrowRight, ChevronRight, Menu, Search, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   NavigationMenu,
@@ -180,8 +180,13 @@ export function Navbar({
                         <Link
                           href={item.href}
                           aria-current={isActive(pathname, item.href) ? "page" : undefined}
-                          className={cn(navigationMenuTriggerStyle(), itemSurface, activeMark)}
+                          className={
+                            item.highlight
+                              ? "relative hidden h-9 items-center gap-1.5 whitespace-nowrap min-[1280px]:inline-flex rounded-full bg-eit-accent px-3 text-sm font-bold text-primary shadow-[0_0_0_3px_rgba(82,188,189,0.25)] transition-transform hover:scale-105"
+                              : cn(navigationMenuTriggerStyle(), itemSurface, activeMark)
+                          }
                         >
+                          {item.highlight && <Sparkles aria-hidden className="size-4" />}
                           {item.label}
                         </Link>
                       )}

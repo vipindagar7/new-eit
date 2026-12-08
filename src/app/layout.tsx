@@ -8,6 +8,7 @@ import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SkipToContent } from "@/components/layout/SkipToContent";
 import { AccessibilityBar } from "@/components/layout/AccessibilityBar";
 import { CookieBanner } from "@/components/layout/CookieBanner";
+import { cookieConsent } from "@/data/site/cookie-consent";
 import { CustomCursor } from "@/components/layout/CustomCursor";
 import { PageCurlTransition } from "@/components/layout/PageCurlTransition";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
@@ -98,7 +99,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         <FloatingButtons />
         <SitePopupLoader />
         {settings.accessibilityBarEnabled && <AccessibilityBar />}
-        {settings.cookieBannerEnabled && <CookieBanner text={settings.cookieBannerText ?? "We use cookies to make this site work and to understand how it is used."} href={settings.cookieBannerLink} />}
+        {cookieConsent.enabled && <CookieBanner />}
       </body>
     </html>
   );

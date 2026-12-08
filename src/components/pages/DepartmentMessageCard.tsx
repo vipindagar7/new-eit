@@ -35,7 +35,6 @@ export function DepartmentMessageCard({ name, designation, message, photo, varia
           {paragraphs.map((paragraph, index) => (
             <p key={index}>{paragraph}</p>
           ))}
-          {paragraphs.length === 0 && variant === "compact" && <p className="italic text-muted-foreground">Message not available yet.</p>}
         </div>
         {variant === "compact" && href && (
           <Link href={href} className="group mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary">

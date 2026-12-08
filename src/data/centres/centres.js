@@ -4,35 +4,502 @@ export const centres = [
   {
     "id": "lab-apple",
     "slug": "apple",
-    "name": "Apple Lab",
-    "partner": "Apple",
+    "tagline": "Learn. Create. Innovate.",
     "domain": "software",
+    "name": "Apple Centre of Excellence (iOS Development Lab)",
+    "partner": "Apple",
+    "summary": "At Echelon Institute of Technology, we are committed to providing students with an industry-oriented learning environment that prepares them for the technologies of tomorrow.",
+    "description": "At Echelon Institute of Technology, we are committed to providing students with an industry-oriented learning environment that prepares them for the technologies of tomorrow. Our Apple Centre of Excellence (Apple Lab) is a state-of-the-art facility established to bridge the gap between classroom learning and real-world application development. Designed in collaboration with Apple's learning ecosystem, the lab provides students with hands-on experience using Apple iMac systems, Xcode, Swif, and SwiftUI-the same technologies used by professional iOS developers worldwide. Whether you are taking your first step into programming or aspiring to become an iOS Application Developer, the Apple Lab offers the perfect platform to learn, innovate, and build.",
+    "href": "/centres/apple",
     "accent": "#CFE7EC",
-    "comingSoon": true,
-    "logo": "/images/partners/apple.webp",
-    "featured": true
+    "image": {
+      "src": "/images/centres/apple.webp",
+      "alt": "Apple Centre of Excellence (iOS Development Lab)"
+    },
+    "featured": true,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "At Echelon Institute of Technology, we are committed to providing students with an industry-oriented learning environment that prepares them for the technologies of tomorrow. Our Apple Centre of Excellence (Apple Lab) is a state-of-the-art facility established to bridge the gap between classroom learning and real-world application development."
+          },
+          {
+            "p": "Designed in collaboration with Apple's learning ecosystem, the lab provides students with hands-on experience using Apple iMac systems, Xcode, Swif, and SwiftUI-the same technologies used by professional iOS developers worldwide."
+          },
+          {
+            "p": "Whether you are taking your first step into programming or aspiring to become an iOS Application Developer, the Apple Lab offers the perfect platform to learn, innovate, and build."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why Apple Lab at Echelon?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "p": "The Apple Lab is more than just a computer laboratory-it's an innovation hub where students transform ideas into real applications. Our students learn by doing through:"
+          },
+          {
+            "ul": [
+              "Premium Apple iMac Workstations",
+              "Official Apple Development Tools (Xcode & Swift)",
+              "iOS Application Development",
+              "Hands-on Practical Sessions",
+              "Project-Based Learning",
+              "Expert Faculty & Mentorship",
+              "High-Speed Internet Connectivity",
+              "Modern Air-Conditioned Learning Environment",
+              "Collaborative Learning & Team Projects",
+              "Innovation, Creativity & Problem Solving"
+            ]
+          },
+          {
+            "p": "Students work on real-world applications while gaining practical exposure to the Apple development ecosystem."
+          }
+        ]
+      },
+      {
+        "id": "programme",
+        "title": "Apple Training Program",
+        "nav": "Training programme",
+        "blocks": [
+          {
+            "p": "Our Apple Training Program is designed to provide students with comprehensive knowledge of iOS application development using Apple's official learning resources. The curriculum focuses on developing both technical expertise and problem-solving skills through practical implementation."
+          },
+          {
+            "p": "Students receive structured training on:"
+          },
+          {
+            "ul": [
+              "Swift Programming Language",
+              "SwiftUI Framework",
+              "Xcode Development Environment",
+              "iOS App Development Fundamentals",
+              "UI/UX Design Principles",
+              "App Architecture",
+              "Debugging & Testing",
+              "Data Management",
+              "API Integration",
+              "Project Development",
+              "App Deployment Basics",
+              "Industry Best Practices"
+            ]
+          },
+          {
+            "p": "The training follows a step-by-step approach that enables beginners to gradually develop into confident application developers."
+          }
+        ]
+      },
+      {
+        "id": "curriculum",
+        "title": "Official Apple Learning Curriculum",
+        "nav": "Curriculum",
+        "blocks": [
+          {
+            "p": "Our training is based on Apple's official \"Development in Swift Tutorials\", one of the most recognized learning pathways for beginners."
+          },
+          {
+            "p": "**Course Includes**"
+          },
+          {
+            "ul": [
+              "Introduction to Swift Programming",
+              "Variables, Functions & Control Flow",
+              "Object-Oriented Programming",
+              "SwiftUI Interface Development",
+              "Navigation & User Experience",
+              "Data Persistence",
+              "Debugging Techniques",
+              "Building Complete iOS Applications",
+              "Capstone Projects"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "skills",
+        "title": "Skills You Will Gain",
+        "nav": "Skills",
+        "blocks": [
+          {
+            "p": "After completing the Apple Training Program, students will be able to:"
+          },
+          {
+            "ul": [
+              "Develop native iOS applications",
+              "Write efficient Swift code",
+              "Design responsive user interfaces using SwiftUI",
+              "Work with Apple's development ecosystem",
+              "Debug and optimize applications",
+              "Build real-world software projects",
+              "Collaborate in development teams",
+              "Apply industry-standard development practices",
+              "Create a professional project portfolio"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Opportunities",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "p": "The skills acquired through the Apple Lab open doors to a wide range of career opportunities, including:"
+          },
+          {
+            "ul": [
+              "iOS Application Developer",
+              "Swift Developer",
+              "Mobile Application Developer",
+              "UI/UX Developer",
+              "Software Engineer",
+              "App Development Intern",
+              "Product Developer",
+              "Startup Founder"
+            ]
+          },
+          {
+            "p": "Students also build a strong foundation for advanced certifications, internships, and entrepreneurship."
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Other Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "ul": [
+              "**Development in Swift Explorations**: Learn Swift basics, Xcode, app logic and problem solving.",
+              "**Development in Swift Fundamentals**: Build complete iOS apps using SwiftUI and Xcode.",
+              "**Development in Swift Data Collections**: Create data-driven iOS applications using advanced Swift.",
+              "**Development in Swift AP CS Principles**: Programming, algorithms and computational thinking.",
+              "**App Development with SwiftUI**: Modern UI development for iPhone and iPad apps.",
+              "**Xcode Essentials**: Debugging, testing and project management in Xcode.",
+              "**SwiftUI Essentials**: Responsive UI, navigation and state management."
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/apple.webp"
   },
   {
     "id": "lab-google",
     "slug": "google",
-    "name": "Google Lab",
-    "partner": "Google",
+    "tagline": "Learn. Build. Innovate.",
     "domain": "cloud",
+    "name": "Google Centre of Excellence (Google Cloud Lab)",
+    "partner": "Google",
+    "summary": "At Echelon Institute of Technology, we are committed to preparing students with industry-relevant skills that meet the demands of today's digital world.",
+    "description": "At Echelon Institute of Technology, we are committed to preparing students with industry-relevant skills that meet the demands of today's digital world. Our Google Centre of Excellence (Google Cloud Lab) is a state-of-the-art learning facility designed to bridge the gap between academic knowledge and real-world cloud computing, artificial intelligence, cybersecurity, and software engineering. Built around Google's official learning ecosystem, the lab provides students with hands-on experience using Google Cloud Platform (GCP), Google Cloud Skills Boost, Vertex AI, BigQuery, Kubernetes, and modern cloud technologies used by leading technology companies across the globe. Whether you are beginning your journey into cloud computing or aspiring to become a Cloud Engineer, Data Analyst, AI Engineer, or DevOps Professional, the Google Centre of Excellence provides the ideal environment to learn, innovate, and build.",
+    "href": "/centres/google",
     "accent": "#D9EBDD",
-    "comingSoon": true,
-    "logo": "/images/partners/google.webp",
-    "featured": true
+    "image": {
+      "src": "/images/centres/google.webp",
+      "alt": "Google Centre of Excellence (Google Cloud Lab)"
+    },
+    "featured": true,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "At Echelon Institute of Technology, we are committed to preparing students with industry-relevant skills that meet the demands of today's digital world. Our Google Centre of Excellence (Google Cloud Lab) is a state-of-the-art learning facility designed to bridge the gap between academic knowledge and real-world cloud computing, artificial intelligence, cybersecurity, and software engineering."
+          },
+          {
+            "p": "Built around Google's official learning ecosystem, the lab provides students with hands-on experience using Google Cloud Platform (GCP), Google Cloud Skills Boost, Vertex AI, BigQuery, Kubernetes, and modern cloud technologies used by leading technology companies across the globe."
+          },
+          {
+            "p": "Whether you are beginning your journey into cloud computing or aspiring to become a Cloud Engineer, Data Analyst, AI Engineer, or DevOps Professional, the Google Centre of Excellence provides the ideal environment to learn, innovate, and build."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why Google Cloud Lab at Echelon?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "p": "The Google Cloud Lab is more than just a computer laboratory-it's an innovation hub where students gain practical experience by solving real-world business challenges using Google's cloud technologies."
+          },
+          {
+            "p": "Our students learn by doing through:"
+          },
+          {
+            "ul": [
+              "High-Performance Cloud-Enabled Workstations",
+              "Official Google Cloud Skills Boost Platform",
+              "Hands-on Google Cloud Labs",
+              "Artificial Intelligence & Machine Learning Projects",
+              "Cloud Computing & Infrastructure Management",
+              "Data Analytics using BigQuery",
+              "Cybersecurity Fundamentals",
+              "DevOps & Kubernetes",
+              "Software Engineering Best Practices",
+              "Project-Based Learning",
+              "Expert Faculty & Industry Mentorship",
+              "High-Speed Internet Connectivity",
+              "Modern Air-Conditioned Learning Environment",
+              "Collaborative Learning & Team Projects"
+            ]
+          },
+          {
+            "p": "Students gain practical exposure to enterprise cloud technologies while developing industry-ready skills demanded by top technology companies."
+          }
+        ]
+      },
+      {
+        "id": "programme",
+        "title": "Google Training Program",
+        "nav": "Training programme",
+        "blocks": [
+          {
+            "p": "Our Google Training Program is designed to provide students with comprehensive knowledge of cloud technologies using Google's official Google Cloud Skills Boost platform."
+          },
+          {
+            "p": "The curriculum focuses on developing technical expertise through hands-on labs, guided learning paths, and real-world projects."
+          },
+          {
+            "p": "Students receive structured training on:"
+          },
+          {
+            "ul": [
+              "Google Cloud Platform (GCP)",
+              "Cloud Computing Fundamentals",
+              "Compute Engine",
+              "Cloud Storage",
+              "Virtual Private Cloud (VPC)",
+              "Identity & Access Management (IAM)",
+              "BigQuery & Data Analytics",
+              "Vertex AI & Generative AI",
+              "Kubernetes Engine (GKE)",
+              "DevOps Fundamentals",
+              "Docker & Containers",
+              "Cloud Security",
+              "API Development & Integration",
+              "Software Engineering Practices",
+              "Industry Best Practices"
+            ]
+          },
+          {
+            "p": "The program follows a step-by-step learning approach that enables beginners to become confident cloud professionals."
+          }
+        ]
+      },
+      {
+        "id": "curriculum",
+        "title": "Official Google Learning Curriculum",
+        "nav": "Curriculum",
+        "blocks": [
+          {
+            "p": "Our training is based on Google Cloud Skills Boost, Google's official learning platform offering interactive labs, skill badges, and role-based learning paths."
+          },
+          {
+            "p": "**Course includes**"
+          },
+          {
+            "ul": [
+              "Cloud Computing Fundamentals",
+              "Google Cloud Essentials",
+              "Compute Engine",
+              "Cloud Storage Services",
+              "Networking & VPC",
+              "Identity & Access Management",
+              "BigQuery for Data Analytics",
+              "Artificial Intelligence & Vertex AI",
+              "Machine Learning Fundamentals",
+              "Docker & Kubernetes",
+              "DevOps Practices",
+              "Cloud Security",
+              "Software Engineering Fundamentals",
+              "Real-World Cloud Projects",
+              "Skill Badges & Hands-on Labs",
+              "Capstone Projects"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "skills",
+        "title": "Skills You Will Gain",
+        "nav": "Skills",
+        "blocks": [
+          {
+            "p": "After completing the Google Training Program, students will be able to:"
+          },
+          {
+            "ul": [
+              "Deploy applications on Google Cloud Platform",
+              "Design scalable cloud architectures",
+              "Manage cloud infrastructure securely",
+              "Work with Kubernetes and Docker",
+              "Automate deployments using DevOps practices",
+              "Develop cloud-native applications",
+              "Analyze data using BigQuery",
+              "Build AI and Machine Learning solutions",
+              "Solve real-world business problems",
+              "Collaborate in professional development teams",
+              "Build an industry-ready project portfolio"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Opportunities",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "p": "The skills acquired through the Google Centre of Excellence prepare students for high-demand career roles, including:"
+          },
+          {
+            "ul": [
+              "Cloud Engineer",
+              "Associate Cloud Engineer",
+              "Cloud Architect",
+              "DevOps Engineer",
+              "Site Reliability Engineer (SRE)",
+              "Data Analyst",
+              "Data Engineer",
+              "AI/ML Engineer",
+              "Cybersecurity Analyst",
+              "Software Engineer",
+              "Cloud Consultant",
+              "Cloud Support Engineer",
+              "Application Developer",
+              "Technology Consultant"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Other Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "ul": [
+              "**Google Cloud Digital Leader**: Cloud concepts & Google Cloud services.",
+              "**Associate Cloud Engineer**: Deploy and manage workloads on Google Cloud.",
+              "**Professional Cloud Architect**: Design enterprise cloud solutions.",
+              "**Professional Data Engineer**: Build modern data pipelines & analytics.",
+              "**Professional Machine Learning Engineer**: Develop and deploy ML solutions.",
+              "**Google AI Essentials**: Generative AI and responsible AI.",
+              "**Google Prompting Essentials**: Prompt engineering for AI tools.",
+              "**Generative AI Learning Path**: Hands-on GenAI applications.",
+              "**Google Data Analytics Professional Certificate**: SQL, Sheets, Tableau and analytics.",
+              "**Google Cybersecurity Professional Certificate**: SOC, security operations and networking."
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/google.webp"
   },
   {
     "id": "lab-meta",
     "slug": "meta",
-    "name": "Meta Lab",
-    "partner": "Meta",
+    "tagline": "Connect. Create. Build the Metaverse.",
     "domain": "software",
+    "name": "Meta Immersive Technology & AI Lab",
+    "partner": "Meta",
+    "summary": "A cutting-edge lab exploring Augmented Reality (AR), Virtual Reality (VR), the Metaverse, Social AI, and immersive computing — equippingstudents with skills to design, develop, and deploy next-generation digital…",
+    "description": "A cutting-edge lab exploring Augmented Reality (AR), Virtual Reality (VR), the Metaverse, Social AI, and immersive computing — equippingstudents with skills to design, develop, and deploy next-generation digital experiences.",
+    "href": "/centres/meta",
     "accent": "#E6D9F2",
-    "comingSoon": true,
-    "logo": "/images/partners/meta.webp",
-    "featured": true
+    "image": {
+      "src": "/images/centres/meta.webp",
+      "alt": "Meta Immersive Technology & AI Lab"
+    },
+    "featured": true,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "A cutting-edge lab exploring Augmented Reality (AR), Virtual Reality (VR), the Metaverse, Social AI, and immersive computing — equippingstudents with skills to design, develop, and deploy next-generation digital experiences."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why Meta lab at Echelon?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "ul": [
+              "Augmented Reality (AR) & Virtual Reality (VR) development",
+              "Metaverse concepts and spatial computing",
+              "Autonomous driving and AI integration",
+              "3D content creation and immersive design",
+              "AI-powered media and content generation",
+              "Industry use cases across education, healthcare, and retail"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "benefits",
+        "title": "Student Benefits",
+        "nav": "Student benefits",
+        "blocks": [
+          {
+            "ul": [
+              "**AR/VR Skills**: Hands-on immersive technology development.",
+              "**AI Integration**: Social AI, generative models, and smart assistants.",
+              "**Metaverse Concepts**: Spatial computing and digital world building.",
+              "**Creative Edge**: 3D design, content creation, and interactive media."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "ul": [
+              "Intro to AR/VR Development",
+              "Metaverse Concepts & Architecture",
+              "3D Content Creation",
+              "Social AI & Conversational Platforms",
+              "Immersive UX/UI Design",
+              "AI for Media & Entertainment",
+              "Meta Developer Fundamentals"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Opportunities",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "ul": [
+              "AR/VR Developer",
+              "AI/ML Engineer",
+              "Social Platform Developer",
+              "Metaverse Designer",
+              "3D Content Creator",
+              "Immersive UX Designer",
+              "XR Engineer"
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/meta.webp"
   },
   {
     "id": "lab-microsoft",
@@ -244,35 +711,469 @@ export const centres = [
   {
     "id": "lab-aws",
     "slug": "aws",
-    "name": "AWS Lab",
-    "partner": "AWS",
+    "tagline": "Learn. Deploy. Grow.",
     "domain": "cloud",
+    "name": "AWS Centre of Excellence (Amazon Cloud Lab)",
+    "partner": "AWS",
+    "summary": "At Echelon Institute of Technology, the Amazon Centre of Excellence is dedicated to preparing students for careers in cloud computing by providing industry-relevant education through Amazon Web Services (AWS).",
+    "description": "At Echelon Institute of Technology, the Amazon Centre of Excellence is dedicated to preparing students for careers in cloud computing by providing industry-relevant education through Amazon Web Services (AWS). The centre is designed to introduce learners to the principles of cloud technology and help them understand how organizations build reliable, secure, and scalable digital solutions using AWS. Through structured training, practical demonstrations, and certification-focused learning, students gain valuable insights into the world's leading cloud platform while developing skills that are highly sought after across industries. Whether you're an aspiring Cloud Engineer, DevOps Professional, System Administrator, or Software Developer, the Amazon Centre of Excellence provides the knowledge and experience needed to begin your cloud journey.",
+    "href": "/centres/aws",
     "accent": "#F4D4D4",
-    "comingSoon": true,
-    "logo": "/images/partners/aws.webp",
-    "featured": true
+    "image": {
+      "src": "/images/centres/aws.webp",
+      "alt": "AWS Centre of Excellence (Amazon Cloud Lab)"
+    },
+    "featured": true,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "At Echelon Institute of Technology, the Amazon Centre of Excellence is dedicated to preparing students for careers in cloud computing by providing industry-relevant education through Amazon Web Services (AWS). The centre is designed to introduce learners to the principles of cloud technology and help them understand how organizations build reliable, secure, and scalable digital solutions using AWS."
+          },
+          {
+            "p": "Through structured training, practical demonstrations, and certification-focused learning, students gain valuable insights into the world's leading cloud platform while developing skills that are highly sought after across industries."
+          },
+          {
+            "p": "Whether you're an aspiring Cloud Engineer, DevOps Professional, System Administrator, or Software Developer, the Amazon Centre of Excellence provides the knowledge and experience needed to begin your cloud journey."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why Amazon Centre of Excellence at Echelon?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "p": "The Amazon Centre of Excellence provides a modern learning ecosystem where students explore cloud technologies through practical experiences and real-world business scenarios."
+          },
+          {
+            "p": "Students benefit from:"
+          },
+          {
+            "ul": [
+              "AWS Cloud Learning Environment",
+              "Interactive Cloud Computing Sessions",
+              "Practical Service Demonstrations",
+              "Enterprise Cloud Architecture Concepts",
+              "Cloud Security & Compliance Fundamentals",
+              "Virtual Networking Essentials",
+              "Identity & Access Management (IAM)",
+              "Cost Management & Billing Concepts",
+              "Cloud Adoption Strategies",
+              "Industry-Oriented Learning Activities",
+              "Expert Faculty Support",
+              "High-Speed Computing Infrastructure",
+              "Collaborative Project-Based Learning",
+              "Certification Preparation Resources"
+            ]
+          },
+          {
+            "p": "Students develop a clear understanding of cloud technologies while gaining confidence in using AWS services."
+          }
+        ]
+      },
+      {
+        "id": "programme",
+        "title": "AWS Certified Cloud Practitioner Training",
+        "nav": "Training programme",
+        "blocks": [
+          {
+            "p": "The training program is based on the globally recognized AWS Certified Cloud Practitioner certification and is designed for beginners who want to establish a strong foundation in cloud computing."
+          },
+          {
+            "p": "The curriculum introduces learners to essential AWS concepts while helping them understand how cloud technologies are implemented across modern enterprises."
+          },
+          {
+            "p": "Students receive training in:"
+          },
+          {
+            "ul": [
+              "Cloud Computing Fundamentals",
+              "AWS Global Infrastructure",
+              "Core AWS Services",
+              "Compute & Storage Solutions",
+              "Networking Fundamentals",
+              "Identity & Access Management (IAM)",
+              "Cloud Security Principles",
+              "Pricing Models & Billing",
+              "Shared Responsibility Model",
+              "AWS Architectural Concepts",
+              "Business Value of Cloud",
+              "Cloud Migration Basics",
+              "Industry Best Practices",
+              "Certification Readiness"
+            ]
+          },
+          {
+            "p": "The program combines conceptual learning with practical examples to simplify cloud technologies for beginners."
+          }
+        ]
+      },
+      {
+        "id": "curriculum",
+        "title": "Official AWS Learning Program",
+        "nav": "Curriculum",
+        "blocks": [
+          {
+            "p": "The Amazon Centre of Excellence prepares students for: AWS Certified Cloud Practitioner"
+          },
+          {
+            "p": "**Course includes**"
+          },
+          {
+            "ul": [
+              "Introduction to Cloud Computing",
+              "AWS Global Infrastructure",
+              "Compute Services",
+              "Storage Services",
+              "Networking Services",
+              "Database Fundamentals",
+              "Cloud Security Essentials",
+              "Identity & Access Management",
+              "Monitoring & Management Tools",
+              "AWS Pricing & Cost Optimization",
+              "Reliability & Performance Concepts",
+              "Cloud Deployment Models",
+              "Practice Assessments",
+              "Certification Preparation"
+            ]
+          },
+          {
+            "p": "Students build a strong understanding of AWS services and cloud best practices while preparing for certification."
+          }
+        ]
+      },
+      {
+        "id": "skills",
+        "title": "Skills You Will Gain",
+        "nav": "Skills",
+        "blocks": [
+          {
+            "p": "After completing the program, students will be able to:"
+          },
+          {
+            "ul": [
+              "Explain cloud computing concepts confidently",
+              "Navigate the AWS Management Console",
+              "Understand networking and security fundamentals",
+              "Apply identity and access management concepts",
+              "Evaluate AWS pricing and billing models",
+              "Identify and understand core AWS services",
+              "Describe cloud architecture principles",
+              "Understand business use cases for cloud adoption",
+              "Prepare for the AWS Certified Cloud Practitioner certification",
+              "Build a strong foundation for advanced AWS learning"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Opportunities",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "p": "The Amazon Centre of Excellence prepares students for roles such as:"
+          },
+          {
+            "ul": [
+              "Cloud Support Associate",
+              "Junior Cloud Engineer",
+              "AWS Cloud Practitioner",
+              "Technical Support Engineer",
+              "Infrastructure Support Executive",
+              "Cloud Operations Associate",
+              "DevOps Trainee",
+              "IT Support Engineer",
+              "Cloud Solutions Associate",
+              "Systems Administrator",
+              "Technology Consultant",
+              "Software Engineer",
+              "Innovation Associate"
+            ]
+          },
+          {
+            "p": "Students also establish the foundation required for advanced AWS certifications, internships, and cloud-focused career opportunities."
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Other Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "ul": [
+              "**AWS Cloud Practitioner**: AWS cloud fundamentals.",
+              "**AWS AI Practitioner**: AWS AI services.",
+              "**AWS Machine Learning Engineer Associate**: ML on AWS.",
+              "**AWS Developer Associate**: Build cloud applications.",
+              "**AWS Solutions Architect Associate**: Cloud architecture.",
+              "**AWS SysOps Administrator**: AWS operations.",
+              "**AWS Data Engineer Associate**: Data pipelines.",
+              "**AWS Security Specialty**: Cloud security.",
+              "**AWS DevOps Engineer Professional**: CI/CD and automation.",
+              "**AWS Generative AI Learning Plan**: Generative AI on AWS."
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/aws.webp"
   },
   {
     "id": "lab-tesla",
     "slug": "tesla",
-    "name": "Tesla Lab",
-    "partner": "Tesla",
+    "tagline": "Drive the Future. Engineer Tomorrow.",
     "domain": "core-engineering",
+    "name": "Tesla Innovation & EV Technology Lab",
+    "partner": "Tesla",
+    "summary": "An advanced learning lab exploring the intersection of electric mobility, battery technology, autonomous driving, and sustainable energy systems — inspired by Tesla's ecosystem of engineering and innovation.",
+    "description": "An advanced learning lab exploring the intersection of electric mobility, battery technology, autonomous driving, and sustainable energy systems — inspired by Tesla's ecosystem of engineering and innovation.",
+    "href": "/centres/tesla",
     "accent": "#CFE7EC",
-    "comingSoon": true,
-    "logo": "/images/partners/tesla.webp",
-    "featured": true
+    "image": {
+      "src": "/images/centres/tesla.webp",
+      "alt": "Tesla Innovation & EV Technology Lab"
+    },
+    "featured": true,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "An advanced learning lab exploring the intersection of electric mobility, battery technology, autonomous driving, and sustainable energy systems — inspired by Tesla's ecosystem of engineering and innovation."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why Tesla innovation & EV technology lab at Echelon?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "ul": [
+              "Electric Vehicle (EV) systems and architecture",
+              "Battery technology and energy storage concepts",
+              "Autonomous driving and AI integration",
+              "Sustainable engineering and clean energy",
+              "Motor control and power electronics",
+              "Industry case studies from Tesla's ecosystem"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "benefits",
+        "title": "Student Benefits",
+        "nav": "Student benefits",
+        "blocks": [
+          {
+            "ul": [
+              "**EV Technology**: In-depth understanding of EV architecture and components.",
+              "**Autonomous AI**: Concepts in self-driving and AI-controlled systems.",
+              "**Energy Systems**: Practical exposure to battery management and storage.",
+              "**Career Edge**: Skills aligned with the growing EV and clean-tech sector."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "ul": [
+              "Introduction to Electric Vehicles",
+              "Battery Technology & Management",
+              "Autonomous Driving Concepts",
+              "Power Electronics for EVs",
+              "Sustainable Energy Systems",
+              "EV Industry Case Studies",
+              "Future Mobility Trends"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Opportunities",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "ul": [
+              "EV Engineer",
+              "Power Electronics Engineer",
+              "Sustainable Energy Analyst",
+              "Automotive Engineer",
+              "Battery Engineer",
+              "Embedded Systems Developer",
+              "R&D Engineer"
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/tesla.webp"
   },
   {
     "id": "lab-nvidia",
     "slug": "nvidia",
-    "name": "NVIDIA Lab",
-    "partner": "NVIDIA",
+    "tagline": "Learn AI. Innovate with NVIDIA. Build the Future.",
     "domain": "ai-data",
+    "name": "NVIDIA Industry Support Lab",
+    "partner": "NVIDIA",
+    "summary": "The NVIDIA Industry Support Lab is an advanced learning and innovation center that equips students with practical skills in Artificial Intelligence (AI), Machine Learning (ML), Deep Learning, Data Science, Computer…",
+    "description": "The NVIDIA Industry Support Lab is an advanced learning and innovation center that equips students with practical skills in Artificial Intelligence (AI), Machine Learning (ML), Deep Learning, Data Science, Computer Vision, Robotics, Generative AI, and High-Performance Computing (HPC). The lab bridges the gap between academia and industry through hands-on learning, industry projects, certifications, and research opportunities.",
+    "href": "/centres/nvidia",
     "accent": "#D9EBDD",
-    "comingSoon": true,
-    "logo": "/images/partners/nvidia.webp",
-    "featured": true
+    "image": {
+      "src": "/images/centres/nvidia.webp",
+      "alt": "NVIDIA Industry Support Lab"
+    },
+    "featured": true,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "The NVIDIA Industry Support Lab is an advanced learning and innovation center that equips students with practical skills in Artificial Intelligence (AI), Machine Learning (ML), Deep Learning, Data Science, Computer Vision, Robotics, Generative AI, and High-Performance Computing (HPC). The lab bridges the gap between academia and industry through hands-on learning, industry projects, certifications, and research opportunities."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Objectives",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "ul": [
+              "Promote practical learning in AI and emerging technologies.",
+              "Develop industry-relevant technical skills.",
+              "Encourage innovation, research, and project development.",
+              "Support participation in hackathons and competitions.",
+              "Facilitate internships and industry collaborations.",
+              "Enhance employability and career readiness."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "benefits",
+        "title": "Benefits for Students",
+        "nav": "Student benefits",
+        "blocks": [
+          {
+            "p": "**Skill Development**"
+          },
+          {
+            "ul": [
+              "Hands-on training in AI, ML, Deep Learning, and Data Science.",
+              "Exposure to industry-standard tools and technologies.",
+              "Experience with GPU-accelerated computing."
+            ]
+          },
+          {
+            "p": "**Career Readiness**"
+          },
+          {
+            "ul": [
+              "Industry-oriented projects and case studies.",
+              "Better internship and placement opportunities.",
+              "Access to certifications and professional learning resources."
+            ]
+          },
+          {
+            "p": "**Research & Innovation**"
+          },
+          {
+            "ul": [
+              "Opportunities for research and product development.",
+              "Support for startups and innovative projects.",
+              "Access to advanced computing technologies."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "advantage",
+        "title": "Competitive Advantage",
+        "nav": "Competitive advantage",
+        "blocks": [
+          {
+            "ul": [
+              "Participation in hackathons and AI competitions.",
+              "Real-world project experience and portfolio building.",
+              "Enhanced analytical and problem-solving skills.",
+              "NVIDIA Deep Learning Institute (DLI)",
+              "NVIDIA Learn Platform",
+              "NVIDIA Developer Program"
+            ]
+          },
+          {
+            "p": "Free Online Learning Resources Students can access free learning content through:"
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Courses",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "links": [
+              {
+                "title": "Generative AI Explained",
+                "href": "https://learn.nvidia.com/courses/course-detail?"
+              },
+              {
+                "title": "Building a Brain in 10 Minutes",
+                "href": "https://learn.nvidia.com/courses/course-detail?"
+              },
+              {
+                "title": "Building RAG Agents with LLMs",
+                "href": "https://learn.nvidia.com/courses/course-detail?"
+              },
+              {
+                "title": "Accelerate Data Science Workflows with Zero Code Changes",
+                "href": "https://learn.nvidia.com"
+              },
+              {
+                "title": "NVIDIA Developer Program",
+                "href": "https://developer.nvidia.com"
+              }
+            ]
+          },
+          {
+            "ul": [
+              "course_id=course-v1%3ADLI+S-FX-07+V1&utm_source=chatgpt.com",
+              "course_id=course-v1%3ADLI+T-FX-01+V1&utm_source=chatgpt.com",
+              "course_id=course-v1%3ADLI+S-FX-15+V1&utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "p": "**Free NVIDIA Learning Resources**"
+          },
+          {
+            "ul": [
+              "Students can access globally recognized free online courses through NVIDIA Deep"
+            ]
+          },
+          {
+            "p": "Learning Institute (DLI). These courses cover Artificial Intelligence, Machine Learning, Deep Learning, Generative AI, Computer Vision, Robotics, Data Science, and Accelerated Computing. Learners gain hands-on experience, industry-relevant skills, and certificates for selected courses, helping them prepare for internships, research, and future careers in emerging technologies."
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/nvidia.webp"
   },
   {
     "id": "lab-intel",
@@ -481,7 +1382,7 @@ export const centres = [
   {
     "id": "lab-ibm",
     "slug": "ibm",
-    "tagline": "Explore. Develop. Achieve.",
+    "tagline": "Learn. Build. Innovate.",
     "domain": "software",
     "name": "IBM Centre of Excellence (IBM SkillsBuild Lab)",
     "partner": "IBM",
@@ -896,35 +1797,513 @@ export const centres = [
   {
     "id": "lab-oracle",
     "slug": "oracle",
-    "name": "Oracle Lab",
-    "partner": "Oracle",
+    "tagline": "Discover. Transform. Accelerate.",
     "domain": "software",
+    "name": "Oracle Centre of Excellence (Oracle Cloud AI Lab)",
+    "partner": "Oracle",
+    "summary": "At Echelon Institute of Technology, we are committed to preparing students for the next era of intelligent computing by integrating cutting-edge technologies into the learning experience.",
+    "description": "At Echelon Institute of Technology, we are committed to preparing students for the next era of intelligent computing by integrating cutting-edge technologies into the learning experience. The Oracle Centre of Excellence (Oracle Cloud AI Lab) is designed to help students understand the transformative power of Artificial Intelligence and Cloud Computing through Oracle's enterprise-grade technologies. Built around the Oracle Cloud Infrastructure (OCI) AI Foundations Associate program, the centre provides students with the knowledge and practical exposure needed to explore AI, Machine Learning, Deep Learning, and Generative AI while understanding how these technologies are implemented within Oracle Cloud Infrastructure (OCI). Whether you aspire to become a Cloud AI Engineer, Data Professional, AI Developer, or Cloud Solutions Architect, the Oracle Centre of Excellence provides a strong foundation for building future-ready skills.",
+    "href": "/centres/oracle",
     "accent": "#CFE7EC",
-    "comingSoon": true,
-    "logo": "/images/partners/oracle.webp",
-    "featured": false
+    "image": {
+      "src": "/images/centres/oracle.webp",
+      "alt": "Oracle Centre of Excellence (Oracle Cloud AI Lab)"
+    },
+    "featured": false,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "At Echelon Institute of Technology, we are committed to preparing students for the next era of intelligent computing by integrating cutting-edge technologies into the learning experience. The Oracle Centre of Excellence (Oracle Cloud AI Lab) is designed to help students understand the transformative power of Artificial Intelligence and Cloud Computing through Oracle's enterprise-grade technologies."
+          },
+          {
+            "p": "Built around the Oracle Cloud Infrastructure (OCI) AI Foundations Associate program, the centre provides students with the knowledge and practical exposure needed to explore AI, Machine Learning, Deep Learning, and Generative AI while understanding how these technologies are implemented within Oracle Cloud Infrastructure (OCI)."
+          },
+          {
+            "p": "Whether you aspire to become a Cloud AI Engineer, Data Professional, AI Developer, or Cloud Solutions Architect, the Oracle Centre of Excellence provides a strong foundation for building future-ready skills."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why Oracle Centre of Excellence at Echelon?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "p": "The Oracle Cloud AI Lab combines enterprise cloud technologies with intelligent computing, enabling students to develop practical skills through real-world scenarios and cloud-based learning experiences."
+          },
+          {
+            "p": "Students benefit from:"
+          },
+          {
+            "ul": [
+              "Oracle Cloud Infrastructure (OCI) Learning Platform",
+              "AI & Cloud Computing Training",
+              "Hands-on Oracle Cloud Demonstrations",
+              "Machine Learning Workflows",
+              "Deep Learning Concepts",
+              "Generative AI Fundamentals",
+              "Enterprise AI Use Cases",
+              "Cloud-Based AI Solutions",
+              "Guided Practical Sessions",
+              "Industry-Oriented Learning Activities",
+              "Expert Faculty Support",
+              "Modern Computing Infrastructure",
+              "High-Speed Internet Connectivity",
+              "Collaborative Learning Environment"
+            ]
+          },
+          {
+            "p": "The centre equips students with the technical understanding required to leverage AI within modern cloud ecosystems."
+          }
+        ]
+      },
+      {
+        "id": "programme",
+        "title": "Oracle AI Foundations Training Program",
+        "nav": "Training programme",
+        "blocks": [
+          {
+            "p": "The Oracle AI Foundations Training Program introduces learners to the rapidly evolving world of Artificial Intelligence while emphasizing its implementation within Oracle Cloud Infrastructure."
+          },
+          {
+            "p": "The curriculum is carefully designed for beginners and aspiring cloud professionals who want to understand both AI concepts and enterprise cloud services."
+          },
+          {
+            "p": "Students receive structured training in:"
+          },
+          {
+            "ul": [
+              "Artificial Intelligence Fundamentals",
+              "Machine Learning Essentials",
+              "Deep Learning Concepts",
+              "Generative AI Technologies",
+              "Oracle Cloud Infrastructure (OCI)",
+              "AI Services on OCI",
+              "Large Language Models (LLMs)",
+              "AI-Powered Business Applications",
+              "Data Preparation & AI Pipelines",
+              "Responsible AI Practices",
+              "Cloud-Based AI Deployment",
+              "Emerging AI Technologies",
+              "Industry Best Practices",
+              "Certification Preparation"
+            ]
+          },
+          {
+            "p": "The learning journey combines conceptual understanding with practical examples to help students confidently apply AI in enterprise environments."
+          }
+        ]
+      },
+      {
+        "id": "curriculum",
+        "title": "Official Oracle Learning Path",
+        "nav": "Curriculum",
+        "blocks": [
+          {
+            "p": "The program prepares students for the globally recognized: Oracle Cloud Infrastructure AI Foundations Associate"
+          },
+          {
+            "p": "**Course includes**"
+          },
+          {
+            "ul": [
+              "Introduction to Artificial Intelligence",
+              "Fundamentals of Machine Learning",
+              "Deep Learning Basics",
+              "Generative AI Overview",
+              "Oracle Cloud Infrastructure Essentials",
+              "OCI AI Services",
+              "Large Language Models & AI Applications",
+              "Cloud-Based AI Solutions",
+              "Responsible AI & Governance",
+              "AI Business Use Cases",
+              "Interactive Learning Modules",
+              "Practical Demonstrations",
+              "Knowledge Assessments",
+              "Certification Readiness"
+            ]
+          },
+          {
+            "p": "Students gain valuable insights into how Oracle Cloud enables organizations to build, deploy, and manage AI-powered solutions efficiently and securely."
+          }
+        ]
+      },
+      {
+        "id": "skills",
+        "title": "Skills You Will Master",
+        "nav": "Skills",
+        "blocks": [
+          {
+            "p": "Upon completing the Oracle AI Foundations Program, students will be able to:"
+          },
+          {
+            "ul": [
+              "Understand the core concepts of Artificial Intelligence",
+              "Differentiate Machine Learning, Deep Learning, and Generative AI",
+              "Explain how AI services operate within Oracle Cloud Infrastructure",
+              "Identify enterprise use cases for AI technologies",
+              "Understand Large Language Models and Generative AI applications",
+              "Navigate Oracle Cloud AI services confidently",
+              "Apply responsible AI principles",
+              "Build a strong foundation for advanced Oracle Cloud certifications",
+              "Develop industry-relevant AI and cloud computing knowledge",
+              "Strengthen analytical and problem-solving abilities"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Opportunities",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "p": "The Oracle Centre of Excellence prepares students for emerging careers in Artificial Intelligence and Cloud Computing, including:"
+          },
+          {
+            "ul": [
+              "Oracle Cloud Associate",
+              "AI Solutions Associate",
+              "Cloud Engineer",
+              "AI & Machine Learning Associate",
+              "Cloud Support Engineer",
+              "Data Analyst",
+              "Cloud Operations Associate",
+              "AI Consultant",
+              "Technology Analyst",
+              "Software Engineer",
+              "Cloud Application Developer",
+              "Digital Transformation Associate"
+            ]
+          },
+          {
+            "p": "The program also provides an excellent starting point for advanced Oracle Cloud certifications, internships, enterprise technology roles, and higher studies in AI and Cloud Computing."
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Other Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "ul": [
+              "**OCI Foundations Associate**: Oracle Cloud basics.",
+              "**OCI AI Foundations Associate**: AI and GenAI on OCI.",
+              "**OCI Generative AI Professional**: Enterprise GenAI solutions.",
+              "**Oracle SQL Certified Associate**: SQL querying and database skills.",
+              "**Oracle Database Foundations**: Database concepts.",
+              "**Java Foundations**: Core Java programming.",
+              "**Java SE Associate**: Object-oriented Java development.",
+              "**Oracle APEX Developer**: Low-code web app development.",
+              "**Oracle Database Administration**: Database management."
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/oracle.webp"
   },
   {
     "id": "lab-texas-instruments",
     "slug": "texas-instruments",
-    "name": "Texas Instruments Lab",
-    "partner": "Texas Instruments",
+    "tagline": "Think Small. Build Powerful.",
     "domain": "embedded-iot",
+    "name": "Texas Instruments Embedded Electronics Lab",
+    "partner": "Texas Instruments",
+    "summary": "A specialized lab for embedded electronics, microcontroller programming, analog and digital circuit design, and real-time systems — using Texas Instruments platforms and tools used by engineers worldwide.",
+    "description": "A specialized lab for embedded electronics, microcontroller programming, analog and digital circuit design, and real-time systems — using Texas Instruments platforms and tools used by engineers worldwide.",
+    "href": "/centres/texas-instruments",
     "accent": "#D9EBDD",
-    "comingSoon": true,
-    "logo": "/images/partners/texas-instruments.webp",
-    "featured": false
+    "image": {
+      "src": "/images/centres/texas-instruments.webp",
+      "alt": "Texas Instruments Embedded Electronics Lab"
+    },
+    "featured": false,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "A specialized lab for embedded electronics, microcontroller programming, analog and digital circuit design, and real-time systems — using Texas Instruments platforms and tools used by engineers worldwide."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why this lab at Echelon?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "ul": [
+              "Texas Instruments LaunchPad development boards",
+              "Embedded C programming and real-time OS",
+              "Analog circuit design and simulation",
+              "Digital signal processing (DSP) fundamentals",
+              "Low-power embedded system design",
+              "Industry-grade lab equipment and tools"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "benefits",
+        "title": "Student Benefits",
+        "nav": "Student benefits",
+        "blocks": [
+          {
+            "ul": [
+              "**Embedded Programming**: Real-time systems, RTOS, and firmware.",
+              "**TI Ecosystem**: Hands-on with TI microcontrollers and tools.",
+              "**Circuit Design**: Analog, digital, and mixed-signal systems.",
+              "**Industry Readiness**: Skills aligned with semiconductor industry."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "ul": [
+              "Embedded C Programming",
+              "Microcontroller Architecture (MSP430/TM4C)",
+              "Analog Circuit Design",
+              "Digital Signal Processing",
+              "Real-Time Operating Systems",
+              "PCB Design Fundamentals"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Opportunities",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "ul": [
+              "Embedded Systems Engineer",
+              "Hardware Design Engineer",
+              "VLSI Design Engineer",
+              "Firmware Developer",
+              "DSP Engineer",
+              "Systems Integration Engineer",
+              "Electronics Engineer"
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/texas-instruments.webp"
   },
   {
     "id": "lab-kpmg",
     "slug": "kpmg",
-    "name": "KPMG Lab",
-    "partner": "KPMG",
+    "tagline": "Learn Business. Analyze Data. Lead the Future.",
     "domain": "business-finance",
+    "name": "KPMG Learning & Professional Excellence Lab",
+    "partner": "KPMG",
+    "summary": "The KPMG Learning & Professional Excellence Lab is an industry-oriented skill development center designed to prepare students for careers in Business Analytics, Finance, Consulting, Audit, Risk Management, Data…",
+    "description": "The KPMG Learning & Professional Excellence Lab is an industry-oriented skill development center designed to prepare students for careers in Business Analytics, Finance, Consulting, Audit, Risk Management, Data Analytics, Digital Transformation, and Emerging Technologies. The lab combines academic learning with industry practices to develop future-ready professionals equipped with technical, analytical, and business skills.",
+    "href": "/centres/kpmg",
     "accent": "#E6D9F2",
-    "comingSoon": true,
-    "logo": "/images/partners/kpmg.webp",
-    "featured": false
+    "image": {
+      "src": "/images/centres/kpmg.webp",
+      "alt": "KPMG Learning & Professional Excellence Lab"
+    },
+    "featured": false,
+    "sections": [
+      {
+        "id": "vision",
+        "title": "Vision",
+        "nav": "Vision",
+        "blocks": [
+          {
+            "p": "To develop industry-ready professionals with strong analytical, business, and leadership capabilities through experiential learning and industry collaboration."
+          }
+        ]
+      },
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "The KPMG Learning & Professional Excellence Lab is an industry-oriented skill development center designed to prepare students for careers in Business Analytics, Finance, Consulting, Audit, Risk Management, Data Analytics, Digital Transformation, and Emerging Technologies. The lab combines academic learning with industry practices to develop future-ready professionals equipped with technical, analytical, and business skills."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why Students Need This Lab?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "p": "In today's competitive job market, organizations seek professionals who possess both technical expertise and business acumen. The KPMG Lab helps students:"
+          },
+          {
+            "ul": [
+              "Gain industry-relevant knowledge and practical skills.",
+              "Understand real-world business processes and challenges.",
+              "Develop analytical and problem-solving abilities.",
+              "Enhance employability through industry-aligned training.",
+              "Prepare for consulting, finance, analytics, and corporate careers.",
+              "Earn industry-recognized certifications and credentials."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "outcomes",
+        "title": "Learning Outcomes",
+        "nav": "Outcomes",
+        "blocks": [
+          {
+            "p": "Upon successful completion of training, students will be able to:"
+          },
+          {
+            "ul": [
+              "Apply business and analytical concepts to solve real-world problems.",
+              "Interpret and analyze data for decision-making.",
+              "Understand risk management, audit, and compliance processes.",
+              "Use business intelligence and analytics tools effectively.",
+              "Demonstrate professional communication and consulting skills.",
+              "Develop industry-ready competencies for corporate environments."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "benefits",
+        "title": "Student Benefits",
+        "nav": "Student benefits",
+        "blocks": [
+          {
+            "p": "**Industry Exposure**"
+          },
+          {
+            "ul": [
+              "Learning aligned with current industry practices.",
+              "Exposure to real-world business case studies.",
+              "Insights from industry experts and professionals."
+            ]
+          },
+          {
+            "p": "**Career Readiness**"
+          },
+          {
+            "ul": [
+              "Enhanced employability and placement opportunities.",
+              "Development of consulting and analytical skills.",
+              "Preparation for corporate roles and internships."
+            ]
+          },
+          {
+            "p": "**Professional Development**"
+          },
+          {
+            "ul": [
+              "Industry-recognized certifications.",
+              "Leadership, communication, and teamwork skills.",
+              "Exposure to business problem-solving frameworks."
+            ]
+          },
+          {
+            "p": "**Practical Learning**"
+          },
+          {
+            "ul": [
+              "Hands-on projects and case-based learning.",
+              "Data-driven decision-making experience.",
+              "Experience with modern business and analytics tools."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "p": "**Business & Management**"
+          },
+          {
+            "ul": [
+              "Business Analytics",
+              "Strategic Management",
+              "Project Management",
+              "Business Consulting Fundamentals"
+            ]
+          },
+          {
+            "p": "**Data & Analytics**"
+          },
+          {
+            "ul": [
+              "Data Analytics using Excel",
+              "Power BI & Data Visualization",
+              "Business Intelligence",
+              "Data-Driven Decision Making"
+            ]
+          },
+          {
+            "p": "**Finance & Accounting**"
+          },
+          {
+            "ul": [
+              "Financial Analysis",
+              "Audit & Assurance",
+              "Risk Management",
+              "Corporate Finance"
+            ]
+          },
+          {
+            "p": "**Professional Skills**"
+          },
+          {
+            "ul": [
+              "Corporate Communication",
+              "Presentation & Consulting Skills",
+              "Leadership Development",
+              "Interview & Employability Skills"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Impact",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "p": "Students can pursue careers as:"
+          },
+          {
+            "ul": [
+              "Business Analyst",
+              "Data Analyst",
+              "Financial Analyst",
+              "Risk & Compliance Associate",
+              "Audit Associate",
+              "Management Consultant",
+              "Business Intelligence Analyst",
+              "Project Coordinator"
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/kpmg.webp"
   },
   {
     "id": "lab-pearson",
@@ -1085,7 +2464,7 @@ export const centres = [
   {
     "id": "lab-drone",
     "slug": "drone",
-    "tagline": "Design. Fly. Explore.",
+    "tagline": "Train. Research. Take Flight.",
     "domain": "robotics-automation",
     "name": "Advanced Drone Lab (Training & Research)",
     "partner": "EIT",
@@ -1433,7 +2812,7 @@ export const centres = [
   {
     "id": "lab-salesforce",
     "slug": "salesforce",
-    "tagline": "Connect. Automate. Succeed.",
+    "tagline": "Humans & Agents Drive Customer Success Together",
     "domain": "business-finance",
     "name": "Salesforce Centre of Excellence (CRM & Cloud Innovation Lab)",
     "partner": "Salesforce",
@@ -1638,7 +3017,7 @@ export const centres = [
   {
     "id": "lab-embedded-systems",
     "slug": "embedded-systems",
-    "tagline": "Design. Model. Simulate.",
+    "tagline": "Design. Simulate. Deploy.",
     "domain": "embedded-iot",
     "name": "Embedded System Design & Simulation Lab",
     "partner": "EIT",
@@ -1729,22 +3108,196 @@ export const centres = [
   {
     "id": "lab-global-investment",
     "slug": "global-investment",
-    "name": "Global Investment (Banking & Trading) Lab",
+    "tagline": "Simulate Markets. Master Finance. Lead Corporations.",
     "domain": "business-finance",
+    "name": "Global Investment Banking & Trading Lab",
+    "summary": "A simulated trading floor delivering hands-on exposure to investment banking, capital markets, corporate finance, equity research, and portfolio strategy — enhanced with MBA/BBA Finance and Strategic Management…",
+    "description": "A simulated trading floor delivering hands-on exposure to investment banking, capital markets, corporate finance, equity research, and portfolio strategy — enhanced with MBA/BBA Finance and Strategic Management curriculum to prepare students for leadership roles in global financial institutions.",
+    "href": "/centres/global-investment",
     "accent": "#F6E0C8",
-    "comingSoon": true,
-    "logo": "/images/partners/global-investment-lab.webp",
-    "featured": false
+    "image": {
+      "src": "/images/centres/global-investment.webp",
+      "alt": "Global Investment Banking & Trading Lab"
+    },
+    "featured": false,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "A simulated trading floor delivering hands-on exposure to investment banking, capital markets, corporate finance, equity research, and portfolio strategy — enhanced with MBA/BBA Finance and Strategic Management curriculum to prepare students for leadership roles in global financial institutions."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why this lab at Echelon?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "ul": [
+              "Simulated trading floor with live market data feeds",
+              "Investment banking deal structuring (M&A, IPOs)",
+              "Equity research and 3-statement financial modelling",
+              "MBA-integrated: Financial Management, Corporate Finance, Strategy",
+              "BBA-integrated: Financial Management, Business Strategy, Operations",
+              "Portfolio management and performance analysis"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "benefits",
+        "title": "Student Benefits",
+        "nav": "Student benefits",
+        "blocks": [
+          {
+            "ul": [
+              "**Investment Banking**: M&A, IPOs, deal structuring, and capital markets.",
+              "**MBA/BBA Finance**: Corporate Finance, Financial Management, Strategy.",
+              "**Financial Modelling**: DCF, LBO, comparable company analysis, Excel.",
+              "**Career Readiness**: Resume, interviews, and placement for finance roles."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "ul": [
+              "Investment Banking Fundamentals",
+              "Financial Management & Corporate Finance",
+              "Equity Research & Valuation",
+              "Strategic Management",
+              "Capital Markets & Portfolio Management",
+              "Financial Modelling with Excel",
+              "Compliance & Regulatory Framework"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Opportunities",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "ul": [
+              "Investment Banker",
+              "Equity Research Analyst",
+              "Credit Analyst",
+              "Financial Analyst",
+              "Corporate Finance Executive",
+              "Portfolio Manager",
+              "Financial Advisor"
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/global-investment-lab.webp"
   },
   {
     "id": "lab-ai-business-analytics",
     "slug": "ai-business-analytics",
-    "name": "AI Powered Business Analytics Lab",
+    "tagline": "Powered by JP Morgan & Bloomberg | MBA & BBA Integrated",
     "domain": "ai-data",
+    "name": "AI-Powered Business Analytics Lab",
+    "summary": "A finance-technology lab applying AI and advanced analytics to financial markets, business intelligence, and data-driven decision-making — powered by JP Morgan and Bloomberg frameworks, with the MBA/BBA curriculum…",
+    "description": "A finance-technology lab applying AI and advanced analytics to financial markets, business intelligence, and data-driven decision-making — powered by JP Morgan and Bloomberg frameworks, with the MBA/BBA curriculum fully integrated to develop analytically strong, business-ready professionals.",
+    "href": "/centres/ai-business-analytics",
     "accent": "#F4D4D4",
-    "comingSoon": true,
-    "logo": "/images/partners/ai-business-analytics-lab.webp",
-    "featured": false
+    "image": {
+      "src": "/images/centres/ai-business-analytics.webp",
+      "alt": "AI-Powered Business Analytics Lab"
+    },
+    "featured": false,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "A finance-technology lab applying AI and advanced analytics to financial markets, business intelligence, and data-driven decision-making — powered by JP Morgan and Bloomberg frameworks, with the MBA/BBA curriculum fully integrated to develop analytically strong, business-ready professionals."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why this lab at Echelon?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "ul": [
+              "Bloomberg terminal concepts and financial data analysis",
+              "AI/ML models for business forecasting and valuation",
+              "Power BI, Tableau, and business intelligence dashboards",
+              "MBA-integrated Business Analytics and Data Science curriculum",
+              "BBA-integrated Data Visualization and Digital Workplace tools",
+              "Real-time market data interpretation and quantitative modelling"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "benefits",
+        "title": "Student Benefits",
+        "nav": "Student benefits",
+        "blocks": [
+          {
+            "ul": [
+              "**Business Analytics**: Data analytics, BI tools, Power BI, and AI for managers.",
+              "**MBA/BBA Curriculum**: Business Analytics, AI for Business, Data Science, Cloud.",
+              "**Financial Analytics**: Bloomberg data, financial APIs, and market analysis.",
+              "**Certifications**: Business Analytics, Power BI, Data Analytics, AI, Cloud."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "ul": [
+              "Business Analytics Fundamentals",
+              "AI & ML for Business",
+              "Bloomberg Data & Market Analytics",
+              "Power BI & Data Visualization",
+              "Business Intelligence & Reporting",
+              "Financial Analytics with Python",
+              "Cloud Computing for Business"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Opportunities",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "ul": [
+              "Business Analyst",
+              "BI Analyst",
+              "FinTech Product Manager",
+              "Data Analyst",
+              "Quantitative Analyst",
+              "Financial Analyst",
+              "Risk Analyst"
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/ai-business-analytics-lab.webp"
   },
   {
     "id": "lab-robotics-iot",
@@ -1864,12 +3417,99 @@ export const centres = [
   {
     "id": "lab-digital-marketing-studio",
     "slug": "digital-marketing-studio",
-    "name": "Digital Marketing & Media Studio",
+    "tagline": "Create. Publish. Amplify. Grow.",
     "domain": "business-finance",
+    "name": "Digital Marketing & Media Studio",
+    "summary": "A professional studio for content creation, social media strategy, digital campaigns, SEO, and performance marketing — fully integrated with MBA/BBA Marketing Management, Digital Marketing, and Business Communication…",
+    "description": "A professional studio for content creation, social media strategy, digital campaigns, SEO, and performance marketing — fully integrated with MBA/BBA Marketing Management, Digital Marketing, and Business Communication curriculum to develop industry-ready marketing professionals.",
+    "href": "/centres/digital-marketing-studio",
     "accent": "#D9EBDD",
-    "comingSoon": true,
-    "logo": "/images/partners/digital-marketing-studio.webp",
-    "featured": false
+    "image": {
+      "src": "/images/centres/digital-marketing-studio.webp",
+      "alt": "Digital Marketing & Media Studio"
+    },
+    "featured": false,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "A professional studio for content creation, social media strategy, digital campaigns, SEO, and performance marketing — fully integrated with MBA/BBA Marketing Management, Digital Marketing, and Business Communication curriculum to develop industry-ready marketing professionals."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why this lab at Echelon?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "ul": [
+              "Professional content creation and media production studio",
+              "Social media management: LinkedIn, Instagram, YouTube, X",
+              "SEO, SEM, Google Ads, and performance marketing",
+              "MBA-integrated: Marketing Management, Brand Strategy, Product Management",
+              "BBA-integrated: Digital Marketing, Business Communication, Marketing",
+              "Analytics, GA4, Meta Pixel, and campaign reporting"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "benefits",
+        "title": "Student Benefits",
+        "nav": "Student benefits",
+        "blocks": [
+          {
+            "ul": [
+              "**Digital Marketing**: SEO, social media, paid ads, email, and analytics.",
+              "**MBA/BBA Marketing**: Marketing Management, Brand, Product, and Strategy.",
+              "**Content & Media**: Photo, video, copywriting, and brand storytelling.",
+              "**Certifications**: Digital Marketing, Google Ads, Meta, SEO, Content."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "ul": [
+              "Marketing Management",
+              "Digital Marketing Fundamentals",
+              "Social Media Marketing",
+              "Google Ads & Performance Marketing",
+              "SEO & Content Marketing",
+              "Brand Management & Product Marketing",
+              "Analytics & Reporting (GA4, Meta)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Opportunities",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "ul": [
+              "Digital Marketing Manager",
+              "Content Creator",
+              "Business Development Manager",
+              "Brand Manager",
+              "SEO Specialist",
+              "Marketing Manager",
+              "Product Manager"
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/digital-marketing-studio.webp"
   },
   {
     "id": "lab-orangewood",
@@ -1992,41 +3632,389 @@ export const centres = [
   {
     "id": "lab-corporate-board-room",
     "slug": "corporate-board-room",
-    "name": "Corporate Board Room (Leadership Studio)",
+    "tagline": "Think Strategically. Negotiate Powerfully. Lead Decisively.",
     "domain": "business-finance",
+    "name": "Corporate Boardroom & Leadership Studio",
+    "summary": "A simulated boardroom for executive communication, strategic decision-making, negotiation, and leadership — fully integrated with MBA/BBA curriculum in Organizational Behaviour, Strategic Management, HRM, and…",
+    "description": "A simulated boardroom for executive communication, strategic decision-making, negotiation, and leadership — fully integrated with MBA/BBA curriculum in Organizational Behaviour, Strategic Management, HRM, and Operations to develop well-rounded corporate leaders.",
+    "href": "/centres/corporate-board-room",
     "accent": "#F6E0C8",
-    "comingSoon": true,
-    "logo": "/images/partners/corporate-board-room.webp",
-    "featured": false
+    "image": {
+      "src": "/images/centres/corporate-board-room.webp",
+      "alt": "Corporate Boardroom & Leadership Studio"
+    },
+    "featured": false,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "A simulated boardroom for executive communication, strategic decision-making, negotiation, and leadership — fully integrated with MBA/BBA curriculum in Organizational Behaviour, Strategic Management, HRM, and Operations to develop well-rounded corporate leaders."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why this lab at Echelon?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "ul": [
+              "Simulated boardroom for realistic corporate practice",
+              "Corporate negotiation, conflict resolution, and deal-making",
+              "MBA-integrated: Organizational Behaviour, HRM, Strategic Management",
+              "BBA-integrated: Management Principles, Operations, Business Strategy",
+              "Leadership development, design thinking, and innovation management",
+              "Crisis management and scenario-based decision-making"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "benefits",
+        "title": "Student Benefits",
+        "nav": "Student benefits",
+        "blocks": [
+          {
+            "ul": [
+              "**Leadership Skills**: Executive presence, influence, and authority.",
+              "**Negotiation**: Tactics, BATNA, conflict resolution, deal-closing.",
+              "**MBA/BBA Management**: Org Behaviour, HRM, Operations, Strategy.",
+              "**Certifications**: Leadership, Business Strategy, Management, Consulting."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "ul": [
+              "Organizational Behaviour & HRM",
+              "Strategic Management & Business Consulting",
+              "Operations Management & Project Management",
+              "Corporate Negotiation & Communication",
+              "Leadership Development Programme",
+              "Design Thinking & Innovation Management",
+              "Crisis Management & Decision Making"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Opportunities",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "ul": [
+              "Operations Manager",
+              "Strategy Analyst",
+              "Management Trainee",
+              "HR Manager",
+              "Project Coordinator",
+              "Corporate Affairs Executive",
+              "Business Consultant"
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/corporate-board-room.webp"
   },
   {
     "id": "lab-startup-hub",
     "slug": "startup-hub",
-    "name": "Startup & Entrepreneurship Innovation Hub",
+    "tagline": "Ideate. Build. Launch. Grow.",
     "domain": "future-skills",
+    "name": "Startup & Entrepreneurship Innovation Hub",
+    "summary": "An incubation hub for aspiring entrepreneurs to ideate, validate, prototype, and launch real ventures — integrated with MBA/BBA curriculumin Entrepreneurship, Business Strategy, Innovation Management, and Business…",
+    "description": "An incubation hub for aspiring entrepreneurs to ideate, validate, prototype, and launch real ventures — integrated with MBA/BBA curriculumin Entrepreneurship, Business Strategy, Innovation Management, and Business Economics to build both startup founders and intrapreneurs.",
+    "href": "/centres/startup-hub",
     "accent": "#F4D4D4",
-    "comingSoon": true,
-    "logo": "/images/partners/startup-hub.webp",
-    "featured": false
+    "image": {
+      "src": "/images/centres/startup-hub.webp",
+      "alt": "Startup & Entrepreneurship Innovation Hub"
+    },
+    "featured": false,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "An incubation hub for aspiring entrepreneurs to ideate, validate, prototype, and launch real ventures — integrated with MBA/BBA curriculumin Entrepreneurship, Business Strategy, Innovation Management, and Business Economics to build both startup founders and intrapreneurs."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why this lab at Echelon?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "ul": [
+              "Structured startup ideation and lean validation framework",
+              "Business Model Canvas, MVP, and prototype development",
+              "MBA-integrated: Business Economics, Strategic Management, Innovation",
+              "BBA-integrated: Entrepreneurship, Business Systems, Business Strategy",
+              "Pitch deck creation and Shark Tank-style investor presentations",
+              "Mentorship from entrepreneurs, advisors, and incubation support"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "benefits",
+        "title": "Student Benefits",
+        "nav": "Student benefits",
+        "blocks": [
+          {
+            "ul": [
+              "**Entrepreneurship Curriculum**: MBA/BBA Entrepreneurship and Innovation.",
+              "**Build & Launch**: Prototyping, MVP, lean startup, go-to-market.",
+              "**Business Strategy**: MBA: Business Economics, Strategy, Consulting.",
+              "**Certifications**: Entrepreneurship, Business Strategy, Leadership."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "ul": [
+              "Entrepreneurship & Business Systems",
+              "Business Strategy & Economics",
+              "Business Model Design (BMC)",
+              "Innovation Management & Design Thinking",
+              "Product Development & MVP",
+              "Pitch Deck & Investor Communication",
+              "Growth Strategy & Funding Basics"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Opportunities",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "ul": [
+              "Entrepreneur",
+              "Product Manager",
+              "VC Analyst",
+              "Startup Founder",
+              "Management Trainee",
+              "Innovation Consultant",
+              "Business Development Manager"
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/startup-hub.webp"
   },
   {
     "id": "lab-corporate-evolve",
     "slug": "corporate-evolve",
-    "name": "Corporate Evolve (Communication & Personality Development)",
+    "tagline": "Speak Well. Present Brilliantly. Lead Confidently.",
     "domain": "communication",
+    "name": "Corporate Communication & Personality Development Studio",
+    "summary": "A professional studio for communication excellence, public speaking, and career readiness — with the full MBA/BBA curriculum in Business Communication, Corporate Etiquette, Presentation Skills, and Placement…",
+    "description": "A professional studio for communication excellence, public speaking, and career readiness — with the full MBA/BBA curriculum in Business Communication, Corporate Etiquette, Presentation Skills, and Placement Preparation integrated to make every student interview-ready and workplace-confident from day one.",
+    "href": "/centres/corporate-evolve",
     "accent": "#CFE7EC",
-    "comingSoon": true,
-    "logo": "/images/partners/corporate-evolve.webp",
-    "featured": false
+    "image": {
+      "src": "/images/centres/corporate-evolve.webp",
+      "alt": "Corporate Communication & Personality Development Studio"
+    },
+    "featured": false,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "A professional studio for communication excellence, public speaking, and career readiness — with the full MBA/BBA curriculum in Business Communication, Corporate Etiquette, Presentation Skills, and Placement Preparation integrated to make every student interview-ready and workplace-confident from day one."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why this lab at Echelon?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "ul": [
+              "Spoken English, business writing, and email etiquette",
+              "Public speaking, presentations, and debate skills",
+              "MBA-integrated: Business Communication, Corporate Etiquette, Presentation",
+              "BBA-integrated: Professional Communication, Soft Skills, Personality Development",
+              "Interview preparation, aptitude training, and GD practice",
+              "Resume building, LinkedIn profile, and personal branding"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "benefits",
+        "title": "Student Benefits",
+        "nav": "Student benefits",
+        "blocks": [
+          {
+            "ul": [
+              "**MBA/BBA Communication**: Business Communication, Corporate Etiquette.",
+              "**Public Speaking & Confidence**: Presentations, debate, and executive presence.",
+              "**Placement Preparation**: Resume, interview, GD, aptitude, and career counselling.",
+              "**Certifications**: Professional Communication, Leadership, Soft Skills."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "ul": [
+              "Business Communication",
+              "Corporate Etiquette & Professional Grooming",
+              "Presentation & Public Speaking Skills",
+              "Career Readiness: Resume & LinkedIn",
+              "Group Discussion & Interview Preparation",
+              "Critical Thinking & Problem Solving"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Opportunities",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "ul": [
+              "Corporate Communicator",
+              "Training & Development Specialist",
+              "PR Executive",
+              "Business Development Executive",
+              "HR Executive",
+              "Brand Ambassador",
+              "Customer Success Manager"
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/corporate-evolve.webp"
   },
   {
     "id": "lab-fintech-banking",
     "slug": "fintech-banking",
-    "name": "Fintech & Digital Banking Innovation Center",
+    "tagline": "Reimagine Finance. Digitise Banking. Build FinTech.",
     "domain": "business-finance",
+    "name": "FinTech & Digital Banking Innovation Center",
+    "summary": "An innovation center for digital payments, blockchain, neobanking, open banking APIs, and digital transformation of financial services — integrated with MBA/BBA curriculum in Digital Business, FinTech Fundamentals,…",
+    "description": "An innovation center for digital payments, blockchain, neobanking, open banking APIs, and digital transformation of financial services — integrated with MBA/BBA curriculum in Digital Business, FinTech Fundamentals, and Business Automation to create well-rounded FinTech-ready professionals.",
+    "href": "/centres/fintech-banking",
     "accent": "#D9EBDD",
-    "comingSoon": true,
-    "logo": "/images/partners/fintech-banking-centre.webp",
-    "featured": false
+    "image": {
+      "src": "/images/centres/fintech-banking.webp",
+      "alt": "FinTech & Digital Banking Innovation Center"
+    },
+    "featured": false,
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Overview",
+        "nav": "Overview",
+        "blocks": [
+          {
+            "p": "An innovation center for digital payments, blockchain, neobanking, open banking APIs, and digital transformation of financial services — integrated with MBA/BBA curriculum in Digital Business, FinTech Fundamentals, and Business Automation to create well-rounded FinTech-ready professionals."
+          }
+        ]
+      },
+      {
+        "id": "why",
+        "title": "Why this lab at Echelon?",
+        "nav": "Why this lab",
+        "blocks": [
+          {
+            "ul": [
+              "Digital payments, UPI ecosystem and payment gateways",
+              "Blockchain, cryptocurrency, and DeFi fundamentals",
+              "Open banking APIs, PSD2, and account aggregation",
+              "MBA-integrated: Digital Transformation, Business Automation",
+              "BBA-integrated: IT Essentials, Digital Workplace, Cloud Computing",
+              "RegTech, KYC, AML, and compliance automation"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "benefits",
+        "title": "Student Benefits",
+        "nav": "Student benefits",
+        "blocks": [
+          {
+            "ul": [
+              "**FinTech Ecosystem**: Payments, lending, InsurTech, WealthTech, RegTech.",
+              "**MBA/BBA Digital Business**: Digital Transformation, Cloud, Automation.",
+              "**Blockchain & Digital Assets**: DLT, smart contracts, tokenisation.",
+              "**Certifications**: FinTech, Cloud Computing, Digital Banking, Blockchain."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "certifications",
+        "title": "Courses Offered",
+        "nav": "Courses",
+        "blocks": [
+          {
+            "ul": [
+              "FinTech Fundamentals",
+              "Digital Payments & UPI Ecosystem",
+              "Blockchain & Cryptocurrency",
+              "Cloud Computing for Banking",
+              "Business Automation & Digital Transformation",
+              "Open Banking & API Finance",
+              "RegTech & Compliance Automation",
+              "PSD2, OAuth, financial data"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "careers",
+        "title": "Career Opportunities",
+        "nav": "Careers",
+        "blocks": [
+          {
+            "ul": [
+              "FinTech Analyst",
+              "Blockchain Developer",
+              "Product Manager (FinTech)",
+              "Business Analyst",
+              "Digital Banking Executive",
+              "Digital Transformation Executive",
+              "RegTech Consultant"
+            ]
+          }
+        ]
+      }
+    ],
+    "logo": "/images/partners/fintech-banking-centre.webp"
   }
 ];

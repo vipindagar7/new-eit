@@ -34,7 +34,7 @@ const aboutSections: NavSection[] = [
   },
   {
     title: "Why EIT",
-    links: [link("/about/why-eit")],
+    links: [link("/about/why-eit"), link("/eit-advantage")],
   },
   {
     title: "Recognition",
@@ -181,6 +181,7 @@ const campusSections: NavSection[] = [
       link("/celebrities"),
       link("/campus-life/library"),
       link("/campus-life/anti-ragging"),
+      link("/campus-life/transport", "Bus Routes"),
     ],
   },
   {
@@ -192,7 +193,7 @@ const campusSections: NavSection[] = [
 const eventsSections: NavSection[] = [
   {
     title: "Events",
-    links: [link("/events/upcoming"), link("/events/archive"), link("/events/notices"), link("/gallery")],
+    links: [link("/events/upcoming"), link("/events/archive"), link("/events/fdp"), link("/events/notices"), link("/gallery")],
   },
   {
     title: "Clubs and societies",
@@ -225,6 +226,7 @@ export const mainNav: NavItem[] = [
   { label: "Placements", href: "/placements", sections: placementsSections },
   { label: "Campus Life", href: "/campus-life", sections: campusSections },
   { label: "Events", href: "/events", sections: eventsSections },
+  { label: "EIT Advantage", href: "/eit-advantage", highlight: true },
 ];
 
 /* ---------- Full menu (drawer) ---------- */
@@ -243,6 +245,7 @@ export const menuNav: NavItem[] = [
   { label: "Research", href: "/research", sections: researchSections },
   { label: "Campus Life", href: "/campus-life", sections: campusSections },
   { label: "Events", href: "/events", sections: eventsSections },
+  { label: "EIT Advantage", href: "/eit-advantage", highlight: true },
   { label: "Contact", href: "/contact" },
 ];
 

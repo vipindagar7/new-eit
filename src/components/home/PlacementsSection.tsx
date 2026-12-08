@@ -26,6 +26,8 @@ interface PlacementsSectionProps {
   stats: StatView[];
   recruiters: RecruiterView[];
   highlights: PlacementHighlights;
+  /** Pages with no data yet: buttons to them are left out. */
+  hidden?: string[];
 }
 
 export interface PlacementHighlights {
@@ -38,7 +40,7 @@ export interface PlacementHighlights {
  * Left: heading and the big placement figures. Right: one student's story (portrait, name, company) that moves
  * on by itself, with a thumbnail strip, arrows and pause. Bottom: a ticker of recruiters. Empty parts do not render.
  */
-export function PlacementsSection({ stories, stats, recruiters, highlights }: PlacementsSectionProps) {
+export function PlacementsSection({ stories, stats, recruiters, highlights, hidden = [] }: PlacementsSectionProps) {
   const norm = (v: string) => v.toLowerCase().replace(/[^a-z0-9]/g, "");
   const logoFor = (company: string) => {
     const c = norm(company);
@@ -87,9 +89,11 @@ export function PlacementsSection({ stories, stats, recruiters, highlights }: Pl
                 </Link>
               </Button>
             )}
-            <Button asChild variant="ghost" className="rounded-full border border-primary/25 hover:bg-primary/5">
-              <Link href={secondaryAction.href}>{secondaryAction.label}</Link>
-            </Button>
+            {!hidden.includes(secondaryAction.href) && (
+              <Button asChild variant="ghost" className="rounded-full border border-primary/25 hover:bg-primary/5">
+                <Link href={secondaryAction.href}>{secondaryAction.label}</Link>
+              </Button>
+            )}
           </div>
         </div>
 

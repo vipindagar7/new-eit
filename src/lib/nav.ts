@@ -5,6 +5,7 @@
  *  - "Menu Edits" can rename, hide or re-order any top-level item or any dropdown link (key = its address).
  * With nothing in the CMS the result is exactly the built-in navigation.
  */
+import { getEmptyPages } from "@/lib/empty-pages";
 import { departments as builtInDepartments } from "@/lib/data/departments/departments";
 import { headerCta as defaultCta, mainNav, menuNav, utilityNav } from "@/lib/data/site/navigation";
 import type { NavItem, NavLink, NavSection } from "@/types";
@@ -50,7 +51,8 @@ function editItems(items: NavItem[], overrides: Map<string, MenuOverride>): NavI
 }
 
 export async function getNavModel(): Promise<NavModel> {
-  const [settings, overrides, extra, departments, programs, centreRows] = await Promise.all([
+  const [empty, settings, overrides, extra, departments, programs, centreRows] = await Promise.all([
+    getEmptyPages(),
     getSiteSettings(),
     getMenuOverrides(),
     getPrimaryNavExtra(),
@@ -76,6 +78,8 @@ export async function getNavModel(): Promise<NavModel> {
         : item,
     );
     if (extra.length > 0) items = [...items, ...extra];
+    // Pages with no data yet are left out of the menus.
+    items = items.map((i) => (i.sections ? { ...i, sections: i.sections.map((sec) => ({ ...sec, links: sec.links.filter((l) => !empty.has(l.href)) })).filter((sec) => sec.links.length > 0) } : i));
     return editItems(items, overrides);
   };
 

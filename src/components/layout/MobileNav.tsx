@@ -155,7 +155,12 @@ export function MobileNav({ open, onOpenChange, items, cta, utility, logoAssets,
                             {item.label}
                           </a>
                         ) : (
-                          <Link href={item.href} onClick={close} className="block py-4 text-lg font-semibold">
+                          <Link
+                            href={item.href}
+                            onClick={close}
+                            className={item.highlight ? "my-3 flex items-center gap-2 rounded-2xl bg-eit-accent px-4 py-3 text-lg font-bold text-primary" : "block py-4 text-lg font-semibold"}
+                          >
+                            {item.highlight && <span aria-hidden>✦</span>}
                             {item.label}
                           </Link>
                         )}

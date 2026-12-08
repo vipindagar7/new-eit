@@ -93,7 +93,7 @@ export default async function Page(props: PageProps<"/placements/placed-students
                         {shown.map((s) => (
                           <li key={s.id} data-anim="card" className="flex gap-4 rounded-2xl border border-primary/10 bg-card p-5">
                             <div className="relative size-16 shrink-0 overflow-hidden rounded-full [container-type:inline-size]">
-                              <SmartImage image={s.photo ? { src: s.photo.src, alt: s.photo.alt, ready: true } : undefined} accent="#CFE7EC" label={initials(s.name)} sizes="64px" />
+                              <SmartImage image={s.photo ? { src: s.photo.src, alt: s.photo.alt, ready: s.photo.ready ?? true } : undefined} accent="#CFE7EC" label={initials(s.name)} sizes="64px" />
                             </div>
                             <div className="min-w-0">
                               <p className="text-base font-semibold text-primary">{s.name}</p>

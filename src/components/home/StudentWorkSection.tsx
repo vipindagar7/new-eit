@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, ArrowUpRight, Lightbulb } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { studentWorkSection } from "@/lib/data/home/studentWork";
 import { useCarousel } from "@/hooks/use-carousel";
@@ -19,7 +19,8 @@ import { SmartImage } from "./SmartImage";
  * screen; the strip slides one card at a time, by itself and through the arrows, pause button and dots.
  */
 export function StudentWorkSection({ projects }: { projects: ProjectView[] }) {
-  const { eyebrow, title, description, intervalMs, action } = studentWorkSection;
+  const { eyebrow, title, description, intervalMs, action } =
+    studentWorkSection;
   const total = projects.length;
   const reduceMotion = useMediaQuery("(prefers-reduced-motion: reduce)");
   const wide = useMediaQuery("(min-width: 1024px)");
@@ -27,21 +28,41 @@ export function StudentWorkSection({ projects }: { projects: ProjectView[] }) {
   const visible = Math.min(total, wide ? 3 : medium ? 2 : 1);
   const positions = Math.max(1, total - visible + 1);
 
-  const { rootRef, bind, ...carousel } = useCarousel<HTMLElement>({ count: positions, intervalMs });
+  const { rootRef, bind, ...carousel } = useCarousel<HTMLElement>({
+    count: positions,
+    intervalMs,
+  });
 
   if (total === 0) return null;
   const position = Math.min(carousel.index, positions - 1);
 
   return (
-    <section ref={rootRef} {...bind} aria-roledescription="carousel" aria-label="Student projects" data-scroll-section="student-work" className="overflow-x-clip bg-eit-surface py-20 lg:py-28">
+    <section
+      ref={rootRef}
+      {...bind}
+      aria-roledescription="carousel"
+      aria-label="Student projects"
+      data-scroll-section="student-work"
+      className="overflow-x-clip bg-eit-surface py-20 lg:py-28"
+    >
       <Container>
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading eyebrow={eyebrow} title={title} description={description} />
+          <SectionHeading
+            eyebrow={eyebrow}
+            title={title}
+            description={description}
+          />
           <div className="flex flex-wrap items-center gap-6">
             {action && (
-              <Link href={action.href} className="group inline-flex items-center gap-3 text-base font-semibold text-primary">
+              <Link
+                href={action.href}
+                className="group inline-flex items-center gap-3 text-base font-semibold text-primary"
+              >
                 {action.label}
-                <ArrowRight aria-hidden className="size-5 transition-transform group-hover:translate-x-1" />
+                <ArrowRight
+                  aria-hidden
+                  className="size-5 transition-transform group-hover:translate-x-1"
+                />
               </Link>
             )}
             <CarouselControls
@@ -69,7 +90,10 @@ export function StudentWorkSection({ projects }: { projects: ProjectView[] }) {
             style={{ width: `${(total * 100) / visible}%` }}
             initial={false}
             animate={{ x: `${-(position / total) * 100}%` }}
-            transition={{ duration: reduceMotion ? 0.01 : 0.8, ease: easing.out }}
+            transition={{
+              duration: reduceMotion ? 0.01 : 0.8,
+              ease: easing.out,
+            }}
           >
             {projects.map((project, index) => {
               const inView = index >= position && index < position + visible;
@@ -85,38 +109,88 @@ export function StudentWorkSection({ projects }: { projects: ProjectView[] }) {
                       imageClassName="transition-transform duration-700 group-hover:scale-105"
                     />
                     {project.year && (
-                      <span className="absolute top-4 left-4 rounded-full bg-card/90 px-3 py-1 text-xs font-bold text-primary">{project.year}</span>
+                      <span className="absolute top-4 left-4 rounded-full bg-card/90 px-3 py-1 text-xs font-bold text-primary">
+                        {project.year}
+                      </span>
                     )}
                   </span>
                   <span className="mt-5 flex items-start justify-between gap-4">
                     <span>
-                      <span className="block text-xl font-bold tracking-tight text-primary">{project.title}</span>
-                      {project.team.length > 0 && <span className="mt-1 block text-sm text-muted-foreground">{project.team.join(", ")}</span>}
+                      <span className="block text-xl font-bold tracking-tight text-primary">
+                        {project.title}
+                      </span>
+                      {project.team.length > 0 && (
+                        <span className="mt-1 block text-sm text-muted-foreground">
+                          {project.team.join(", ")}
+                        </span>
+                      )}
                     </span>
-                    {project.url && <ArrowUpRight aria-hidden className="mt-1 size-5 shrink-0 text-primary/50 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-primary" />}
+                    {project.url && (
+                      <ArrowUpRight
+                        aria-hidden
+                        className="mt-1 size-5 shrink-0 text-primary/50 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-primary"
+                      />
+                    )}
                   </span>
-                  {project.summary && <span className="mt-3 line-clamp-2 block text-sm leading-relaxed text-muted-foreground">{project.summary}</span>}
+                  {project.summary && (
+                    <span className="mt-3 line-clamp-2 block text-sm leading-relaxed text-muted-foreground">
+                      {project.summary}
+                    </span>
+                  )}
                 </>
               ) : (
-                // No photo yet: the whole card is a pastel tile with the project's name and summary, so there is no empty picture.
-                <span className="light-ctx relative flex aspect-[4/3] flex-col justify-between overflow-hidden rounded-[1.5rem] p-7 text-primary" style={{ backgroundColor: project.accent }}>
-                  <span aria-hidden className="pointer-events-none absolute -top-4 -right-2 text-[7rem] leading-none font-extrabold text-white/45">{label}</span>
-                  <Lightbulb aria-hidden className="relative size-9 opacity-80" />
-                  <span className="relative">
-                    <span className="block text-2xl leading-tight font-extrabold tracking-tight">{project.title}</span>
-                    {project.summary && <span className="mt-2 line-clamp-3 block text-sm leading-relaxed opacity-80">{project.summary}</span>}
-                    {project.year && <span className="mt-3 inline-block rounded-full bg-card/80 px-3 py-1 text-xs font-bold">{project.year}</span>}
+                // No photo: a plain text card (colour strip, title, team, summary) — no picture area.
+                <span className="flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-primary/10 bg-card transition-shadow group-hover:shadow-lg">
+                  <span
+                    aria-hidden
+                    className="block h-2 w-full"
+                    style={{ backgroundColor: project.accent }}
+                  />
+                  <span className="flex flex-1 flex-col p-7">
+                    <span className="flex items-start justify-between gap-4">
+                      <span className="block text-xl leading-tight font-bold tracking-tight text-primary">
+                        {project.title}
+                      </span>
+                      {project.url && (
+                        <ArrowUpRight
+                          aria-hidden
+                          className="mt-1 size-5 shrink-0 text-primary/50"
+                        />
+                      )}
+                    </span>
+                    {(project.team.length > 0 || project.year) && (
+                      <span className="mt-1 block text-sm text-muted-foreground">
+                        {[project.team.join(", "), project.year]
+                          .filter(Boolean)
+                          .join(" · ")}
+                      </span>
+                    )}
+                    {project.summary && (
+                      <span className="mt-4 line-clamp-5 block text-sm leading-relaxed text-muted-foreground">
+                        {project.summary}
+                      </span>
+                    )}
                   </span>
                 </span>
               );
               return (
-                <li key={project.id} data-anim="card" className="shrink-0 pr-6" style={{ width: `${100 / total}%` }} aria-hidden={!inView}>
+                <li
+                  key={project.id}
+                  data-anim="card"
+                  className="shrink-0 pr-6"
+                  style={{ width: `${100 / total}%` }}
+                  aria-hidden={!inView}
+                >
                   {project.url ? (
-                    <Link href={project.url} tabIndex={inView ? 0 : -1} className="group block">
+                    <Link
+                      href={project.url}
+                      tabIndex={inView ? 0 : -1}
+                      className="group block h-full"
+                    >
                       {card}
                     </Link>
                   ) : (
-                    <div className="group">{card}</div>
+                    <div className="group h-full">{card}</div>
                   )}
                 </li>
               );
@@ -136,7 +210,12 @@ export function StudentWorkSection({ projects }: { projects: ProjectView[] }) {
                     aria-current={index === position ? "true" : undefined}
                     className="grid size-6 place-items-center"
                   >
-                    <span className={cn("block size-2 rounded-full transition-all", index === position ? "w-6 bg-primary" : "bg-primary/25")} />
+                    <span
+                      className={cn(
+                        "block size-2 rounded-full transition-all",
+                        index === position ? "w-6 bg-primary" : "bg-primary/25",
+                      )}
+                    />
                   </button>
                 </li>
               ))}

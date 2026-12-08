@@ -5,6 +5,7 @@ import { PageSection } from "@/components/pages/PageSection";
 import { QuickLinksGrid, type QuickLink } from "@/components/pages/QuickLinksGrid";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { departments } from "@/lib/data/departments/departments";
+import { departmentSectionHasData } from "@/lib/data/departments/content";
 import { getSeoMetadata } from "@/lib/seo";
 
 const path = "/departments";
@@ -12,8 +13,9 @@ const path = "/departments";
 export const generateMetadata = () => getSeoMetadata(path);
 
 const departmentLinks: QuickLink[] = departments.map((department) => {
-  const sectionTitles = department.sections.slice(0, 3).map((section) => section.title);
-  const more = department.sections.length - sectionTitles.length;
+  const shown = department.sections.filter((s) => departmentSectionHasData(department.slug, s.slug));
+  const sectionTitles = shown.slice(0, 3).map((section) => section.title);
+  const more = shown.length - sectionTitles.length;
   return {
     href: `/departments/${department.slug}`,
     label: department.name,

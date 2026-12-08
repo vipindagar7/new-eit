@@ -1,3 +1,4 @@
+import { AdvantageBanner } from "@/components/advantage/AdvantageBanner";
 import Link from "next/link";
 import { footerColumns, getCopyright, legalLinks } from "@/lib/data/site/footer";
 import { siteConfig } from "@/lib/data/site/site";
@@ -5,6 +6,8 @@ import { getLogoAssets } from "@/lib/assets";
 import { getFooterNavExtra, getSocialLinks } from "@/lib/content";
 import { applyOverrides, getBadges, getContactInfo, getLegalPages, getMenuOverrides, getSiteSettings } from "@/lib/site-data";
 import { BrandMark } from "./BrandMark";
+import { CookieSettingsButton } from "./CookieBanner";
+import { getEmptyPages } from "@/lib/empty-pages";
 import { Container } from "./Container";
 import { Logo } from "./Logo";
 import { SocialLinks } from "./SocialLinks";
@@ -23,12 +26,13 @@ export async function SiteFooter() {
     getMenuOverrides(),
   ]);
   const hasContact = Boolean(contact.address || contact.phones.length || contact.emails.length);
+  const empty = await getEmptyPages();
   const footerBadges = badges.filter((b) => b.placement === "footer");
 
   // Columns and links as the editors left them (renamed, hidden, re-ordered), built-ins first.
   const columns = applyOverrides(footerColumns, "footer-column", overrides, (c) => c.title, (c, title) => ({ ...c, title })).map((c) => ({
     ...c,
-    links: applyOverrides(c.links, "footer-link", overrides, (l) => l.href, (l, label) => ({ ...l, label })),
+    links: applyOverrides(c.links, "footer-link", overrides, (l) => l.href, (l, label) => ({ ...l, label })).filter((l) => !empty.has(l.href)),
   }));
   const legalAll = [...legalLinks, ...legal.filter((p) => p.showInFooter && p.bodyHtml).map((p) => ({ href: `/legal/${p.slug}`, label: p.title }))];
   const legalShown = applyOverrides(legalAll, "legal-link", overrides, (l) => l.href, (l, label) => ({ ...l, label }));
@@ -86,6 +90,7 @@ export async function SiteFooter() {
           )}
 
           <SocialLinks links={social} variant="row" className="-ml-2" />
+          <AdvantageBanner variant="compact" />
         </div>
 
         <nav aria-label="Footer" className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 xl:grid-cols-5">
@@ -141,6 +146,9 @@ export async function SiteFooter() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <CookieSettingsButton className="underline-offset-4 hover:text-primary hover:underline" />
+              </li>
             </ul>
           </nav>
         </Container>

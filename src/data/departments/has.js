@@ -33,22 +33,27 @@ export const department = {
   "facultySession": "2026-27",
   "faculty": [
     {
-      "name": "Anupama Jain",
-      "designation": "Professor & HoD",
+      "name": "Dr. Anupama Jain",
+      "designation": "Head of Department",
       "qualification": "Ph.D"
     },
     {
-      "name": "Md. Faiyazur Rahman Faizi",
+      "name": "Arti Saxena",
+      "designation": "Professor",
+      "qualification": ""
+    },
+    {
+      "name": "Harish Srivastava",
       "designation": "Professor",
       "qualification": "Ph.D"
     },
     {
-      "name": "Kailash Narayan",
+      "name": "Dr. Kailash Narayan",
       "designation": "Professor",
       "qualification": "Ph.D"
     },
     {
-      "name": "Shital Prasad",
+      "name": "Dr. Md. Faiyazur Rahman Faizi",
       "designation": "Professor",
       "qualification": "Ph.D"
     },
@@ -58,17 +63,17 @@ export const department = {
       "qualification": "Ph.D"
     },
     {
-      "name": "Sunil Verma",
+      "name": "Dr. Shital Prasad",
       "designation": "Professor",
       "qualification": "Ph.D"
     },
     {
-      "name": "Vandana Agrawal",
+      "name": "Dr. Sunil Verma",
       "designation": "Professor",
       "qualification": "Ph.D"
     },
     {
-      "name": "Harish Srivastava",
+      "name": "Dr. Vandana Agrawal",
       "designation": "Professor",
       "qualification": "Ph.D"
     },
@@ -78,34 +83,69 @@ export const department = {
       "qualification": "Ph.D"
     },
     {
-      "name": "Arti Kadam",
+      "name": "Akshay",
+      "designation": "Assistant Professor",
+      "qualification": ""
+    },
+    {
+      "name": "Alka",
       "designation": "Assistant Professor",
       "qualification": "M.Sc"
     },
     {
-      "name": "Karishma Hanotiya",
+      "name": "Amita",
       "designation": "Assistant Professor",
       "qualification": "M.Sc"
     },
     {
-      "name": "Meenu",
+      "name": "Deepanshu",
+      "designation": "Assistant Professor cum Admission Counsellor",
+      "qualification": ""
+    },
+    {
+      "name": "Faizan Ul Haque",
       "designation": "Assistant Professor",
       "qualification": "M.Sc"
     },
     {
-      "name": "Moulima Das",
+      "name": "Khyati Verma",
+      "designation": "Assistant Professor",
+      "qualification": ""
+    },
+    {
+      "name": "Muskaan Kapur",
+      "designation": "Assistant Professor cum Brand Campaigning Leader",
+      "qualification": "M.A"
+    },
+    {
+      "name": "Nidhi Tyagi",
+      "designation": "Assistant Professor",
+      "qualification": ""
+    },
+    {
+      "name": "Pinki Devi",
+      "designation": "Assistant Professor",
+      "qualification": "M.Sc"
+    },
+    {
+      "name": "Pratibha",
+      "designation": "Assistant Professor",
+      "qualification": ""
+    },
+    {
+      "name": "Pushplata",
+      "designation": "Assistant Professor",
+      "qualification": "M.Sc"
+    },
+    {
+      "name": "Radha",
       "designation": "Assistant Professor",
       "qualification": "M.A"
     },
     {
-      "name": "Naveen Kumar",
+      "name": "Ravinder Singh",
       "designation": "Assistant Professor",
-      "qualification": "M.A"
-    },
-    {
-      "name": "Sagardeep Thakuria",
-      "designation": "Assistant Professor",
-      "qualification": "M.A"
+      "qualification": "M.Tech"
     },
     {
       "name": "Saif Abbas",
@@ -113,9 +153,9 @@ export const department = {
       "qualification": "M.Sc"
     },
     {
-      "name": "Alka",
+      "name": "Sakshi Gandhi",
       "designation": "Assistant Professor",
-      "qualification": "M.Sc"
+      "qualification": "Ph.D"
     },
     {
       "name": "Shiva Verma",
@@ -128,64 +168,9 @@ export const department = {
       "qualification": "M.Sc"
     },
     {
-      "name": "Vikas Kumar",
+      "name": "Vidhi Dawar",
       "designation": "Assistant Professor",
-      "qualification": "M.Sc"
-    },
-    {
-      "name": "Shaswita",
-      "designation": "Assistant Professor",
-      "qualification": "M.Sc"
-    },
-    {
-      "name": "Muskaan Kapur",
-      "designation": "Assistant Professor",
-      "qualification": "M.A"
-    },
-    {
-      "name": "Bharti Yadav",
-      "designation": "Assistant Professor",
-      "qualification": "Ph.D"
-    },
-    {
-      "name": "Radha",
-      "designation": "Assistant Professor",
-      "qualification": "M.A"
-    },
-    {
-      "name": "Pushplata",
-      "designation": "Assistant Professor",
-      "qualification": "M.Sc"
-    },
-    {
-      "name": "Amita",
-      "designation": "Assistant Professor",
-      "qualification": "M.Sc"
-    },
-    {
-      "name": "Harsh Saxena",
-      "designation": "Assistant Professor",
-      "qualification": "M.Sc"
-    },
-    {
-      "name": "Faizan Ul Haque",
-      "designation": "Assistant Professor",
-      "qualification": "M.Sc"
-    },
-    {
-      "name": "Pinki Devi",
-      "designation": "Assistant Professor",
-      "qualification": "M.Sc"
-    },
-    {
-      "name": "Sakshi Gandhi",
-      "designation": "Assistant Professor",
-      "qualification": "Ph.D"
-    },
-    {
-      "name": "Brijesh Sahani",
-      "designation": "Assistant Professor",
-      "qualification": "M.Sc, M.Tech"
+      "qualification": ""
     }
   ],
   "dqac": {

@@ -12,7 +12,6 @@ import { cn } from "@/lib/utils";
 import type { EventView, NoticeView } from "@/types/sections";
 import { CarouselControls, SlideProgress } from "./CarouselControls";
 import { SectionHeading } from "./SectionHeading";
-import { SmartImage } from "./SmartImage";
 
 const VISIBLE_NOTICES = 4;
 
@@ -51,23 +50,11 @@ export function EventsSection({ events, notices }: { events: EventView[]; notice
               data-anim="panel-left"
               className="relative overflow-hidden rounded-[2rem] bg-eit-surface p-7 sm:p-10"
             >
-              <div aria-hidden className="absolute inset-y-0 right-0 hidden w-[45%] sm:block">
-                <AnimatePresence initial={false}>
-                  <motion.div
-                    key={current.id}
-                    className="absolute inset-0 [container-type:inline-size]"
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    exit={{ opacity: 0 }}
-                    transition={{ duration: reduceMotion ? 0.01 : 0.8 }}
-                  >
-                    <SmartImage image={current.image} accent={current.accent} label={current.day} sizes="(min-width: 1024px) 25vw, 40vw" />
-                  </motion.div>
-                </AnimatePresence>
-                <div className="absolute inset-0 bg-gradient-to-r from-eit-surface via-eit-surface/60 to-transparent" />
-              </div>
+              {/* No event photo on the card: a faint Echelon ball sits behind the text instead. */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/images/logo/echelon-ball.png" alt="" aria-hidden className="pointer-events-none absolute -right-16 -bottom-16 w-72 opacity-[0.08] sm:w-96" />
 
-              <div className="relative flex min-h-[21rem] flex-col justify-between gap-8 sm:max-w-[58%]" aria-live={eventState.running ? "off" : "polite"}>
+              <div className="relative flex min-h-[21rem] flex-col justify-between gap-8" aria-live={eventState.running ? "off" : "polite"}>
                 {/* mode="wait" previously held the OUTGOING event on screen for its full ~450ms exit
                     animation before mounting the next one, while the date-tab buttons below (driven
                     straight off eventState.index, with no such delay) already showed the new date as

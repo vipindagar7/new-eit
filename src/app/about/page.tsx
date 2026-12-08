@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ArrowRight } from "lucide-react";
+import { AdvantageBanner } from "@/components/advantage/AdvantageBanner";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { SectionHeading } from "@/components/home/SectionHeading";
 import { SmartImage, initials } from "@/components/home/SmartImage";
@@ -119,6 +120,7 @@ export default async function Page() {
 
                     <Block id="why-eit" eyebrow="Why EIT" title={["Why", "Echelon?"]} more={{ href: "/about/why-eit", label: `All ${allWhyEitPoints.length} reasons` }}>
                       <WhyEitCards points={allWhyEitPoints} initialVisible={6} columns={2} />
+                      <AdvantageBanner className="mt-10" />
                     </Block>
 
                     <Block id="board-of-governors" eyebrow="Governance" title={["Board of", "Governors"]} more={{ href: "/about/board-of-governors", label: "Board of Governors page" }}>

@@ -1,0 +1,125 @@
+MISSING IMAGES — put each file at the path shown, under public/ (exact name + extension).
+WebP is used everywhere except HoD photos and club logos (.png). Send me any of these and I will convert to WebP and place them.
+
+
+## board-of-governors  (14)
+public/images/board-of-governors/arvind-kumar-pandey.webp
+public/images/board-of-governors/debashish-majumdar.webp
+public/images/board-of-governors/keya-dharamvir.webp
+public/images/board-of-governors/kiran-dm.webp
+public/images/board-of-governors/komal-bhatia.webp
+public/images/board-of-governors/manan-sharma.webp
+public/images/board-of-governors/n-guruprasad.webp
+public/images/board-of-governors/naresh-gupta.webp
+public/images/board-of-governors/prabhat-agarwal.webp
+public/images/board-of-governors/rajesh-garg.webp
+public/images/board-of-governors/s-s-tyagi.webp
+public/images/board-of-governors/sima-kumari.webp
+public/images/board-of-governors/suresh-gupta.webp
+public/images/board-of-governors/vikesh-kumar.webp
+
+## centres  (16)
+public/images/centres/ai-business-analytics.webp
+public/images/centres/apple.webp
+public/images/centres/aws.webp
+public/images/centres/corporate-board-room.webp
+public/images/centres/corporate-evolve.webp
+public/images/centres/digital-marketing-studio.webp
+public/images/centres/fintech-banking.webp
+public/images/centres/global-investment.webp
+public/images/centres/google.webp
+public/images/centres/kpmg.webp
+public/images/centres/meta.webp
+public/images/centres/nvidia.webp
+public/images/centres/oracle.webp
+public/images/centres/startup-hub.webp
+public/images/centres/tesla.webp
+public/images/centres/texas-instruments.webp
+
+## clubs/heads  (6)
+public/images/clubs/heads/akshay-sangwan.webp
+public/images/clubs/heads/faculty-coordinator.webp
+public/images/clubs/heads/poonam-rani.webp
+public/images/clubs/heads/sankeeta-jha.webp
+public/images/clubs/heads/saransh-prakash.webp
+public/images/clubs/heads/shefali-madan.webp
+
+## clubs/logos  (7)
+public/images/clubs/logos/kshitij-cultural-society.png
+public/images/clubs/logos/literary-society.png
+public/images/clubs/logos/nss.png
+public/images/clubs/logos/samvedna-society.png
+public/images/clubs/logos/technovation-club.png
+public/images/clubs/logos/the-computer-club.png
+public/images/clubs/logos/yuva-kreeda-society.png
+
+## hod  (7)
+HoD photos (.png). civil.png and me.png are the same person (Dr. jitender yadav). dms.png is Prof. Sima Kumari.
+public/images/hod/civil.png
+public/images/hod/cse.png
+public/images/hod/dca.png
+public/images/hod/dms.png
+public/images/hod/ece.png
+public/images/hod/has.png
+public/images/hod/me.png
+
+## placements/highest-performers  (12)
+public/images/placements/highest-performers/ajay-kumar.webp
+public/images/placements/highest-performers/anoop-kumar.webp
+public/images/placements/highest-performers/anshul-arora.webp
+public/images/placements/highest-performers/ashish-kumar-dhiman.webp
+public/images/placements/highest-performers/ashish-kundu.webp
+public/images/placements/highest-performers/manali-khanna.webp
+public/images/placements/highest-performers/mohd-sameer-ansari.webp
+public/images/placements/highest-performers/raghuvinder-singh.webp
+public/images/placements/highest-performers/rama-shankar.webp
+public/images/placements/highest-performers/sahil-vohra.webp
+public/images/placements/highest-performers/sumit-jhamb.webp
+public/images/placements/highest-performers/vikas-satish-varshney.webp
+
+## placements/placed-students  (15)
+Placed students — file name = Sr No in PLACED_STUDENTS_DATA.xlsx (.webp, .jpg or .png all work).
+public/images/placements/placed-students/1.webp
+public/images/placements/placed-students/10.webp
+public/images/placements/placed-students/11.webp
+public/images/placements/placed-students/12.webp
+public/images/placements/placed-students/13.webp
+public/images/placements/placed-students/14.webp
+public/images/placements/placed-students/15.webp
+public/images/placements/placed-students/2.webp
+public/images/placements/placed-students/3.webp
+public/images/placements/placed-students/4.webp
+public/images/placements/placed-students/5.webp
+public/images/placements/placed-students/6.webp
+public/images/placements/placed-students/7.webp
+public/images/placements/placed-students/8.webp
+public/images/placements/placed-students/9.webp
+
+## placements  (1)
+public/images/placements/samar-mahapatra.webp
+
+## placements/students-speak  (6)
+public/images/placements/students-speak/aiyush-aggarwal.webp
+public/images/placements/students-speak/ajay-kumar.webp
+public/images/placements/students-speak/ankit-narwat.webp
+public/images/placements/students-speak/ansh.webp
+public/images/placements/students-speak/lakhan-pal-sazwan.webp
+public/images/placements/students-speak/mohan-sharma.webp
+
+## testimonials  (16)
+public/images/testimonials/aiyush-aggarwal.webp
+public/images/testimonials/ajay-kumar.webp
+public/images/testimonials/anjali-thakur.webp
+public/images/testimonials/ankit-narwat.webp
+public/images/testimonials/ankit-vashistha.webp
+public/images/testimonials/gaurav-saini.webp
+public/images/testimonials/hemant-arora.webp
+public/images/testimonials/komal-sharma.webp
+public/images/testimonials/lakhan-pal-sazwan.webp
+public/images/testimonials/mohan-sharma.webp
+public/images/testimonials/narendra-kundu.webp
+public/images/testimonials/parvin-kumar.webp
+public/images/testimonials/rohit-redhu.webp
+public/images/testimonials/shubham-tripathi.webp
+public/images/testimonials/vaibhav-sharma.webp
+public/images/testimonials/vansh-bhatt.webp

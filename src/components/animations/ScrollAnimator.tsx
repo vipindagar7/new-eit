@@ -153,6 +153,8 @@ const MOTE_COLORS = [
  * ancestor), the same constraint the seam motes and the original depth effect both followed — see
  * PageCurlTransition's docblock for why that boundary matters.
  */
+// The leaving section scales from its bottom edge and the arriving one from its top edge, so the seam between them
+// never moves. Scaling from the centre pushed a tall section (e.g. /training) 100px+ past its own end, under the footer.
 function applyBoundaryZoom(gsap: typeof import("gsap").gsap, current: HTMLElement, next: HTMLElement, index: number, strength = 1) {
   const currentZoomsIn = index % 2 === 0;
   const amt = (d: number) => 1 + d * strength;
@@ -161,7 +163,7 @@ function applyBoundaryZoom(gsap: typeof import("gsap").gsap, current: HTMLElemen
   if (currentLayers.length > 0) {
     gsap.fromTo(
       currentLayers,
-      { scale: 1, opacity: 1, transformOrigin: "50% 50%" },
+      { scale: 1, opacity: 1, transformOrigin: "50% 100%" },
       {
         scale: currentZoomsIn ? amt(0.07) : amt(-0.07),
         opacity: 0.88,
@@ -176,7 +178,7 @@ function applyBoundaryZoom(gsap: typeof import("gsap").gsap, current: HTMLElemen
   if (nextLayers.length > 0) {
     gsap.fromTo(
       nextLayers,
-      { scale: currentZoomsIn ? amt(0.09) : amt(-0.09), transformOrigin: "50% 50%" },
+      { scale: currentZoomsIn ? amt(0.09) : amt(-0.09), transformOrigin: "50% 0%" },
       {
         scale: 1,
         ease: "none",

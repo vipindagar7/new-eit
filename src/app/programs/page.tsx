@@ -7,6 +7,7 @@ import { PageHero } from "@/components/pages/PageHero";
 import { PageSections } from "@/components/pages/PageSections";
 import { PageContentSection } from "@/components/pages/PageContentBlocks";
 import { PageSection } from "@/components/pages/PageSection";
+import { UpcomingProgrammes } from "@/components/pages/UpcomingProgrammes";
 import { programsSection } from "@/lib/data/home/programs";
 import { programLevelLabel } from "@/lib/data/programs/programs";
 import { getPrograms } from "@/lib/assets";
@@ -61,6 +62,14 @@ export default async function Page() {
                     );
                   })}
                 </ul>
+              </PageSection>
+            ),
+          },
+          {
+            slug: "upcoming",
+            node: (
+              <PageSection name="default" bg="surface" eyebrow="Coming soon" title={["Upcoming", "programmes"]}>
+                <UpcomingProgrammes />
               </PageSection>
             ),
           },

@@ -2,6 +2,7 @@ import { FileText, Download } from "lucide-react";
 import type { SiteDocument } from "@/types";
 import { PdfViewer } from "@/components/ui/PdfViewer";
 import { cn } from "@/lib/utils";
+import { reportMissing } from "@/lib/missing-data";
 
 interface DocumentListProps {
   documents: SiteDocument[];
@@ -15,7 +16,10 @@ interface DocumentListProps {
  * have not been uploaded to /public/documents yet (`available: false`), so an entry without its
  * file yet shows as a plain row rather than a dead download link.
  */
-export function DocumentList({ documents, className }: DocumentListProps) {
+export function DocumentList({ documents: all, className }: DocumentListProps) {
+  // A document whose PDF has not been uploaded yet is not listed; it is logged as missing instead.
+  for (const d of all) if (!d.available) reportMissing("Documents", `${d.title} (PDF)`);
+  const documents = all.filter((d) => d.available);
   if (documents.length === 0) return null;
   return (
     <ul className={cn("divide-y divide-primary/10 border-y border-primary/10", className)}>
@@ -27,8 +31,7 @@ export function DocumentList({ documents, className }: DocumentListProps) {
             </span>
             <span className="text-base font-semibold text-primary">{document.title}</span>
           </span>
-          {document.available ? (
-            <span className="flex shrink-0 items-center gap-5">
+          <span className="flex shrink-0 items-center gap-5">
               <PdfViewer file={document.file} title={document.title} />
               <a
                 href={document.file}
@@ -40,9 +43,6 @@ export function DocumentList({ documents, className }: DocumentListProps) {
                 <Download aria-hidden className="size-4 transition-transform group-hover:translate-y-0.5" />
               </a>
             </span>
-          ) : (
-            <span className="shrink-0 text-xs font-medium text-muted-foreground">PDF coming soon</span>
-          )}
         </li>
       ))}
     </ul>

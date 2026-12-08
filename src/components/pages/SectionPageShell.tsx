@@ -3,6 +3,7 @@ import type { RouteGroup } from "@/types";
 import { getRoutesInGroup } from "@/lib/data/site/routes";
 import { getAllPageSettings, getSidebarItems } from "@/lib/page-config";
 import { SectionShellFrame } from "./SectionShellFrame";
+import { getEmptyPages } from "@/lib/empty-pages";
 
 interface SectionPageShellProps {
   group: RouteGroup;
@@ -23,7 +24,7 @@ interface SectionPageShellProps {
  */
 export async function SectionPageShell({ group, label, children }: SectionPageShellProps) {
   const root = getRoutesInGroup(group)[0]?.path ?? "/";
-  const [items, settings] = await Promise.all([getSidebarItems(root), getAllPageSettings()]);
+  const [items, settings, empty] = await Promise.all([getSidebarItems(root), getAllPageSettings(), getEmptyPages()]);
 
   const hiddenPaths: string[] = [];
   const titles: Record<string, string> = {};
@@ -33,7 +34,7 @@ export async function SectionPageShell({ group, label, children }: SectionPageSh
   }
 
   return (
-    <SectionShellFrame group={group} label={label} items={items ?? undefined} titles={titles} hiddenPaths={hiddenPaths}>
+    <SectionShellFrame group={group} label={label} items={items ?? undefined} titles={titles} hiddenPaths={hiddenPaths} exclude={[...empty]}>
       {children}
     </SectionShellFrame>
   );

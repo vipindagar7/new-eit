@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { getEmptyPages } from "@/lib/empty-pages";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
 import { EnquiryForm } from "@/components/forms/EnquiryForm";
 import { PageContentBlocks } from "@/components/pages/PageContentBlocks";
@@ -7,6 +8,7 @@ import { programs } from "@/lib/data/programs/programs";
 import { getCmsOnlyPrograms } from "@/lib/content";
 import { PageHero } from "@/components/pages/PageHero";
 import { PageSection } from "@/components/pages/PageSection";
+import { UpcomingProgrammes } from "@/components/pages/UpcomingProgrammes";
 import { SectionPageShell } from "@/components/pages/SectionPageShell";
 import { QuickLinksGrid, type QuickLink } from "@/components/pages/QuickLinksGrid";
 import { admissionsCta } from "@/lib/data/home/admissions";
@@ -20,10 +22,11 @@ const path = "/admissions";
 export const generateMetadata = () => getSeoMetadata(path);
 
 export default async function Page() {
+  const empty = await getEmptyPages();
   const status = await getAdmissionsStatus();
   const sessionKey = (status.live ?? status.next ?? status.past[0])?.key;
   const programNames = [...programs.map((p) => p.fullName), ...(await getCmsOnlyPrograms()).map((p) => p.fullName)];
-  const links: QuickLink[] = getRoutesInGroup("admissions", [path]).map((route) => ({ href: route.path, label: route.title }));
+  const links: QuickLink[] = getRoutesInGroup("admissions", [path]).filter((route) => !empty.has(route.path)).map((route) => ({ href: route.path, label: route.title }));
 
   return (
     <>
@@ -52,6 +55,14 @@ export default async function Page() {
                     <PageContentBlocks path={path} sessionKey={sessionKey} />
                   </div>
                 </SectionPageShell>
+              </PageSection>
+            ),
+          },
+          {
+            slug: "upcoming",
+            node: (
+              <PageSection name="default" bg="surface" eyebrow="Coming soon" title={["Upcoming", "programmes"]}>
+                <UpcomingProgrammes />
               </PageSection>
             ),
           },

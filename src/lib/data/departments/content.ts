@@ -2,7 +2,7 @@
 // Files: src/data/content/departments/<dept>.js (one per department, same fields — see _fields.js)
 //
 // What every department sub-page shows, keyed by department slug, then by the kind of section.
-import { content as contentSource } from "./files";
+import { content as contentSource, messages as departmentMessages } from "./files";
 
 
 export interface Issue {
@@ -42,3 +42,34 @@ export interface DepartmentContent {
 }
 
 export const departmentContent = contentSource as unknown as Record<string, DepartmentContent>;
+
+/**
+ * Whether a department sub-page has anything to show. Sub-pages without data are left out of the sidebar, the
+ * department page and the sitemap (and logged as missing). Sub-pages this list does not know (added in the CMS)
+ * always count as having data.
+ */
+const SECTION_FIELDS: Record<string, (keyof DepartmentContent)[]> = {
+  vision: ["vision"],
+  peo: ["peo", "pos", "psos"],
+  pos: ["peo", "pos", "psos"],
+  faculty: ["faculty"],
+  dqac: ["dqac"],
+  labs: ["labs"],
+  magazines: ["magazines"],
+  newsletter: ["newsletter"],
+  "teaching-learning-process": ["teachingLearning"],
+  "innovation-in-teaching-learning": ["innovation"],
+};
+
+const filled = (v: unknown) => v != null && !(Array.isArray(v) && v.length === 0);
+
+export function departmentSectionHasData(departmentSlug: string, sectionSlug: string): boolean {
+  if (sectionSlug === "hod-message") {
+    const m = departmentMessages.find((x) => x.departmentSlug === departmentSlug);
+    return Boolean(m && m.message.length > 0);
+  }
+  const fields = SECTION_FIELDS[sectionSlug];
+  const c = departmentContent[departmentSlug];
+  if (!fields || !c) return true;
+  return fields.some((f) => filled(c[f]));
+}

@@ -55,6 +55,8 @@ export interface NavLink {
   label: string;
   href: string;
   external?: boolean;
+  /** Draws the item as a highlighted pill in the desktop bar (used for "EIT Advantage"). */
+  highlight?: boolean;
 }
 
 export interface NavSection {
@@ -72,6 +74,8 @@ export interface NavItem {
   /** True for a CMS-authored external link (src/lib/content.ts's getPrimaryNavExtra) — opens as a
    *  plain anchor instead of a Next.js Link. Never set on the hand-built nav. */
   external?: boolean;
+  /** Draws the item as a highlighted pill (used for "EIT Advantage"). */
+  highlight?: boolean;
 }
 
 /* ---------- Documents (PDFs) ---------- */

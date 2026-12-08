@@ -3,7 +3,7 @@
  * scripts/public-manifest.mjs before every dev start and build), never from the disk — on Vercel, server-rendered
  * pages run without /public on disk, so a disk check would wrongly report every photo and the logo as missing.
  */
-import files from "@/lib/generated/public-files.json";
+import files from "./generated/public-files.json";
 
 const PUBLIC_FILES = new Set<string>(files as string[]);
 

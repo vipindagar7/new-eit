@@ -50,13 +50,18 @@ export const department = {
   "facultySession": "2026-27",
   "faculty": [
     {
+      "name": "Prof. (Dr.) Pramod Singh",
+      "designation": "Head of Department",
+      "qualification": "Ph.D"
+    },
+    {
       "name": "Arvind Kumar Pandey",
       "designation": "Professor & Director",
       "qualification": "Ph.D"
     },
     {
-      "name": "Pramod Singh",
-      "designation": "Professor & HoD",
+      "name": "Dr. Mukesh Kumar Saini",
+      "designation": "Professor",
       "qualification": "Ph.D"
     },
     {
@@ -70,9 +75,9 @@ export const department = {
       "qualification": "Ph.D"
     },
     {
-      "name": "Mukesh Kumar Saini",
-      "designation": "Professor",
-      "qualification": "Ph.D"
+      "name": "Bikrant Kumar",
+      "designation": "Assistant Professor",
+      "qualification": "M.Tech"
     },
     {
       "name": "Isha Gautam",
@@ -83,6 +88,11 @@ export const department = {
       "name": "Jitendra Ahirwar",
       "designation": "Assistant Professor",
       "qualification": "M.Tech"
+    },
+    {
+      "name": "Kalpana Sarangi",
+      "designation": "Assistant Professor",
+      "qualification": ""
     },
     {
       "name": "Kundan Agrawal",
@@ -105,11 +115,6 @@ export const department = {
       "qualification": "M.Tech"
     },
     {
-      "name": "Pankaj Kumar Singh",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
       "name": "Pooja Sharma",
       "designation": "Assistant Professor",
       "qualification": "M.Tech"
@@ -125,17 +130,7 @@ export const department = {
       "qualification": "M.Tech"
     },
     {
-      "name": "Bikrant Kumar",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
       "name": "Vikalendu",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Vishakha Yadav",
       "designation": "Assistant Professor",
       "qualification": "M.Tech"
     }

@@ -52,7 +52,7 @@ export const committees = [
         "role": "Member"
       },
       {
-        "name": "Ms. Shalu Hassija",
+        "name": "Ms. Shallu Hassija",
         "designation": "Assistant Professor & Head-DCA",
         "role": "Member"
       },
@@ -166,7 +166,7 @@ export const committees = [
     "description": "Ensures a safe campus and addresses complaints under the applicable law.",
     "members": [
       {
-        "name": "Prof. Vandana Agarwal",
+        "name": "Prof. Vandana Agrawal",
         "designation": "Professor",
         "role": "Chairperson"
       },
@@ -228,7 +228,7 @@ export const committees = [
         "role": "Member"
       },
       {
-        "name": "Mr. Jitender Ahirwar",
+        "name": "Mr. Jitendra Ahirwar",
         "designation": "Assistant Professor",
         "role": "Member"
       },
@@ -276,7 +276,7 @@ export const committees = [
         "role": "Member"
       },
       {
-        "name": "Dr. Vandana Agarwal",
+        "name": "Dr. Vandana Agrawal",
         "designation": "Professor",
         "role": "Member"
       },

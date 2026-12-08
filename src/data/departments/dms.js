@@ -3,13 +3,13 @@
 export const department = {
   "slug": "dms",
   "hod": {
-    "name": "Dr. Irfanullah Khan",
+    "name": "Prof. Sima Kumari",
     "designation": "Professor & Head, Department of Management Studies",
     "phone": "+91-9999753763",
     "email": null,
     "photo": {
       "src": "/images/hod/dms.png",
-      "alt": "Dr. Irfanullah Khan"
+      "alt": "Prof. Sima Kumari"
     },
     "message": null
   },
@@ -32,15 +32,15 @@ export const department = {
   "facultySession": "2026-27",
   "faculty": [
     {
-      "name": "Abhinav Kumar Srivastava",
+      "name": "Sima Kumari",
+      "designation": "Head of Department"
+    },
+    {
+      "name": "Dr. Irfanullah Khan",
       "designation": "Professor"
     },
     {
-      "name": "Irfanullah Khan",
-      "designation": "Professor & HoD"
-    },
-    {
-      "name": "Sima Kumari",
+      "name": "Vishal Soni",
       "designation": "Professor"
     },
     {
@@ -52,7 +52,15 @@ export const department = {
       "designation": "Associate Professor"
     },
     {
+      "name": "Gautam Kumar",
+      "designation": "Associate Professor"
+    },
+    {
       "name": "Jaswant Kumar Kaushik",
+      "designation": "Associate Professor"
+    },
+    {
+      "name": "Jitendra Kumar Singh",
       "designation": "Associate Professor"
     },
     {
@@ -80,11 +88,15 @@ export const department = {
       "designation": "Assistant Professor"
     },
     {
-      "name": "Ajeet Yadav",
+      "name": "Bhumika Maan",
       "designation": "Assistant Professor"
     },
     {
-      "name": "Bhumika Maan",
+      "name": "Kajal Kaushik",
+      "designation": "Assistant Professor cum Admission Counsellor"
+    },
+    {
+      "name": "Kamran Ahmad Haidri",
       "designation": "Assistant Professor"
     },
     {
@@ -124,6 +136,10 @@ export const department = {
       "designation": "Assistant Professor"
     },
     {
+      "name": "Sandhya Singh",
+      "designation": "Assistant Professor"
+    },
+    {
       "name": "Saroj",
       "designation": "Assistant Professor"
     },
@@ -142,14 +158,6 @@ export const department = {
     {
       "name": "Vinita Singh",
       "designation": "Assistant Professor"
-    },
-    {
-      "name": "Kajal Kaushik",
-      "designation": "Assistant Professor cum Admission Counsellor"
-    },
-    {
-      "name": "Bhavana Mehra",
-      "designation": "Psychologist / Admission Counsellor"
     }
   ],
   "dqac": {

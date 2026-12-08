@@ -3,13 +3,13 @@
 export const department = {
   "slug": "mechanical-engineering",
   "hod": {
-    "name": "Dr. Sindhu Kumar",
+    "name": "Dr. Jitendra Yadav",
     "designation": "Professor & Head, Mechanical Engineering",
     "phone": "+91-9999753763",
     "email": null,
     "photo": {
       "src": "/images/hod/me.png",
-      "alt": "Dr. Sindhu Kumar"
+      "alt": "Dr. Jitendra Yadav"
     },
     "message": [
       "Our mission is to enhance knowledge, foster critical thinking, and champion the implementation of Project-Based Learning (PBL) to prepare students for the dynamic needs of society. We strive to make our students not only skilled and competent but also equipped to contribute meaningfully to the ever-evolving world.",
@@ -53,19 +53,9 @@ export const department = {
       "qualification": "Ph.D"
     },
     {
-      "name": "Sindhu Kumar",
-      "designation": "Professor & HoD",
-      "qualification": "Ph.D"
-    },
-    {
-      "name": "Dhirendra Pratap Singh",
-      "designation": "Associate Professor",
-      "qualification": "Ph.D"
-    },
-    {
-      "name": "Jaivir Singh",
-      "designation": "Associate Professor",
-      "qualification": "Ph.D"
+      "name": "Mandeep Singh",
+      "designation": "Professor",
+      "qualification": ""
     },
     {
       "name": "Amarendra Uttam",
@@ -76,6 +66,11 @@ export const department = {
       "name": "Anshuman Agarwal",
       "designation": "Assistant Professor",
       "qualification": "M.Tech"
+    },
+    {
+      "name": "Jyanshu Ashok",
+      "designation": "Assistant Professor",
+      "qualification": ""
     },
     {
       "name": "Manish Kumar",
@@ -104,16 +99,6 @@ export const department = {
     },
     {
       "name": "Ravinder Singh",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Rone",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Sachin",
       "designation": "Assistant Professor",
       "qualification": "M.Tech"
     },

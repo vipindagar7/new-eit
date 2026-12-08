@@ -101,6 +101,8 @@ export interface ClubView {
   sinceLabel?: string;
   /** Short line, e.g. "Serve with Heart" (shown on the home page instead of the summary). */
   tagline?: string;
+  /** Faculty coordinator's name (shown on the home clubs panel). */
+  coordinator?: string;
   accent: string;
 }
 

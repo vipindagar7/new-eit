@@ -106,7 +106,7 @@ export const cells = [
         "role": "Member"
       },
       {
-        "name": "Ms. Shalu Hasija",
+        "name": "Ms. Shallu Hassija",
         "role": "Member"
       },
       {
@@ -114,7 +114,7 @@ export const cells = [
         "role": "Member"
       },
       {
-        "name": "Dr. Manisha Vashishth",
+        "name": "Dr. Manisha Vashisht",
         "role": "Member"
       }
     ]

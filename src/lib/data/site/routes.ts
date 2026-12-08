@@ -7,6 +7,7 @@
  * Static routes are listed by hand. Department pages and per-department journal
  * paper pages are generated from data/departments/departments.ts.
  */
+import { departmentSectionHasData } from "../departments/content";
 import type { RouteEntry, RouteGroup } from "@/types";
 import { departments, journalPaperDepartments } from "@/lib/data/departments/departments";
 import { clubs } from "@/lib/data/clubs/clubs";
@@ -29,6 +30,9 @@ const staticRoutes: RouteEntry[] = [
   r("/about/internal-committee-women-cell", "Internal Committee and Women Cell", "about"),
   r("/about/sc-st-cell", "SC/ST Cell", "about"),
   r("/about/why-eit", "Why EIT", "about"),
+  r("/eit-advantage", "The EIT Advantage", "about"),
+  r("/privacy-policy", "Privacy Policy", "utility"),
+  r("/terms-and-conditions", "Terms & Conditions", "utility"),
 
   // Academics
   r("/academics", "Academics", "academics"),
@@ -101,9 +105,11 @@ const staticRoutes: RouteEntry[] = [
   r("/campus-life", "Campus Life", "campus"),
   r("/campus-life/library", "Library", "campus"),
   r("/campus-life/anti-ragging", "Anti-Ragging", "campus"),
+  r("/campus-life/transport", "Transport & Bus Routes", "campus"),
   r("/events", "Events", "campus"),
   r("/events/upcoming", "Upcoming Events", "campus"),
   r("/events/archive", "Past Events", "campus"),
+  r("/events/fdp", "Faculty Development Programmes", "campus"),
   r("/events/notices", "Notices and Circulars", "campus"),
   r("/gallery", "Gallery", "campus"),
   r("/clubs", "Student Clubs", "campus"),
@@ -124,7 +130,7 @@ const staticRoutes: RouteEntry[] = [
 
 const departmentRoutes: RouteEntry[] = departments.flatMap((d) => [
   r(`/departments/${d.slug}`, d.name, "departments"),
-  ...d.sections.map((s) => r(`/departments/${d.slug}/${s.slug}`, `${d.shortName}: ${s.title}`, "departments")),
+  ...d.sections.filter((s) => departmentSectionHasData(d.slug, s.slug)).map((s) => r(`/departments/${d.slug}/${s.slug}`, `${d.shortName}: ${s.title}`, "departments")),
 ]);
 
 const journalPaperRoutes: RouteEntry[] = journalPaperDepartments.map((d) =>

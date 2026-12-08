@@ -6,6 +6,8 @@
 import { departments as builtIn } from "@/lib/data/departments/departments";
 import type { Department, DepartmentSection } from "@/lib/data/departments/departments";
 import { cmsFetch } from "./cms";
+import { departmentSectionHasData } from "@/lib/data/departments/content";
+import { reportMissing } from "@/lib/missing-data";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type CmsRow = Record<string, any>;
@@ -15,7 +17,15 @@ const SLUG = /^[a-z0-9][a-z0-9-]*$/;
 export async function getAllDepartments(): Promise<Department[]> {
   const [refs, extra] = await Promise.all([cmsFetch<CmsRow>("departments-ref"), cmsFetch<CmsRow>("dept-sections")]);
 
-  const all: Department[] = builtIn.map((d) => ({ ...d, sections: [...d.sections] }));
+  // Built-in sub-pages with no data are left out (and logged) — see departmentSectionHasData.
+  const all: Department[] = builtIn.map((d) => ({
+    ...d,
+    sections: d.sections.filter((s) => {
+      const ok = departmentSectionHasData(d.slug, s.slug);
+      if (!ok) reportMissing(d.shortName, s.title);
+      return ok;
+    }),
+  }));
   const known = new Set(all.map((d) => d.slug));
   for (const r of refs) {
     const slug = String(r.slug ?? "");

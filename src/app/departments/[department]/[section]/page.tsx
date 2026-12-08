@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { PageHero } from "@/components/pages/PageHero";
 import { PageSection } from "@/components/pages/PageSection";
 import { DepartmentPageShell } from "@/components/pages/DepartmentPageShell";
 import { DepartmentMessageCard } from "@/components/pages/DepartmentMessageCard";
 import { ScrollAnimator } from "@/components/animations/ScrollAnimator";
-import { departments } from "@/lib/data/departments/departments";
+import { departments, departments as builtInDepartments } from "@/lib/data/departments/departments";
+import { departmentSectionHasData } from "@/lib/data/departments/content";
+import { reportMissing } from "@/lib/missing-data";
 import { hasRoute } from "@/lib/data/site/routes";
 import { getDepartmentMessage } from "@/lib/content";
 import { getDepartmentBySlug } from "@/lib/departments";
@@ -22,7 +24,7 @@ export const dynamicParams = true;
 
 export function generateStaticParams() {
   return departments.flatMap((department) =>
-    department.sections.map((section) => ({ department: department.slug, section: section.slug })),
+    department.sections.filter((s) => departmentSectionHasData(department.slug, s.slug)).map((section) => ({ department: department.slug, section: section.slug })),
   );
 }
 
@@ -41,6 +43,11 @@ export default async function Page(props: PageProps<"/departments/[department]/[
   const path = `/departments/${departmentSlug}/${sectionSlug}`;
   const department = await getDepartmentBySlug(departmentSlug);
   const section = department?.sections.find((entry) => entry.slug === sectionSlug);
+  if (department && !section && builtInDepartments.find((d) => d.slug === department.slug)?.sections.some((s) => s.slug === sectionSlug)) {
+    // A built-in sub-page with no data yet: hidden from the site (logged), old links land on the department page.
+    reportMissing(department.shortName, sectionSlug);
+    redirect(`/departments/${department.slug}`);
+  }
   if (!department || !section) notFound();
 
   const message = sectionSlug === "hod-message" ? await getDepartmentMessage(department.slug) : null;
@@ -68,14 +75,10 @@ export default async function Page(props: PageProps<"/departments/[department]/[
                   {message && (
                     <DepartmentMessageCard name={message.name} designation={message.designation} message={message.message} photo={message.photo} variant="full" />
                   )}
-                  {message && message.message.length === 0 && (
-                    <div className="mt-6">
-                      <NotAvailable what="HoD's message" />
-                    </div>
-                  )}
-                  {!message && <DepartmentSectionContent slug={sectionSlug} content={departmentContent[department.slug]} />}
+                  {message && message.message.length === 0 && <NotAvailable what="HoD's message" where={department.shortName} />}
+                  {!message && <DepartmentSectionContent slug={sectionSlug} content={departmentContent[department.slug]} department={department.shortName} />}
                   <PageContentBlocks path={path} blocks={blocks} className={message || departmentContent[department.slug] ? "mt-10" : undefined} />
-                  {sectionSlug === "hod-message" && !message && <NotAvailable what="HoD's message" />}
+                  {sectionSlug === "hod-message" && !message && <NotAvailable what="HoD's message" where={department.shortName} />}
                 </DepartmentPageShell>
               </PageSection>
             ),

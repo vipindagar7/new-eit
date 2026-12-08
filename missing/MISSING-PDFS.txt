@@ -1,0 +1,40 @@
+MISSING PDFs — save each file at the path shown, under public/ (exact name, lowercase .pdf).
+No code change needed: a PDF shows on the site as soon as the file exists (rebuild/restart).
+
+
+## public/documents/brochures/  (2)
+public/documents/brochures/admission-brochure-ug-2025-26.pdf    ← Admission Brochure, UG 2025-26
+public/documents/brochures/admission-brochure-pg-2025-26.pdf    ← Admission Brochure, PG 2025-26
+
+## public/documents/magazines/  (1)
+public/documents/magazines/eit-magazine-2025-26.pdf    ← EIT Magazine 2025-26
+
+## public/documents/policies/  (1)
+public/documents/policies/service-rule-book.pdf    ← Service Rule Book
+
+## public/documents/notices/  (3)
+public/documents/notices/special-chance-for-exam.pdf    ← Special Chance for Exam
+public/documents/notices/commencement-of-even-sem-2025-26-classes.pdf    ← Commencement of Even Semester 2025-26 Classes
+public/documents/notices/fee-notice.pdf    ← Fee Notice
+
+## public/documents/approvals/  (13)
+public/documents/approvals/approval-letter-2025-26.pdf    ← Approval Letter 2025-26
+public/documents/approvals/approval-letter-2024-25.pdf    ← Approval Letter 2024-25
+public/documents/approvals/approval-letter-2023-24.pdf    ← Approval Letter 2023-24
+public/documents/approvals/approval-letter-2022-23.pdf    ← Approval Letter 2022-23
+public/documents/approvals/approval-letter-2020-21.pdf    ← Approval Letter 2020-21
+public/documents/approvals/approval-letter-2019-20.pdf    ← Approval Letter 2019-20
+public/documents/approvals/approval-letter-2018-19.pdf    ← Approval Letter 2018-19
+public/documents/approvals/affiliation-letter-2024.pdf    ← Affiliation Letter 2024
+public/documents/approvals/affiliation-letter-2023.pdf    ← Affiliation Letter 2023
+public/documents/approvals/affiliation-letter-2022.pdf    ← Affiliation Letter 2022
+public/documents/approvals/affiliation-letter-2021-22.pdf    ← Affiliation Letter 2021-22
+public/documents/approvals/affiliation-letter-2018.pdf    ← Affiliation Letter 2018
+public/documents/approvals/nba-letter.pdf    ← NBA Letter
+
+## public/documents/calendars/  (2)
+public/documents/calendars/academic-calendar-odd-sem-2025-26.pdf    ← Academic Calendar, Odd Semester 2025-26
+public/documents/calendars/academic-calendar-even-sem-jcbust-2025.pdf    ← Academic Calendar, Even Semester (JCBUST) 2025
+
+## public/files/placements/  (1)
+public/files/placements/placement-brochure.pdf    ← Placement Brochure page

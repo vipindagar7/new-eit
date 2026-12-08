@@ -14,7 +14,7 @@ export const mandatoryDisclosure = {
         },
         {
           "label": "Address",
-          "value": "Village: Kabulpur, Jasana-Manjhawali Road, Faridabad-121001, Haryana"
+          "value": "Village: Kabulpur, Jasana-Manjhawali Road, Faridabad-121101, Haryana"
         },
         {
           "label": "Phone",
@@ -42,7 +42,7 @@ export const mandatoryDisclosure = {
         },
         {
           "label": "Address",
-          "value": "Village: Kabulpur, Jasana-Manjhawali Road, Faridabad-121001, Haryana"
+          "value": "Village: Kabulpur, Jasana-Manjhawali Road, Faridabad-121101, Haryana"
         },
         {
           "label": "Phone",
@@ -65,7 +65,7 @@ export const mandatoryDisclosure = {
         },
         {
           "label": "Address",
-          "value": "Village: Kabulpur, Jasana-Manjhawali Road, Faridabad-121001, Haryana"
+          "value": "Village: Kabulpur, Jasana-Manjhawali Road, Faridabad-121101, Haryana"
         },
         {
           "label": "Phone",

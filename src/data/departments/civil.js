@@ -3,13 +3,13 @@
 export const department = {
   "slug": "civil-engineering",
   "hod": {
-    "name": "Dr. Sindhu Kumar",
+    "name": "Dr. Jitendra Yadav",
     "designation": "Head of Department, Civil Engineering",
     "phone": "+91-9999753763",
     "email": null,
     "photo": {
       "src": "/images/hod/civil.png",
-      "alt": "Dr. Sindhu Kumar"
+      "alt": "Dr. Jitendra Yadav"
     },
     "message": [
       "Our mission is to enhance knowledge, foster critical thinking, and champion the implementation of Project-Based Learning (PBL) to prepare students for the dynamic needs of society. We strive to make our students not only skilled and competent but also equipped to contribute meaningfully to the ever-evolving world."
@@ -50,27 +50,12 @@ export const department = {
       "qualification": "M.Tech"
     },
     {
-      "name": "Ramu Kumar Yadav",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
       "name": "Rohit Shukla",
       "designation": "Assistant Professor",
       "qualification": "M.Tech"
     },
     {
-      "name": "Saurav Raj",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
       "name": "Vivek Sharma",
-      "designation": "Assistant Professor",
-      "qualification": "M.Tech"
-    },
-    {
-      "name": "Pushplata",
       "designation": "Assistant Professor",
       "qualification": "M.Tech"
     }
