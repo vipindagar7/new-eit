@@ -22,7 +22,7 @@ export default async function Page() {
 
   return (
     <>
-      <PageHero path={path} eyebrow="Centres" title={["Professional Development", "Division"]} description="Semester-wise training, Centres of Excellence, workshops and career readiness — the PDD at EIT." tone="sage" />
+      <PageHero path={path} eyebrow="Centers" title={["Professional Development", "Division"]} description="Semester-wise training, Centers of Excellence, workshops and career readiness — the PDD at EIT." tone="sage" />
 
       <PageSections
         path={path}
@@ -56,7 +56,7 @@ export default async function Page() {
                     {centres.length > 0 && (
                       <section aria-labelledby="pdd-centres">
                         <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
-                          <h2 id="pdd-centres" className="text-xl font-extrabold text-primary sm:text-2xl">Centres of Excellence</h2>
+                          <h2 id="pdd-centres" className="text-xl font-extrabold text-primary sm:text-2xl">Centers of Excellence</h2>
                           <Link href="/centres" className="group inline-flex items-center gap-1.5 text-sm font-semibold text-primary underline-offset-4 hover:underline">
                             All centres
                             <ArrowRight aria-hidden className="size-4 transition-transform group-hover:translate-x-0.5" />
@@ -110,7 +110,7 @@ export default async function Page() {
                       columns={3}
                       links={[
                         { href: "/training", label: "Trainings, workshops and seminars", description: "Everything conducted so far." },
-                        { href: "/centres", label: "Centres of Excellence", description: "Industry-partnered labs and their certifications." },
+                        { href: "/centres", label: "Centers of Excellence", description: "Industry-partnered labs and their certifications." },
                         { href: "/placements", label: "Career Development and Outreach", description: "Placements, recruiters and career support (CDOD)." },
                       ]}
                     />

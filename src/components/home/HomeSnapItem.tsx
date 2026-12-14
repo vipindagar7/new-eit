@@ -87,7 +87,8 @@ export function HomeSnapItem({ children, first = false, className }: { children:
   }, [snap, first]);
 
   if (!snap) {
-    if (first || reduce) return <div className={className}>{children}</div>;
+    // The ref is attached in every branch: useScroll({ target }) throws "Target ref is defined but not hydrated" otherwise.
+    if (first || reduce) return <div ref={outerRef} className={className}>{children}</div>;
     return (
       <div ref={outerRef} className={cn("relative", className)}>
         <motion.div style={{ scale: softScale, opacity: softOpacity, borderRadius: softRadius }} className="origin-top overflow-hidden">

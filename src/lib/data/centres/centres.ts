@@ -17,7 +17,7 @@ export interface LabSection {
   groups?: { title: string; items: string[] }[];
 }
 
-export interface Centre {
+export interface Center {
   id: string;
   /** Address of the centre's own page: /centres/<slug>. */
   slug?: string;
@@ -46,4 +46,4 @@ export interface Centre {
   sections?: LabSection[];
 }
 
-export const centres: Centre[] = centresSource as Centre[];
+export const centres: Center[] = centresSource as Center[];

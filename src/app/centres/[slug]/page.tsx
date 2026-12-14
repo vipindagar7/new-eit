@@ -17,7 +17,7 @@ import { getCentreBySlug, getCentres } from "@/lib/content";
 import { getDomain, getTrainingsForCentre } from "@/lib/training";
 import { getPageBlocks } from "@/lib/page-content";
 
-// Centres are added in the CMS, so any slug may exist: render on first visit, then cache.
+// Centers are added in the CMS, so any slug may exist: render on first visit, then cache.
 export const dynamicParams = true;
 
 export async function generateMetadata(props: PageProps<"/centres/[slug]">): Promise<Metadata> {
@@ -45,7 +45,7 @@ export default async function Page(props: PageProps<"/centres/[slug]">) {
       <>
         <PageHero
           path={path}
-          eyebrow={centre.partner ? `${centre.partner} · Industry lab` : (centre.badge ?? "Centres")}
+          eyebrow={centre.partner ? `${centre.partner} · Industry lab` : (centre.badge ?? "Centers")}
           title={[centre.name]}
           description={centre.tagline ?? undefined}
           primaryAction={{ label: "See trainings", href: "#trainings" }}
@@ -61,7 +61,7 @@ export default async function Page(props: PageProps<"/centres/[slug]">) {
 
   return (
     <>
-      <PageHero path={path} eyebrow={centre.badge ?? "Centres"} title={[centre.name]} description={centre.tagline ?? undefined} primaryAction={{ label: "See trainings", href: "#trainings" }} secondaryAction={{ label: "All centres", href: "/centres" }} tone="sage" />
+      <PageHero path={path} eyebrow={centre.badge ?? "Centers"} title={[centre.name]} description={centre.tagline ?? undefined} primaryAction={{ label: "See trainings", href: "#trainings" }} secondaryAction={{ label: "All centers", href: "/centres" }} tone="sage" />
 
       <PageSections
         path={path}

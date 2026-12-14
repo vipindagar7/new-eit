@@ -6,7 +6,7 @@
  * off: a section with no real content then hides itself.
  * Replace by filling the real files in src/data/** — nothing here needs to be deleted.
  */
-import type { Centre } from "../centres/centres";
+import type { Center } from "../centres/centres";
 import type { PlacementStatistic } from "../placements/statistics";
 import type { Recruiter } from "../placements/recruiters";
 import type { SuccessStory } from "../placements/successStories";
@@ -50,12 +50,12 @@ import type { Publication } from "../research/publications";
 
 const note = "Sample entry: replace it by filling the real data file.";
 
-export const sampleCentres: Centre[] = [
-  { id: "sample-centre-1", name: "Sample Centre One", summary: "Sample summary line", description: note, href: "/centres", accent: "#CFE7EC" },
-  { id: "sample-centre-2", name: "Sample Centre Two", summary: "Sample summary line", description: note, href: "/centres", accent: "#D3E9DC" },
-  { id: "sample-centre-3", name: "Sample Centre Three", summary: "Sample summary line", description: note, href: "/centres", accent: "#F3C4AA" },
-  { id: "sample-centre-4", name: "Sample Centre Four", summary: "Sample summary line", description: note, href: "/centres", accent: "#C8A5C9" },
-  { id: "sample-centre-5", name: "Sample Centre Five", summary: "Sample summary line", description: note, href: "/centres", accent: "#F5ED8F" },
+export const sampleCentres: Center[] = [
+  { id: "sample-centre-1", name: "Sample Center One", summary: "Sample summary line", description: note, href: "/centres", accent: "#CFE7EC" },
+  { id: "sample-centre-2", name: "Sample Center Two", summary: "Sample summary line", description: note, href: "/centres", accent: "#D3E9DC" },
+  { id: "sample-centre-3", name: "Sample Center Three", summary: "Sample summary line", description: note, href: "/centres", accent: "#F3C4AA" },
+  { id: "sample-centre-4", name: "Sample Center Four", summary: "Sample summary line", description: note, href: "/centres", accent: "#C8A5C9" },
+  { id: "sample-centre-5", name: "Sample Center Five", summary: "Sample summary line", description: note, href: "/centres", accent: "#F5ED8F" },
 ];
 
 export const sampleStatistics: PlacementStatistic[] = [

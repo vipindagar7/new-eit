@@ -83,7 +83,7 @@ interface Props {
 const TABS = [
   { id: "upcoming", label: "Upcoming", icon: CalendarClock },
   { id: "live", label: "Live now", icon: Radio },
-  { id: "coe", label: "By Centre of Excellence", icon: Award },
+  { id: "coe", label: "By Center of Excellence", icon: Award },
   { id: "semester", label: "Semester-wise", icon: GraduationCap },
   { id: "offline", label: "Offline & trainers", icon: UserRound },
   { id: "workshops", label: "Workshops & seminars", icon: BookOpenCheck },
@@ -113,7 +113,7 @@ function statusStyle(status: string | null) {
 }
 
 /**
- * The /training page: one place for every training, correlated with its Centre of Excellence and the programmes it
+ * The /training page: one place for every training, correlated with its Center of Excellence and the programmes it
  * is open to. Tabs are client-side (no reload), so filtering never leaves cards hidden behind scroll animations.
  */
 export function TrainingExplorer({ labs, live, courses, certs, plan, offline, conducted }: Props) {

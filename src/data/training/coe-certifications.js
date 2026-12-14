@@ -1,5 +1,5 @@
-// training.coeCertifications — certifications by Centre of Excellence partner (The Complete Student Advantage 2026–27, section 10).
-// "centre" = lab slug in src/data/centres/centres.js.
+// training.coeCertifications — certifications by Center of Excellence partner (The Complete Student Advantage 2026–27, section 10).
+// "center" = lab slug in src/data/centres/centres.js.
 // Edit the values below (JSON format). The site picks up changes automatically.
 export const coeCertifications = [
   {

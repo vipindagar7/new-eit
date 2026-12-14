@@ -3,20 +3,15 @@
 export const department = {
   "slug": "computer-science-engineering",
   "hod": {
-    "name": "Ms. Shefali Madan",
+    "name": "Dr. Ramesh Chandra Sahoo",
     "designation": "Head of Department, CSE",
     "phone": "+91-9999753763",
     "email": null,
     "photo": {
       "src": "/images/hod/cse.png",
-      "alt": "Ms. Shefali Madan"
+      "alt": "Dr. Ramesh Chandra Sahoo"
     },
-    "message": [
-      "Success is the result of dedication, teamwork, and the pursuit of excellence. On behalf of the entire Computer Science and Engineering (CSE) department, I warmly welcome you to Echelon Institute of Technology, Faridabad. It is both an honour and a privilege to lead the CSE department into a new era of innovation, excellence, and global opportunities.",
-      "Echelon Institute of Technology, established in 2007, stands as a beacon of quality education and innovation. With its Centre of Excellence for multidisciplinary research and a Centre of Entrepreneurship, the institute is dedicated to fostering an ecosystem where ideas thrive, innovation flourishes, and future leaders are nurtured.",
-      "At the CSE department, our focus is on preparing students for real-world success by providing industry-oriented education, hands-on training, and opportunities to collaborate with leaders in the tech space. Through internships, industry partnerships, state-of-the-art laboratories, and innovative projects, we ensure that our students are not only job-ready but also equipped to become trailblazers in their chosen fields.",
-      "To our students: dream big, embrace challenges, and never lose sight of your goals. Believe in your abilities, take bold steps, and let your ambitions pave the path to a meaningful and successful career. The journey begins here, and the possibilities are limitless."
-    ]
+    "message": null
   },
   "vision": null,
   "peo": null,
@@ -38,7 +33,7 @@ export const department = {
   "facultySession": "2026-27",
   "faculty": [
     {
-      "name": "Ms. Shefali Madan",
+      "name": "Dr. Ramesh Chandra Sahoo",
       "designation": "Head of Department",
       "qualification": ""
     },
@@ -63,8 +58,8 @@ export const department = {
       "qualification": "Ph.D"
     },
     {
-      "name": "Ramesh Chandra Sahoo",
-      "designation": "Professor",
+      "name": "Ms. Shefali Madan",
+      "designation": "Associate Professor",
       "qualification": ""
     },
     {

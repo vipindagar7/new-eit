@@ -9,7 +9,7 @@ export const advantageOverview = {
     { "value": "100+", "label": "free developer tools (GitHub Student Pack)" },
     { "value": "33", "label": "Microsoft 365 apps, with Copilot AI" },
     { "value": "13", "label": "global companies certifying you on campus" },
-    { "value": "27", "label": "Centres of Excellence" },
+    { "value": "27", "label": "Centers of Excellence" },
     { "value": "90+", "label": "industry-integrated labs" },
     { "value": "₹52 LPA", "label": "highest package" }
   ],

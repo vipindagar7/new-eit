@@ -38,7 +38,7 @@ export default function Page() {
         </header>
 
         <div className="grid gap-10 lg:grid-cols-2">
-          <Box title="Orbiting circles" note="Two rings turning opposite ways around a centre." className="grid h-[420px] place-items-center">
+          <Box title="Orbiting circles" note="Two rings turning opposite ways around a center." className="grid h-[420px] place-items-center">
             <span className="z-10 grid size-20 place-items-center rounded-full bg-primary text-xl font-extrabold text-white">EIT</span>
             <OrbitingCircles radius={90} iconSize={40} duration={18} className="text-primary">
               <div className={chip}><Cpu className="size-5" /></div>
@@ -91,7 +91,7 @@ export default function Page() {
 
           <Box title="Meteors" note="Streaks falling across a dark panel." className="h-64 bg-primary text-white/80">
             <Meteors number={20} />
-            <p className="relative z-10 grid h-full place-items-center text-2xl font-bold text-white">Centres of Excellence</p>
+            <p className="relative z-10 grid h-full place-items-center text-2xl font-bold text-white">Centers of Excellence</p>
           </Box>
 
           <Box title="Ripple" note="Rings swelling from the middle." className="h-64">

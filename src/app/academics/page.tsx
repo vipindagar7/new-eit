@@ -22,7 +22,7 @@ const resources = [
   { href: "/academics/calendar", label: "Academic Calendar", description: "Month view and PDF download.", icon: CalendarDays },
   { href: "/academics/circulars", label: "Circulars", description: "Notices and circulars for students.", icon: FileText },
   { href: "/campus-life/library", label: "Library", description: "Books, journals and e-resources.", icon: Library },
-  { href: "/centres", label: "Centres of Excellence", description: "Industry-partnered labs.", icon: FlaskConical },
+  { href: "/centres", label: "Centers of Excellence", description: "Industry-partnered labs.", icon: FlaskConical },
   { href: "/training", label: "Trainings and workshops", description: "Conducted by the PDD.", icon: BookOpen },
   { href: "/research", label: "Research and Innovation", description: "Papers, patents, IIC, EDC and IPR.", icon: Microscope },
 ];
@@ -42,7 +42,7 @@ export default function Page() {
         path={path}
         eyebrow="Academics"
         title={["Academic", "Resources"]}
-        description="Programmes, departments, the academic calendar, circulars and the centres that support teaching and research across EIT."
+        description="Programmes, departments, the academic calendar, circulars and the centers that support teaching and research across EIT."
         tone="sage"
       />
 

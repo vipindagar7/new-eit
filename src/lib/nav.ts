@@ -74,7 +74,7 @@ export async function getNavModel(): Promise<NavModel> {
     items = appendTo(items, "Programs", newPrograms);
     items = items.map((item) =>
       item.href === "/centres" && !item.sections && centres.length > 0
-        ? { ...item, sections: [{ title: "Centres", links: [{ href: "/centres", label: "All centres" }, ...centres] }] }
+        ? { ...item, sections: [{ title: "Centers", links: [{ href: "/centres", label: "All centers" }, ...centres] }] }
         : item,
     );
     if (extra.length > 0) items = [...items, ...extra];

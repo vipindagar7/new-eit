@@ -128,7 +128,7 @@ export const cells = [
         "heading": "Objectives",
         "items": [
           "Build an entrepreneurial culture and offer resources and opportunities to students and faculty who want to start ventures.",
-          "Create an ecosystem with access to incubation centres, co-working spaces and funding sources.",
+          "Create an ecosystem with access to incubation centers, co-working spaces and funding sources.",
           "Encourage calculated risk-taking, innovation and new products and services that support growth and job creation.",
           "Focus on entrepreneurship education and training.",
           "Develop relationships with industry partners and other stakeholders."

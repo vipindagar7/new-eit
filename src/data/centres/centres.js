@@ -1,4 +1,4 @@
-// centres.centres All 27 labs, in the brochure's order. `logo` is cut from the brochure. `comingSoon: true` = no details yet (the card says so; no page). `featured: true` = the Magnificent 07 on the home page (Apple, Google, Meta, Microsoft, AWS, Tesla, NVIDIA). `sections` are { id, title, nav, kind?, blocks?: [{p} | {ul: []} | {h} | {links: []}], groups?: [{title, items: []}] }.
+// centers.centres All 27 labs, in the brochure's order. `logo` is cut from the brochure. `comingSoon: true` = no details yet (the card says so; no page). `featured: true` = the Magnificent 07 on the home page (Apple, Google, Meta, Microsoft, AWS, Tesla, NVIDIA). `sections` are { id, title, nav, kind?, blocks?: [{p} | {ul: []} | {h} | {links: []}], groups?: [{title, items: []}] }.
 // Edit the values below (JSON format). The site picks up changes automatically.
 export const centres = [
   {
@@ -6,15 +6,15 @@ export const centres = [
     "slug": "apple",
     "tagline": "Learn. Create. Innovate.",
     "domain": "software",
-    "name": "Apple Centre of Excellence (iOS Development Lab)",
+    "name": "Apple Center of Excellence (iOS Development Lab)",
     "partner": "Apple",
     "summary": "At Echelon Institute of Technology, we are committed to providing students with an industry-oriented learning environment that prepares them for the technologies of tomorrow.",
-    "description": "At Echelon Institute of Technology, we are committed to providing students with an industry-oriented learning environment that prepares them for the technologies of tomorrow. Our Apple Centre of Excellence (Apple Lab) is a state-of-the-art facility established to bridge the gap between classroom learning and real-world application development. Designed in collaboration with Apple's learning ecosystem, the lab provides students with hands-on experience using Apple iMac systems, Xcode, Swif, and SwiftUI-the same technologies used by professional iOS developers worldwide. Whether you are taking your first step into programming or aspiring to become an iOS Application Developer, the Apple Lab offers the perfect platform to learn, innovate, and build.",
+    "description": "At Echelon Institute of Technology, we are committed to providing students with an industry-oriented learning environment that prepares them for the technologies of tomorrow. Our Apple Center of Excellence (Apple Lab) is a state-of-the-art facility established to bridge the gap between classroom learning and real-world application development. Designed in collaboration with Apple's learning ecosystem, the lab provides students with hands-on experience using Apple iMac systems, Xcode, Swif, and SwiftUI-the same technologies used by professional iOS developers worldwide. Whether you are taking your first step into programming or aspiring to become an iOS Application Developer, the Apple Lab offers the perfect platform to learn, innovate, and build.",
     "href": "/centres/apple",
     "accent": "#CFE7EC",
     "image": {
       "src": "/images/centres/apple.webp",
-      "alt": "Apple Centre of Excellence (iOS Development Lab)"
+      "alt": "Apple Center of Excellence (iOS Development Lab)"
     },
     "featured": true,
     "sections": [
@@ -24,7 +24,7 @@ export const centres = [
         "nav": "Overview",
         "blocks": [
           {
-            "p": "At Echelon Institute of Technology, we are committed to providing students with an industry-oriented learning environment that prepares them for the technologies of tomorrow. Our Apple Centre of Excellence (Apple Lab) is a state-of-the-art facility established to bridge the gap between classroom learning and real-world application development."
+            "p": "At Echelon Institute of Technology, we are committed to providing students with an industry-oriented learning environment that prepares them for the technologies of tomorrow. Our Apple Center of Excellence (Apple Lab) is a state-of-the-art facility established to bridge the gap between classroom learning and real-world application development."
           },
           {
             "p": "Designed in collaboration with Apple's learning ecosystem, the lab provides students with hands-on experience using Apple iMac systems, Xcode, Swif, and SwiftUI-the same technologies used by professional iOS developers worldwide."
@@ -193,15 +193,15 @@ export const centres = [
     "slug": "google",
     "tagline": "Learn. Build. Innovate.",
     "domain": "cloud",
-    "name": "Google Centre of Excellence (Google Cloud Lab)",
+    "name": "Google Center of Excellence (Google Cloud Lab)",
     "partner": "Google",
     "summary": "At Echelon Institute of Technology, we are committed to preparing students with industry-relevant skills that meet the demands of today's digital world.",
-    "description": "At Echelon Institute of Technology, we are committed to preparing students with industry-relevant skills that meet the demands of today's digital world. Our Google Centre of Excellence (Google Cloud Lab) is a state-of-the-art learning facility designed to bridge the gap between academic knowledge and real-world cloud computing, artificial intelligence, cybersecurity, and software engineering. Built around Google's official learning ecosystem, the lab provides students with hands-on experience using Google Cloud Platform (GCP), Google Cloud Skills Boost, Vertex AI, BigQuery, Kubernetes, and modern cloud technologies used by leading technology companies across the globe. Whether you are beginning your journey into cloud computing or aspiring to become a Cloud Engineer, Data Analyst, AI Engineer, or DevOps Professional, the Google Centre of Excellence provides the ideal environment to learn, innovate, and build.",
+    "description": "At Echelon Institute of Technology, we are committed to preparing students with industry-relevant skills that meet the demands of today's digital world. Our Google Center of Excellence (Google Cloud Lab) is a state-of-the-art learning facility designed to bridge the gap between academic knowledge and real-world cloud computing, artificial intelligence, cybersecurity, and software engineering. Built around Google's official learning ecosystem, the lab provides students with hands-on experience using Google Cloud Platform (GCP), Google Cloud Skills Boost, Vertex AI, BigQuery, Kubernetes, and modern cloud technologies used by leading technology companies across the globe. Whether you are beginning your journey into cloud computing or aspiring to become a Cloud Engineer, Data Analyst, AI Engineer, or DevOps Professional, the Google Center of Excellence provides the ideal environment to learn, innovate, and build.",
     "href": "/centres/google",
     "accent": "#D9EBDD",
     "image": {
       "src": "/images/centres/google.webp",
-      "alt": "Google Centre of Excellence (Google Cloud Lab)"
+      "alt": "Google Center of Excellence (Google Cloud Lab)"
     },
     "featured": true,
     "sections": [
@@ -211,13 +211,13 @@ export const centres = [
         "nav": "Overview",
         "blocks": [
           {
-            "p": "At Echelon Institute of Technology, we are committed to preparing students with industry-relevant skills that meet the demands of today's digital world. Our Google Centre of Excellence (Google Cloud Lab) is a state-of-the-art learning facility designed to bridge the gap between academic knowledge and real-world cloud computing, artificial intelligence, cybersecurity, and software engineering."
+            "p": "At Echelon Institute of Technology, we are committed to preparing students with industry-relevant skills that meet the demands of today's digital world. Our Google Center of Excellence (Google Cloud Lab) is a state-of-the-art learning facility designed to bridge the gap between academic knowledge and real-world cloud computing, artificial intelligence, cybersecurity, and software engineering."
           },
           {
             "p": "Built around Google's official learning ecosystem, the lab provides students with hands-on experience using Google Cloud Platform (GCP), Google Cloud Skills Boost, Vertex AI, BigQuery, Kubernetes, and modern cloud technologies used by leading technology companies across the globe."
           },
           {
-            "p": "Whether you are beginning your journey into cloud computing or aspiring to become a Cloud Engineer, Data Analyst, AI Engineer, or DevOps Professional, the Google Centre of Excellence provides the ideal environment to learn, innovate, and build."
+            "p": "Whether you are beginning your journey into cloud computing or aspiring to become a Cloud Engineer, Data Analyst, AI Engineer, or DevOps Professional, the Google Center of Excellence provides the ideal environment to learn, innovate, and build."
           }
         ]
       },
@@ -357,7 +357,7 @@ export const centres = [
         "nav": "Careers",
         "blocks": [
           {
-            "p": "The skills acquired through the Google Centre of Excellence prepare students for high-demand career roles, including:"
+            "p": "The skills acquired through the Google Center of Excellence prepare students for high-demand career roles, including:"
           },
           {
             "ul": [
@@ -506,15 +506,15 @@ export const centres = [
     "slug": "microsoft",
     "tagline": "Empower. Transform. Excel.",
     "domain": "cloud",
-    "name": "Microsoft Centre of Excellence (Microsoft Azure Lab)",
+    "name": "Microsoft Center of Excellence (Microsoft Azure Lab)",
     "partner": "Microsoft",
     "summary": "Cloud Computing (Microsoft Azure). Flagship programme: Azure Fundamentals (AZ-900).",
-    "description": "At Echelon Institute of Technology, we believe that digital transformation begins with the right skills and practical experience. The Microsoft Centre of Excellence (Microsoft Azure Lab) has been established to equip students with globally recognized cloud computing knowledge using Microsoft's enterprise technologies. Powered by Microsoft's learning ecosystem, the lab enables students to understand modern cloud infrastructure, virtualization, networking, security, and Azure services through practical exercises guided by a Certified Microsoft Trainer (CMT).",
+    "description": "At Echelon Institute of Technology, we believe that digital transformation begins with the right skills and practical experience. The Microsoft Center of Excellence (Microsoft Azure Lab) has been established to equip students with globally recognized cloud computing knowledge using Microsoft's enterprise technologies. Powered by Microsoft's learning ecosystem, the lab enables students to understand modern cloud infrastructure, virtualization, networking, security, and Azure services through practical exercises guided by a Certified Microsoft Trainer (CMT).",
     "href": "/centres/microsoft",
     "accent": "#D9EBDD",
     "image": {
       "src": "/images/centres/microsoft.webp",
-      "alt": "Microsoft Centre of Excellence"
+      "alt": "Microsoft Center of Excellence"
     },
     "featured": true,
     "sections": [
@@ -524,13 +524,13 @@ export const centres = [
         "nav": "Overview",
         "blocks": [
           {
-            "p": "At Echelon Institute of Technology, we believe that digital transformation begins with the right skills and practical experience. The Microsoft Centre of Excellence (Microsoft Azure Lab) has been established to equip students with globally recognized cloud computing knowledge using Microsoft's enterprise technologies."
+            "p": "At Echelon Institute of Technology, we believe that digital transformation begins with the right skills and practical experience. The Microsoft Center of Excellence (Microsoft Azure Lab) has been established to equip students with globally recognized cloud computing knowledge using Microsoft's enterprise technologies."
           },
           {
             "p": "Powered by Microsoft's learning ecosystem, the lab enables students to understand modern cloud infrastructure, virtualization, networking, security, and Azure services through practical exercises guided by a Certified Microsoft Trainer (CMT)."
           },
           {
-            "p": "Whether you are preparing for your first cloud certification or planning a career in cloud computing, system administration, cybersecurity, or IT infrastructure, the Microsoft Centre of Excellence provides the ideal platform to build professional expertise."
+            "p": "Whether you are preparing for your first cloud certification or planning a career in cloud computing, system administration, cybersecurity, or IT infrastructure, the Microsoft Center of Excellence provides the ideal platform to build professional expertise."
           }
         ]
       },
@@ -605,7 +605,7 @@ export const centres = [
         "nav": "Curriculum",
         "blocks": [
           {
-            "p": "The Microsoft Centre of Excellence offers structured preparation for Microsoft Certified: Azure Fundamentals (AZ-900). The course includes:"
+            "p": "The Microsoft Center of Excellence offers structured preparation for Microsoft Certified: Azure Fundamentals (AZ-900). The course includes:"
           },
           {
             "ul": [
@@ -713,15 +713,15 @@ export const centres = [
     "slug": "aws",
     "tagline": "Learn. Deploy. Grow.",
     "domain": "cloud",
-    "name": "AWS Centre of Excellence (Amazon Cloud Lab)",
+    "name": "AWS Center of Excellence (Amazon Cloud Lab)",
     "partner": "AWS",
-    "summary": "At Echelon Institute of Technology, the Amazon Centre of Excellence is dedicated to preparing students for careers in cloud computing by providing industry-relevant education through Amazon Web Services (AWS).",
-    "description": "At Echelon Institute of Technology, the Amazon Centre of Excellence is dedicated to preparing students for careers in cloud computing by providing industry-relevant education through Amazon Web Services (AWS). The centre is designed to introduce learners to the principles of cloud technology and help them understand how organizations build reliable, secure, and scalable digital solutions using AWS. Through structured training, practical demonstrations, and certification-focused learning, students gain valuable insights into the world's leading cloud platform while developing skills that are highly sought after across industries. Whether you're an aspiring Cloud Engineer, DevOps Professional, System Administrator, or Software Developer, the Amazon Centre of Excellence provides the knowledge and experience needed to begin your cloud journey.",
+    "summary": "At Echelon Institute of Technology, the Amazon Center of Excellence is dedicated to preparing students for careers in cloud computing by providing industry-relevant education through Amazon Web Services (AWS).",
+    "description": "At Echelon Institute of Technology, the Amazon Center of Excellence is dedicated to preparing students for careers in cloud computing by providing industry-relevant education through Amazon Web Services (AWS). The center is designed to introduce learners to the principles of cloud technology and help them understand how organizations build reliable, secure, and scalable digital solutions using AWS. Through structured training, practical demonstrations, and certification-focused learning, students gain valuable insights into the world's leading cloud platform while developing skills that are highly sought after across industries. Whether you're an aspiring Cloud Engineer, DevOps Professional, System Administrator, or Software Developer, the Amazon Center of Excellence provides the knowledge and experience needed to begin your cloud journey.",
     "href": "/centres/aws",
     "accent": "#F4D4D4",
     "image": {
       "src": "/images/centres/aws.webp",
-      "alt": "AWS Centre of Excellence (Amazon Cloud Lab)"
+      "alt": "AWS Center of Excellence (Amazon Cloud Lab)"
     },
     "featured": true,
     "sections": [
@@ -731,23 +731,23 @@ export const centres = [
         "nav": "Overview",
         "blocks": [
           {
-            "p": "At Echelon Institute of Technology, the Amazon Centre of Excellence is dedicated to preparing students for careers in cloud computing by providing industry-relevant education through Amazon Web Services (AWS). The centre is designed to introduce learners to the principles of cloud technology and help them understand how organizations build reliable, secure, and scalable digital solutions using AWS."
+            "p": "At Echelon Institute of Technology, the Amazon Center of Excellence is dedicated to preparing students for careers in cloud computing by providing industry-relevant education through Amazon Web Services (AWS). The center is designed to introduce learners to the principles of cloud technology and help them understand how organizations build reliable, secure, and scalable digital solutions using AWS."
           },
           {
             "p": "Through structured training, practical demonstrations, and certification-focused learning, students gain valuable insights into the world's leading cloud platform while developing skills that are highly sought after across industries."
           },
           {
-            "p": "Whether you're an aspiring Cloud Engineer, DevOps Professional, System Administrator, or Software Developer, the Amazon Centre of Excellence provides the knowledge and experience needed to begin your cloud journey."
+            "p": "Whether you're an aspiring Cloud Engineer, DevOps Professional, System Administrator, or Software Developer, the Amazon Center of Excellence provides the knowledge and experience needed to begin your cloud journey."
           }
         ]
       },
       {
         "id": "why",
-        "title": "Why Amazon Centre of Excellence at Echelon?",
+        "title": "Why Amazon Center of Excellence at Echelon?",
         "nav": "Why this lab",
         "blocks": [
           {
-            "p": "The Amazon Centre of Excellence provides a modern learning ecosystem where students explore cloud technologies through practical experiences and real-world business scenarios."
+            "p": "The Amazon Center of Excellence provides a modern learning ecosystem where students explore cloud technologies through practical experiences and real-world business scenarios."
           },
           {
             "p": "Students benefit from:"
@@ -818,7 +818,7 @@ export const centres = [
         "nav": "Curriculum",
         "blocks": [
           {
-            "p": "The Amazon Centre of Excellence prepares students for: AWS Certified Cloud Practitioner"
+            "p": "The Amazon Center of Excellence prepares students for: AWS Certified Cloud Practitioner"
           },
           {
             "p": "**Course includes**"
@@ -876,7 +876,7 @@ export const centres = [
         "nav": "Careers",
         "blocks": [
           {
-            "p": "The Amazon Centre of Excellence prepares students for roles such as:"
+            "p": "The Amazon Center of Excellence prepares students for roles such as:"
           },
           {
             "ul": [
@@ -1180,15 +1180,15 @@ export const centres = [
     "slug": "intel",
     "tagline": "Imagine. Innovate. Lead.",
     "domain": "ai-data",
-    "name": "Intel Centre of Excellence (AI Innovation Lab)",
+    "name": "Intel Center of Excellence (AI Innovation Lab)",
     "partner": "Intel",
     "summary": "Artificial Intelligence & Machine Learning. Flagship programme: Intel® AI for Future Workforce.",
-    "description": "At Echelon Institute of Technology, we recognize that Artificial Intelligence is reshaping every industry, from healthcare and finance to manufacturing and smart cities. The Intel Centre of Excellence (AI Innovation Lab) has been established to prepare students for the future by providing practical exposure to Artificial Intelligence, Machine Learning, and intelligent computing technologies. Built around the Intel® AI for Future Workforce program, the centre empowers students with industry-relevant AI knowledge through interactive learning, hands-on activities, and real-world applications.",
+    "description": "At Echelon Institute of Technology, we recognize that Artificial Intelligence is reshaping every industry, from healthcare and finance to manufacturing and smart cities. The Intel Center of Excellence (AI Innovation Lab) has been established to prepare students for the future by providing practical exposure to Artificial Intelligence, Machine Learning, and intelligent computing technologies. Built around the Intel® AI for Future Workforce program, the center empowers students with industry-relevant AI knowledge through interactive learning, hands-on activities, and real-world applications.",
     "href": "/centres/intel",
     "accent": "#CFE7EC",
     "image": {
       "src": "/images/centres/intel.webp",
-      "alt": "Intel Centre of Excellence"
+      "alt": "Intel Center of Excellence"
     },
     "featured": false,
     "sections": [
@@ -1198,16 +1198,16 @@ export const centres = [
         "nav": "Overview",
         "blocks": [
           {
-            "p": "At Echelon Institute of Technology, we recognize that Artificial Intelligence is reshaping every industry, from healthcare and finance to manufacturing and smart cities. The Intel Centre of Excellence (AI Innovation Lab) has been established to prepare students for the future by providing practical exposure to Artificial Intelligence, Machine Learning, and intelligent computing technologies."
+            "p": "At Echelon Institute of Technology, we recognize that Artificial Intelligence is reshaping every industry, from healthcare and finance to manufacturing and smart cities. The Intel Center of Excellence (AI Innovation Lab) has been established to prepare students for the future by providing practical exposure to Artificial Intelligence, Machine Learning, and intelligent computing technologies."
           },
           {
-            "p": "Built around the Intel® AI for Future Workforce program, the centre empowers students with industry-relevant AI knowledge through interactive learning, hands-on activities, and real-world applications."
+            "p": "Built around the Intel® AI for Future Workforce program, the center empowers students with industry-relevant AI knowledge through interactive learning, hands-on activities, and real-world applications."
           },
           {
             "p": "Students develop the skills required to understand how AI systems are designed, trained, and deployed to solve modern challenges."
           },
           {
-            "p": "Whether you are exploring Artificial Intelligence for the first time or planning a career in AI, Machine Learning, Data Science, or Intelligent Automation, the Intel Centre of Excellence offers the perfect launchpad for your professional journey."
+            "p": "Whether you are exploring Artificial Intelligence for the first time or planning a career in AI, Machine Learning, Data Science, or Intelligent Automation, the Intel Center of Excellence offers the perfect launchpad for your professional journey."
           }
         ]
       },
@@ -1238,7 +1238,7 @@ export const centres = [
             ]
           },
           {
-            "p": "The centre encourages curiosity, creativity, and innovation while helping students understand the real-world impact of Artificial Intelligence."
+            "p": "The center encourages curiosity, creativity, and innovation while helping students understand the real-world impact of Artificial Intelligence."
           }
         ]
       },
@@ -1335,7 +1335,7 @@ export const centres = [
         "nav": "Careers",
         "blocks": [
           {
-            "p": "The Intel Centre of Excellence lays the foundation for a wide range of technology careers, including:"
+            "p": "The Intel Center of Excellence lays the foundation for a wide range of technology careers, including:"
           },
           {
             "ul": [
@@ -1384,15 +1384,15 @@ export const centres = [
     "slug": "ibm",
     "tagline": "Learn. Build. Innovate.",
     "domain": "software",
-    "name": "IBM Centre of Excellence (IBM SkillsBuild Lab)",
+    "name": "IBM Center of Excellence (IBM SkillsBuild Lab)",
     "partner": "IBM",
     "summary": "Web Development, Data Analytics & Employability. Flagship programme: IBM SkillsBuild Professional Development.",
-    "description": "At Echelon Institute of Technology, we are dedicated to nurturing future-ready professionals by combining academic excellence with globally recognized industry training. The IBM Centre of Excellence is designed to provide students with practical exposure to emerging technologies, workplace competencies, and digital career skills through the IBM SkillsBuild learning platform. The centre creates an engaging environment where students strengthen their technical knowledge while developing critical thinking, communication, and professional skills required in today's rapidly evolving technology landscape.",
+    "description": "At Echelon Institute of Technology, we are dedicated to nurturing future-ready professionals by combining academic excellence with globally recognized industry training. The IBM Center of Excellence is designed to provide students with practical exposure to emerging technologies, workplace competencies, and digital career skills through the IBM SkillsBuild learning platform. The center creates an engaging environment where students strengthen their technical knowledge while developing critical thinking, communication, and professional skills required in today's rapidly evolving technology landscape.",
     "href": "/centres/ibm",
     "accent": "#F6E0C8",
     "image": {
       "src": "/images/centres/ibm.webp",
-      "alt": "IBM Centre of Excellence"
+      "alt": "IBM Center of Excellence"
     },
     "featured": false,
     "sections": [
@@ -1402,23 +1402,23 @@ export const centres = [
         "nav": "Overview",
         "blocks": [
           {
-            "p": "At Echelon Institute of Technology, we are dedicated to nurturing future-ready professionals by combining academic excellence with globally recognized industry training. The IBM Centre of Excellence is designed to provide students with practical exposure to emerging technologies, workplace competencies, and digital career skills through the IBM SkillsBuild learning platform."
+            "p": "At Echelon Institute of Technology, we are dedicated to nurturing future-ready professionals by combining academic excellence with globally recognized industry training. The IBM Center of Excellence is designed to provide students with practical exposure to emerging technologies, workplace competencies, and digital career skills through the IBM SkillsBuild learning platform."
           },
           {
-            "p": "The centre creates an engaging environment where students strengthen their technical knowledge while developing critical thinking, communication, and professional skills required in today's rapidly evolving technology landscape."
+            "p": "The center creates an engaging environment where students strengthen their technical knowledge while developing critical thinking, communication, and professional skills required in today's rapidly evolving technology landscape."
           },
           {
-            "p": "Whether your goal is to become a Web Developer, Data Analyst, IT Professional, or a future technology leader, the IBM Centre of Excellence provides the resources and mentorship to help you succeed."
+            "p": "Whether your goal is to become a Web Developer, Data Analyst, IT Professional, or a future technology leader, the IBM Center of Excellence provides the resources and mentorship to help you succeed."
           }
         ]
       },
       {
         "id": "why",
-        "title": "Why IBM Centre of Excellence at Echelon?",
+        "title": "Why IBM Center of Excellence at Echelon?",
         "nav": "Why this lab",
         "blocks": [
           {
-            "p": "The IBM Centre of Excellence blends technology education with career development, enabling students to learn through practical application and industry-inspired experiences. Students receive access to:"
+            "p": "The IBM Center of Excellence blends technology education with career development, enabling students to learn through practical application and industry-inspired experiences. Students receive access to:"
           },
           {
             "ul": [
@@ -1538,7 +1538,7 @@ export const centres = [
         "nav": "Careers",
         "blocks": [
           {
-            "p": "The IBM Centre of Excellence prepares students for a variety of entry-level technology and business roles, including:"
+            "p": "The IBM Center of Excellence prepares students for a variety of entry-level technology and business roles, including:"
           },
           {
             "ul": [
@@ -1591,15 +1591,15 @@ export const centres = [
     "slug": "cisco",
     "tagline": "Secure. Connect. Evolve.",
     "domain": "cyber-security",
-    "name": "Cisco Centre of Excellence (Cybersecurity & Networking Lab)",
+    "name": "Cisco Center of Excellence (Cybersecurity & Networking Lab)",
     "partner": "Cisco",
     "summary": "Cybersecurity & Networking. Flagship programme: Cisco NetAcad Cybersecurity Essentials.",
-    "description": "At Echelon Institute of Technology, we believe that a secure digital future begins with strong technical foundations. The Cisco Centre of Excellence (Cybersecurity & Networking Lab) is established to prepare students for the ever-growing demand for cybersecurity professionals, network engineers, and IT security specialists. Built around Cisco Networking Academy's Cybersecurity Essentials curriculum, the centre provides students with a comprehensive understanding of cyber threats, secure networking, digital defense strategies, and emerging technologies such as Artificial Intelligence in cybersecurity. Through practical learning and industry-oriented training, students develop the knowledge required to protect digital systems in today's interconnected world.",
+    "description": "At Echelon Institute of Technology, we believe that a secure digital future begins with strong technical foundations. The Cisco Center of Excellence (Cybersecurity & Networking Lab) is established to prepare students for the ever-growing demand for cybersecurity professionals, network engineers, and IT security specialists. Built around Cisco Networking Academy's Cybersecurity Essentials curriculum, the center provides students with a comprehensive understanding of cyber threats, secure networking, digital defense strategies, and emerging technologies such as Artificial Intelligence in cybersecurity. Through practical learning and industry-oriented training, students develop the knowledge required to protect digital systems in today's interconnected world.",
     "href": "/centres/cisco",
     "accent": "#E6D9F2",
     "image": {
       "src": "/images/centres/cisco.webp",
-      "alt": "Cisco Centre of Excellence"
+      "alt": "Cisco Center of Excellence"
     },
     "featured": false,
     "sections": [
@@ -1609,23 +1609,23 @@ export const centres = [
         "nav": "Overview",
         "blocks": [
           {
-            "p": "At Echelon Institute of Technology, we believe that a secure digital future begins with strong technical foundations. The Cisco Centre of Excellence (Cybersecurity & Networking Lab) is established to prepare students for the ever-growing demand for cybersecurity professionals, network engineers, and IT security specialists."
+            "p": "At Echelon Institute of Technology, we believe that a secure digital future begins with strong technical foundations. The Cisco Center of Excellence (Cybersecurity & Networking Lab) is established to prepare students for the ever-growing demand for cybersecurity professionals, network engineers, and IT security specialists."
           },
           {
-            "p": "Built around Cisco Networking Academy's Cybersecurity Essentials curriculum, the centre provides students with a comprehensive understanding of cyber threats, secure networking, digital defense strategies, and emerging technologies such as Artificial Intelligence in cybersecurity. Through practical learning and industry-oriented training, students develop the knowledge required to protect digital systems in today's interconnected world."
+            "p": "Built around Cisco Networking Academy's Cybersecurity Essentials curriculum, the center provides students with a comprehensive understanding of cyber threats, secure networking, digital defense strategies, and emerging technologies such as Artificial Intelligence in cybersecurity. Through practical learning and industry-oriented training, students develop the knowledge required to protect digital systems in today's interconnected world."
           },
           {
-            "p": "Whether you aspire to become a Cybersecurity Analyst, Network Engineer, Information Security Professional, or AI Security Specialist, the Cisco Centre of Excellence offers the perfect environment to build your technical expertise."
+            "p": "Whether you aspire to become a Cybersecurity Analyst, Network Engineer, Information Security Professional, or AI Security Specialist, the Cisco Center of Excellence offers the perfect environment to build your technical expertise."
           }
         ]
       },
       {
         "id": "why",
-        "title": "Why Cisco Centre of Excellence at Echelon?",
+        "title": "Why Cisco Center of Excellence at Echelon?",
         "nav": "Why this lab",
         "blocks": [
           {
-            "p": "The Cisco Centre of Excellence creates a hands-on learning environment where students understand how modern networks operate and how organizations defend their digital infrastructure against evolving cyber threats. Students gain access to:"
+            "p": "The Cisco Center of Excellence creates a hands-on learning environment where students understand how modern networks operate and how organizations defend their digital infrastructure against evolving cyber threats. Students gain access to:"
           },
           {
             "ul": [
@@ -1646,7 +1646,7 @@ export const centres = [
             ]
           },
           {
-            "p": "The centre emphasizes practical knowledge, analytical thinking, and industry readiness to help students excel in the cybersecurity domain."
+            "p": "The center emphasizes practical knowledge, analytical thinking, and industry readiness to help students excel in the cybersecurity domain."
           }
         ]
       },
@@ -1744,7 +1744,7 @@ export const centres = [
         "nav": "Careers",
         "blocks": [
           {
-            "p": "The Cisco Centre of Excellence prepares students for diverse roles in cybersecurity and networking, including:"
+            "p": "The Cisco Center of Excellence prepares students for diverse roles in cybersecurity and networking, including:"
           },
           {
             "ul": [
@@ -1799,15 +1799,15 @@ export const centres = [
     "slug": "oracle",
     "tagline": "Discover. Transform. Accelerate.",
     "domain": "software",
-    "name": "Oracle Centre of Excellence (Oracle Cloud AI Lab)",
+    "name": "Oracle Center of Excellence (Oracle Cloud AI Lab)",
     "partner": "Oracle",
     "summary": "At Echelon Institute of Technology, we are committed to preparing students for the next era of intelligent computing by integrating cutting-edge technologies into the learning experience.",
-    "description": "At Echelon Institute of Technology, we are committed to preparing students for the next era of intelligent computing by integrating cutting-edge technologies into the learning experience. The Oracle Centre of Excellence (Oracle Cloud AI Lab) is designed to help students understand the transformative power of Artificial Intelligence and Cloud Computing through Oracle's enterprise-grade technologies. Built around the Oracle Cloud Infrastructure (OCI) AI Foundations Associate program, the centre provides students with the knowledge and practical exposure needed to explore AI, Machine Learning, Deep Learning, and Generative AI while understanding how these technologies are implemented within Oracle Cloud Infrastructure (OCI). Whether you aspire to become a Cloud AI Engineer, Data Professional, AI Developer, or Cloud Solutions Architect, the Oracle Centre of Excellence provides a strong foundation for building future-ready skills.",
+    "description": "At Echelon Institute of Technology, we are committed to preparing students for the next era of intelligent computing by integrating cutting-edge technologies into the learning experience. The Oracle Center of Excellence (Oracle Cloud AI Lab) is designed to help students understand the transformative power of Artificial Intelligence and Cloud Computing through Oracle's enterprise-grade technologies. Built around the Oracle Cloud Infrastructure (OCI) AI Foundations Associate program, the center provides students with the knowledge and practical exposure needed to explore AI, Machine Learning, Deep Learning, and Generative AI while understanding how these technologies are implemented within Oracle Cloud Infrastructure (OCI). Whether you aspire to become a Cloud AI Engineer, Data Professional, AI Developer, or Cloud Solutions Architect, the Oracle Center of Excellence provides a strong foundation for building future-ready skills.",
     "href": "/centres/oracle",
     "accent": "#CFE7EC",
     "image": {
       "src": "/images/centres/oracle.webp",
-      "alt": "Oracle Centre of Excellence (Oracle Cloud AI Lab)"
+      "alt": "Oracle Center of Excellence (Oracle Cloud AI Lab)"
     },
     "featured": false,
     "sections": [
@@ -1817,19 +1817,19 @@ export const centres = [
         "nav": "Overview",
         "blocks": [
           {
-            "p": "At Echelon Institute of Technology, we are committed to preparing students for the next era of intelligent computing by integrating cutting-edge technologies into the learning experience. The Oracle Centre of Excellence (Oracle Cloud AI Lab) is designed to help students understand the transformative power of Artificial Intelligence and Cloud Computing through Oracle's enterprise-grade technologies."
+            "p": "At Echelon Institute of Technology, we are committed to preparing students for the next era of intelligent computing by integrating cutting-edge technologies into the learning experience. The Oracle Center of Excellence (Oracle Cloud AI Lab) is designed to help students understand the transformative power of Artificial Intelligence and Cloud Computing through Oracle's enterprise-grade technologies."
           },
           {
-            "p": "Built around the Oracle Cloud Infrastructure (OCI) AI Foundations Associate program, the centre provides students with the knowledge and practical exposure needed to explore AI, Machine Learning, Deep Learning, and Generative AI while understanding how these technologies are implemented within Oracle Cloud Infrastructure (OCI)."
+            "p": "Built around the Oracle Cloud Infrastructure (OCI) AI Foundations Associate program, the center provides students with the knowledge and practical exposure needed to explore AI, Machine Learning, Deep Learning, and Generative AI while understanding how these technologies are implemented within Oracle Cloud Infrastructure (OCI)."
           },
           {
-            "p": "Whether you aspire to become a Cloud AI Engineer, Data Professional, AI Developer, or Cloud Solutions Architect, the Oracle Centre of Excellence provides a strong foundation for building future-ready skills."
+            "p": "Whether you aspire to become a Cloud AI Engineer, Data Professional, AI Developer, or Cloud Solutions Architect, the Oracle Center of Excellence provides a strong foundation for building future-ready skills."
           }
         ]
       },
       {
         "id": "why",
-        "title": "Why Oracle Centre of Excellence at Echelon?",
+        "title": "Why Oracle Center of Excellence at Echelon?",
         "nav": "Why this lab",
         "blocks": [
           {
@@ -1857,7 +1857,7 @@ export const centres = [
             ]
           },
           {
-            "p": "The centre equips students with the technical understanding required to leverage AI within modern cloud ecosystems."
+            "p": "The center equips students with the technical understanding required to leverage AI within modern cloud ecosystems."
           }
         ]
       },
@@ -1962,7 +1962,7 @@ export const centres = [
         "nav": "Careers",
         "blocks": [
           {
-            "p": "The Oracle Centre of Excellence prepares students for emerging careers in Artificial Intelligence and Cloud Computing, including:"
+            "p": "The Oracle Center of Excellence prepares students for emerging careers in Artificial Intelligence and Cloud Computing, including:"
           },
           {
             "ul": [
@@ -2313,7 +2313,7 @@ export const centres = [
     "name": "Pearson Communication Lab",
     "partner": "Pearson",
     "summary": "Communication & Professional Skills. Flagship programme: Communication & Placement Readiness.",
-    "description": "The Pearson Communication Lab is a dedicated skill development centre designed to enhance students' communication, personality, and professional skills. The lab provides an interactive learning environment where students develop the confidence and competencies required for academic success, career growth, and professional excellence.",
+    "description": "The Pearson Communication Lab is a dedicated skill development center designed to enhance students' communication, personality, and professional skills. The lab provides an interactive learning environment where students develop the confidence and competencies required for academic success, career growth, and professional excellence.",
     "href": "/centres/pearson",
     "accent": "#F6E0C8",
     "image": {
@@ -2329,7 +2329,7 @@ export const centres = [
         "nav": "Overview",
         "blocks": [
           {
-            "p": "The Pearson Communication Lab is a dedicated skill development centre designed to enhance students' communication, personality, and professional skills. The lab provides an interactive learning environment where students develop the confidence and competencies required for academic success, career growth, and professional excellence."
+            "p": "The Pearson Communication Lab is a dedicated skill development center designed to enhance students' communication, personality, and professional skills. The lab provides an interactive learning environment where students develop the confidence and competencies required for academic success, career growth, and professional excellence."
           }
         ]
       },
@@ -2601,15 +2601,15 @@ export const centres = [
     "slug": "nasscom",
     "tagline": "Learn. Upskill. Transform.",
     "domain": "future-skills",
-    "name": "NASSCOM Centre of Excellence (FutureSkills Prime Lab)",
+    "name": "NASSCOM Center of Excellence (FutureSkills Prime Lab)",
     "partner": "NASSCOM",
     "summary": "Emerging Digital Technologies. Flagship programme: FutureSkills Prime (NASSCOM–MeitY).",
-    "description": "At Echelon Institute of Technology, we are committed to preparing students for the evolving demands of the digital economy. The NASSCOM Centre of Excellence serves as a gateway to industry-recognized digital learning, enabling students to develop future-ready skills through FutureSkills Prime, India's premier technology skilling initiative. The centre bridges the gap between academic education and industry expectations by offering structured learning in emerging technologies such as Artificial Intelligence, Cloud Computing, Cybersecurity, Data Science, and Software Development. Through an industry-aligned curriculum and practical exposure, students gain the competencies required to thrive in today's technology-driven workplace.",
+    "description": "At Echelon Institute of Technology, we are committed to preparing students for the evolving demands of the digital economy. The NASSCOM Center of Excellence serves as a gateway to industry-recognized digital learning, enabling students to develop future-ready skills through FutureSkills Prime, India's premier technology skilling initiative. The center bridges the gap between academic education and industry expectations by offering structured learning in emerging technologies such as Artificial Intelligence, Cloud Computing, Cybersecurity, Data Science, and Software Development. Through an industry-aligned curriculum and practical exposure, students gain the competencies required to thrive in today's technology-driven workplace.",
     "href": "/centres/nasscom",
     "accent": "#F4D4D4",
     "image": {
       "src": "/images/centres/nasscom.webp",
-      "alt": "NASSCOM Centre of Excellence"
+      "alt": "NASSCOM Center of Excellence"
     },
     "featured": false,
     "sections": [
@@ -2619,23 +2619,23 @@ export const centres = [
         "nav": "Overview",
         "blocks": [
           {
-            "p": "At Echelon Institute of Technology, we are committed to preparing students for the evolving demands of the digital economy. The NASSCOM Centre of Excellence serves as a gateway to industry-recognized digital learning, enabling students to develop future-ready skills through FutureSkills Prime, India's premier technology skilling initiative."
+            "p": "At Echelon Institute of Technology, we are committed to preparing students for the evolving demands of the digital economy. The NASSCOM Center of Excellence serves as a gateway to industry-recognized digital learning, enabling students to develop future-ready skills through FutureSkills Prime, India's premier technology skilling initiative."
           },
           {
-            "p": "The centre bridges the gap between academic education and industry expectations by offering structured learning in emerging technologies such as Artificial Intelligence, Cloud Computing, Cybersecurity, Data Science, and Software Development. Through an industry-aligned curriculum and practical exposure, students gain the competencies required to thrive in today's technology-driven workplace."
+            "p": "The center bridges the gap between academic education and industry expectations by offering structured learning in emerging technologies such as Artificial Intelligence, Cloud Computing, Cybersecurity, Data Science, and Software Development. Through an industry-aligned curriculum and practical exposure, students gain the competencies required to thrive in today's technology-driven workplace."
           },
           {
-            "p": "Whether your ambition is to become a Software Developer, Data Scientist, Cloud Professional, AI Engineer, or Cybersecurity Expert, the NASSCOM Centre of Excellence provides the knowledge and guidance to accelerate your career."
+            "p": "Whether your ambition is to become a Software Developer, Data Scientist, Cloud Professional, AI Engineer, or Cybersecurity Expert, the NASSCOM Center of Excellence provides the knowledge and guidance to accelerate your career."
           }
         ]
       },
       {
         "id": "why",
-        "title": "Why NASSCOM Centre of Excellence at Echelon?",
+        "title": "Why NASSCOM Center of Excellence at Echelon?",
         "nav": "Why this lab",
         "blocks": [
           {
-            "p": "The NASSCOM Centre of Excellence is designed to create an industry-focused learning ecosystem where students continuously enhance their technical capabilities while developing problem-solving and innovation skills. Students benefit from:"
+            "p": "The NASSCOM Center of Excellence is designed to create an industry-focused learning ecosystem where students continuously enhance their technical capabilities while developing problem-solving and innovation skills. Students benefit from:"
           },
           {
             "ul": [
@@ -2656,7 +2656,7 @@ export const centres = [
             ]
           },
           {
-            "p": "The centre enables students to stay ahead of technological advancements while preparing for highly competitive careers."
+            "p": "The center enables students to stay ahead of technological advancements while preparing for highly competitive careers."
           }
         ]
       },
@@ -2754,7 +2754,7 @@ export const centres = [
         "nav": "Careers",
         "blocks": [
           {
-            "p": "The NASSCOM Centre of Excellence prepares students for a broad range of technology careers, including:"
+            "p": "The NASSCOM Center of Excellence prepares students for a broad range of technology careers, including:"
           },
           {
             "ul": [
@@ -2814,15 +2814,15 @@ export const centres = [
     "slug": "salesforce",
     "tagline": "Humans & Agents Drive Customer Success Together",
     "domain": "business-finance",
-    "name": "Salesforce Centre of Excellence (CRM & Cloud Innovation Lab)",
+    "name": "Salesforce Center of Excellence (CRM & Cloud Innovation Lab)",
     "partner": "Salesforce",
     "summary": "CRM, Cloud & Business Automation. Flagship programme: Salesforce Trailhead – Admin & Platform.",
-    "description": "At Echelon Institute of Technology, we understand that every successful business today runs on customer relationships, connected data, and intelligent automation. The Salesforce Centre of Excellence (CRM & Cloud Innovation Lab) has been established to equip students with practical knowledge of the world's leading Customer Relationship Management (CRM) platform and the cloud technologies that power modern enterprises. Built around Salesforce Trailhead, Salesforce's official free learning platform, the centre introduces students to CRM fundamentals, platform administration, low-code app building, business process automation, and AI-powered customer experiences. Through guided modules, hands-on Trailhead Playgrounds, and real-world business scenarios, students learn how organizations use Salesforce to manage sales, service, and marketing at scale.",
+    "description": "At Echelon Institute of Technology, we understand that every successful business today runs on customer relationships, connected data, and intelligent automation. The Salesforce Center of Excellence (CRM & Cloud Innovation Lab) has been established to equip students with practical knowledge of the world's leading Customer Relationship Management (CRM) platform and the cloud technologies that power modern enterprises. Built around Salesforce Trailhead, Salesforce's official free learning platform, the center introduces students to CRM fundamentals, platform administration, low-code app building, business process automation, and AI-powered customer experiences. Through guided modules, hands-on Trailhead Playgrounds, and real-world business scenarios, students learn how organizations use Salesforce to manage sales, service, and marketing at scale.",
     "href": "/centres/salesforce",
     "accent": "#CFE7EC",
     "image": {
       "src": "/images/centres/salesforce.webp",
-      "alt": "Salesforce Centre of Excellence"
+      "alt": "Salesforce Center of Excellence"
     },
     "featured": false,
     "sections": [
@@ -2832,13 +2832,13 @@ export const centres = [
         "nav": "Overview",
         "blocks": [
           {
-            "p": "At Echelon Institute of Technology, we understand that every successful business today runs on customer relationships, connected data, and intelligent automation. The Salesforce Centre of Excellence (CRM & Cloud Innovation Lab) has been established to equip students with practical knowledge of the world's leading Customer Relationship Management (CRM) platform and the cloud technologies that power modern enterprises."
+            "p": "At Echelon Institute of Technology, we understand that every successful business today runs on customer relationships, connected data, and intelligent automation. The Salesforce Center of Excellence (CRM & Cloud Innovation Lab) has been established to equip students with practical knowledge of the world's leading Customer Relationship Management (CRM) platform and the cloud technologies that power modern enterprises."
           },
           {
-            "p": "Built around Salesforce Trailhead, Salesforce's official free learning platform, the centre introduces students to CRM fundamentals, platform administration, low-code app building, business process automation, and AI-powered customer experiences. Through guided modules, hands-on Trailhead Playgrounds, and real-world business scenarios, students learn how organizations use Salesforce to manage sales, service, and marketing at scale."
+            "p": "Built around Salesforce Trailhead, Salesforce's official free learning platform, the center introduces students to CRM fundamentals, platform administration, low-code app building, business process automation, and AI-powered customer experiences. Through guided modules, hands-on Trailhead Playgrounds, and real-world business scenarios, students learn how organizations use Salesforce to manage sales, service, and marketing at scale."
           },
           {
-            "p": "Whether you aspire to become a Salesforce Administrator, Developer, Business Analyst, or CRM Consultant, the Salesforce Centre of Excellence provides the ideal platform to launch a career in one of the fastest-growing technology ecosystems."
+            "p": "Whether you aspire to become a Salesforce Administrator, Developer, Business Analyst, or CRM Consultant, the Salesforce Center of Excellence provides the ideal platform to launch a career in one of the fastest-growing technology ecosystems."
           }
         ]
       },
@@ -2848,7 +2848,7 @@ export const centres = [
         "nav": "Why this lab",
         "blocks": [
           {
-            "p": "The Salesforce Centre of Excellence provides an industry-oriented learning environment where students experience how global businesses manage customers, automate processes, and make data-driven decisions on the cloud. Students gain access to:"
+            "p": "The Salesforce Center of Excellence provides an industry-oriented learning environment where students experience how global businesses manage customers, automate processes, and make data-driven decisions on the cloud. Students gain access to:"
           },
           {
             "ul": [
@@ -2869,7 +2869,7 @@ export const centres = [
             ]
           },
           {
-            "p": "The centre emphasizes business understanding alongside technical skill, helping students see how technology directly drives customer success and business growth."
+            "p": "The center emphasizes business understanding alongside technical skill, helping students see how technology directly drives customer success and business growth."
           }
         ]
       },
@@ -2967,7 +2967,7 @@ export const centres = [
         "nav": "Careers",
         "blocks": [
           {
-            "p": "The Salesforce Centre of Excellence opens pathways to a wide range of roles in the global Salesforce ecosystem, including:"
+            "p": "The Salesforce Center of Excellence opens pathways to a wide range of roles in the global Salesforce ecosystem, including:"
           },
           {
             "ul": [

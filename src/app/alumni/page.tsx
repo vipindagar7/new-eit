@@ -112,11 +112,8 @@ export default async function Page() {
                           </Link>
                         </summary>
                         <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                          {directory.filter((a) => a.batch === batch).map((person, i) => (
-                            <li key={person.id} data-anim="card" className="flex gap-4 rounded-2xl border border-primary/10 bg-card p-5">
-                              <div className="relative size-14 shrink-0 overflow-hidden rounded-full [container-type:inline-size]">
-                                <SmartImage image={toResolved(person.photo)} accent={ACCENTS[i % ACCENTS.length]} label={initials(person.name)} sizes="56px" />
-                              </div>
+                          {directory.filter((a) => a.batch === batch).map((person) => (
+                            <li key={person.id} data-anim="card" className="rounded-2xl border border-primary/10 bg-card p-5">
                               <div className="min-w-0">
                                 <p className="text-base font-semibold text-primary">{person.name}</p>
                                 <p className="text-sm font-medium text-muted-foreground">{[person.role, person.company].filter(Boolean).join(" · ")}</p>

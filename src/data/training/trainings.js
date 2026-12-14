@@ -8,7 +8,7 @@ export const trainings = [
     "centre": "intel",
     "domain": "ai-data",
     "kind": "program",
-    "summary": "Flagship programme of the Intel Centre of Excellence (AI Innovation Lab).",
+    "summary": "Flagship programme of the Intel Center of Excellence (AI Innovation Lab).",
     "topics": [
       "Artificial Intelligence Fundamentals",
       "Introduction to Machine Learning",
@@ -116,7 +116,7 @@ export const trainings = [
     "centre": "microsoft",
     "domain": "cloud",
     "kind": "program",
-    "summary": "Flagship programme of the Microsoft Centre of Excellence (Microsoft Azure Lab).",
+    "summary": "Flagship programme of the Microsoft Center of Excellence (Microsoft Azure Lab).",
     "topics": [
       "Introduction to Cloud Computing",
       "Microsoft Azure Fundamentals",
@@ -255,7 +255,7 @@ export const trainings = [
     "centre": "cisco",
     "domain": "cyber-security",
     "kind": "program",
-    "summary": "Flagship programme of the Cisco Centre of Excellence (Cybersecurity & Networking Lab).",
+    "summary": "Flagship programme of the Cisco Center of Excellence (Cybersecurity & Networking Lab).",
     "topics": [
       "Cybersecurity Fundamentals",
       "Network Security Concepts",
@@ -424,7 +424,7 @@ export const trainings = [
     "centre": "ibm",
     "domain": "software",
     "kind": "program",
-    "summary": "Flagship programme of the IBM Centre of Excellence (IBM SkillsBuild Lab).",
+    "summary": "Flagship programme of the IBM Center of Excellence (IBM SkillsBuild Lab).",
     "topics": [
       "Web Development Fundamentals",
       "HTML, CSS & JavaScript Basics",
@@ -563,7 +563,7 @@ export const trainings = [
     "centre": "nasscom",
     "domain": "future-skills",
     "kind": "program",
-    "summary": "Flagship programme of the NASSCOM Centre of Excellence (FutureSkills Prime Lab).",
+    "summary": "Flagship programme of the NASSCOM Center of Excellence (FutureSkills Prime Lab).",
     "topics": [
       "Artificial Intelligence Fundamentals",
       "Cloud Computing Concepts",
@@ -782,7 +782,7 @@ export const trainings = [
     "centre": "salesforce",
     "domain": "business-finance",
     "kind": "program",
-    "summary": "Flagship programme of the Salesforce Centre of Excellence (CRM & Cloud Innovation Lab).",
+    "summary": "Flagship programme of the Salesforce Center of Excellence (CRM & Cloud Innovation Lab).",
     "topics": [
       "Introduction to CRM & Cloud Computing",
       "Salesforce Platform Fundamentals",

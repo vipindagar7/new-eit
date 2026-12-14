@@ -114,7 +114,7 @@ import { researchMous } from "@/lib/data/research/mous";
 import { patents, patents as localPatents } from "@/lib/data/research/patents";
 import { journalPapers, conferencePapers, booksAndChapters } from "@/lib/data/research/publications";
 import type { Testimonial, LeadershipMessage, GalleryImage, Mou, CommitteeMember } from "@/types";
-import type { Centre } from "@/lib/data/centres/centres";
+import type { Center } from "@/lib/data/centres/centres";
 import type { Recruiter } from "@/lib/data/placements/recruiters";
 import type { StudentProject } from "@/lib/data/students/projects";
 import type { EitEvent } from "@/lib/data/events/events";
@@ -225,7 +225,7 @@ const dateParts = (iso: string) => {
 };
 
 // ---------------------------------------------------------------------------
-// Centres, Programs, Research — CMS module field → local type adapters.
+// Centers, Programs, Research — CMS module field → local type adapters.
 // A CMS "group" field (committee/cell members) comes back as rows shaped like the child table
 // (parent key, sortOrder, id, …) — stripCommitteeMember keeps only the shape the website types expect.
 // ---------------------------------------------------------------------------
@@ -252,7 +252,7 @@ export async function getCentres(): Promise<CentreView[]> {
     const slug = centreSlug(r);
     return { id: r.id as string, name: r.name as string, slug, tagline: (r.tagline || undefined) as string | undefined, badge: (r.badge || undefined) as string | undefined, summary: r.summary as string | undefined, description: r.description as string | undefined, href: ((r.href as string) || (slug ? `/centres/${slug}` : undefined)) as string | undefined, accent: r.accent as string | undefined, image: cmsImage(r, "image") };
   });
-  type CentreBase = Centre & { slug?: string; tagline?: string; badge?: string; domain?: string; featured?: boolean };
+  type CentreBase = Center & { slug?: string; tagline?: string; badge?: string; domain?: string; featured?: boolean };
   const base: CentreBase[] = pick<CentreBase>(real as CentreBase[], centres, sampleCentres);
   return featured(base, featuredCentreIds).map((centre, index) => ({
     id: centre.id,
@@ -1387,7 +1387,7 @@ export async function getResearchProjects(): Promise<ResearchProjectView[]> {
   return rows.map((r) => ({ id: String(r.id), title: r.title, investigators: r.investigators || undefined, startYear: r.startYear ?? undefined, status: r.status || undefined, summary: r.summary || undefined })).sort((a, b) => (b.startYear ?? 0) - (a.startYear ?? 0));
 }
 
-/* ---------- Professional Development Division (Centres → PDD) ---------- */
+/* ---------- Professional Development Division (Centers → PDD) ---------- */
 
 /** The PDD overview and its head's message, with the head's photo resolved (initials when missing). */
 export async function getPddDivision() {

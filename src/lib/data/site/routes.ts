@@ -38,10 +38,10 @@ const staticRoutes: RouteEntry[] = [
   r("/academics", "Academics", "academics"),
   r("/academics/calendar", "Academic Calendar", "academics"),
   r("/academics/circulars", "Circulars", "academics"),
-  r("/centres", "Centres", "academics"),
+  r("/centres", "Centers", "academics"),
   r("/training", "Trainings, Workshops and Seminars", "academics"),
 
-  // Professional Development Division (under Centres)
+  // Professional Development Division (under Centers)
   r("/centres/pdd", "Professional Development Division", "pdd"),
   r("/centres/pdd/message", "Message from Head, PDD", "pdd"),
   r("/development-team", "Development Team", "about"),

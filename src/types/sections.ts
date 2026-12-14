@@ -14,7 +14,7 @@ export interface CentreView {
   domain?: string;
   /** Part of the home page's Magnificent 07. */
   featured?: boolean;
-  /** Small label on the card, e.g. "Centre of Excellence". */
+  /** Small label on the card, e.g. "Center of Excellence". */
   badge?: string;
   summary?: string;
   description?: string;

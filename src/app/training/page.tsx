@@ -18,7 +18,7 @@ const path = "/training";
 export const generateMetadata = () =>
   getSeoMetadata(path, {
     title: "Trainings, Certifications, Workshops and Seminars",
-    description: "Live trainings, Centre of Excellence certifications, semester-wise skill development, offline programmes, workshops and seminars at Echelon Institute of Technology.",
+    description: "Live trainings, Center of Excellence certifications, semester-wise skill development, offline programmes, workshops and seminars at Echelon Institute of Technology.",
   });
 
 /** Semester plan from the Student Advantage booklet, merged with the earlier semester-wise pathways (no duplicates). */
@@ -53,7 +53,7 @@ export default async function Page() {
         path={path}
         eyebrow="Professional Development Division"
         title={["Training of the Future,", "for the Future"]}
-        description="Live trainings you can join today, Centre of Excellence certifications, a semester-wise skill plan for every programme, offline programmes with expert trainers, and every workshop and seminar we have run."
+        description="Live trainings you can join today, Center of Excellence certifications, a semester-wise skill plan for every programme, offline programmes with expert trainers, and every workshop and seminar we have run."
         tone="sage"
       />
 

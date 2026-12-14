@@ -20,7 +20,7 @@ export const clubs = [
         "tagline": "Celebrating taste, tradition, and togetherness."
       },
       {
-        "name": "The Last Centre",
+        "name": "The Last Center",
         "tagline": "A creative initiative promoting youth-driven social projects."
       },
       {

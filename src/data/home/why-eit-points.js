@@ -46,7 +46,7 @@ export const whyEitPoints = [
   {
     "id": "conscious-living",
     "title": "Conscious Living Initiative",
-    "body": "Holistic human development (The Last Centre)",
+    "body": "Holistic human development (The Last Center)",
     "href": "/about",
     "accent": "#CFE7EC"
   },

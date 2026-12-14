@@ -14,7 +14,7 @@ export const advantagePerks = [
   },
   {
     "id": "clubs", "tone": "butter", "title": "Sankalp — 20+ clubs", "highlight": "Hackathons to dramatics, MLSA to NSS",
-    "points": ["Techspire, Robotics, Competitive Programming, Microsoft Learn Student Ambassadors", "Music, Beat Blaster, Dramatics, Fine Arts, Carpediem, Fashion", "Samatva (NSS), The Last Centre, and indoor & outdoor sports"]
+    "points": ["Techspire, Robotics, Competitive Programming, Microsoft Learn Student Ambassadors", "Music, Beat Blaster, Dramatics, Fine Arts, Carpediem, Fashion", "Samatva (NSS), The Last Center, and indoor & outdoor sports"]
   },
   {
     "id": "careers", "tone": "peach", "title": "Careers & internships", "highlight": "Paid internships on live EIT projects",

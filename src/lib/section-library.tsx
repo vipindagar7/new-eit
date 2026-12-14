@@ -40,7 +40,7 @@ export interface LibrarySection {
 const SAMPLE_HISTORY = [
   { id: "s1", year: "2007", title: "Institute founded", description: "<ul><li>First campus opened in Faridabad</li><li>AICTE approval received</li></ul>" },
   { id: "s2", year: "2014", title: "NBA accreditation", description: "<ul><li>Programs accredited</li></ul>" },
-  { id: "s3", year: "2019", title: "Centres of Excellence launched", description: "<ul><li>Industry labs inaugurated</li></ul>" },
+  { id: "s3", year: "2019", title: "Centers of Excellence launched", description: "<ul><li>Industry labs inaugurated</li></ul>" },
 ];
 
 const SAMPLE_TABLE = {
@@ -80,7 +80,7 @@ export const librarySections: LibrarySection[] = [
     key: "centres-ring",
     name: "Magnificent Seven ring",
     category: "Cards",
-    description: "Centres as numbered badges around a central circle, with a hover effect. Content: Centres.",
+    description: "Centers as numbered badges around a central circle, with a hover effect. Content: Centers.",
     previewHeight: 1180,
     variants: [{ key: "grid", name: "Card grid" }],
     render: async ({ variant }) => <CentresSection centres={await getCentres()} variant={variant === "grid" ? "grid" : "ring"} />,

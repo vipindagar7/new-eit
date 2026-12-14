@@ -1,4 +1,4 @@
-// Certification wall: 13 Centre of Excellence partners and what each certifies. logo = /images/partners/<file>.webp (null = name only).
+// Certification wall: 13 Center of Excellence partners and what each certifies. logo = /images/partners/<file>.webp (null = name only).
 export const advantageCertifications = [
   { "partner": "Google", "logo": "/images/partners/google.webp", "certifications": "Cloud badges, GenAI, Data Analytics" },
   { "partner": "Microsoft", "logo": "/images/partners/microsoft.webp", "certifications": "AZ-900, SC-900, AI-900, DP-900, Power BI" },

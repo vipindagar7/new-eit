@@ -26,7 +26,7 @@ export const boardOfGovernors = [
     "id": "bog-3",
     "name": "Shri Manan Sharma",
     "role": "Member",
-    "organisation": "Director, Manas Hospital (A unit of Sharma Medical Centre Pvt Ltd)",
+    "organisation": "Director, Manas Hospital (A unit of Sharma Medical Center Pvt Ltd)",
     "photo": {
       "src": "/images/board-of-governors/manan-sharma.webp",
       "alt": "Shri Manan Sharma"

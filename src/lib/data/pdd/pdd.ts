@@ -1,6 +1,6 @@
 // Helpers and types only. The data itself is in src/data/ (one JS file per block, imported below).
 //
-// The Professional Development Division (PDD), shown under Centres the way CDOD sits under Placements.
+// The Professional Development Division (PDD), shown under Centers the way CDOD sits under Placements.
 
 import type { ImageAsset } from "@/types";
 import { division as divisionSource } from "../../../data/pdd/division.js";

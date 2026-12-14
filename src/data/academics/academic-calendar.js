@@ -728,7 +728,7 @@ export const academicCalendar = {
       "notes": [
         "Term End Semester Examination Schedule for various programmes shall be notified by the Office of the Controller of Examinations (I).",
         "The concerned Deans/Directors are advised to conduct continuous evaluation as per provision under Clause 10.5 (i) of Ordinance 11.",
-        "To compensate for delay in the admission process (if any), the Deans/Directors/Principals, USS/Centres/Affiliated Institutes may issue guidelines for conducting classes on Saturdays.",
+        "To compensate for delay in the admission process (if any), the Deans/Directors/Principals, USS/Centers/Affiliated Institutes may issue guidelines for conducting classes on Saturdays.",
         "The 8th Week of Teaching and Learning process (odd and even semester) will be earmarked for centralized minor examinations for undergraduate programmes. The week of second minor, if required, will be decided by the Dean.",
         "Next Academic Session 2027-28 will commence w.e.f. 02.08.2027 (Monday)."
       ],

@@ -23,7 +23,7 @@ function ringPosition(index: number, total: number, radius: number) {
 const SPIN_SECONDS = 56;
 
 /**
- * Centres of Excellence as an orbit ("The Magnificent 07"). Every centre starts out on the OUTER ring,
+ * Centers of Excellence as an orbit ("The Magnificent 07"). Every centre starts out on the OUTER ring,
  * flies in to the INNER orbit and then keeps circling the middle circle, each badge staying upright as the
  * whole ring turns. Hovering or focusing the stage pauses the motion so a badge can be read and clicked;
  * the middle circle then shows that centre's name, summary and link. Every badge is a real link.
@@ -46,7 +46,7 @@ export function CentresSection({ centres, variant = "ring" }: { centres: CentreV
   const badgeWidth = crowded ? "w-[15%]" : "w-[19%]";
 
   return (
-    <section data-scroll-section="centres" aria-label="Centres of Excellence" className="overflow-hidden bg-eit-wash-mint py-12 text-primary lg:py-16">
+    <section data-scroll-section="centres" aria-label="Centers of Excellence" className="overflow-hidden bg-eit-wash-mint py-12 text-primary lg:py-16">
       <Container className="grid items-center gap-8 md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
         <div className="max-w-xl">
           <SectionHeading eyebrow={eyebrow} title={title} lead={lead} description={description} />
@@ -186,7 +186,7 @@ export function CentresSection({ centres, variant = "ring" }: { centres: CentreV
 function CentresGrid({ centres }: { centres: CentreView[] }) {
   const { eyebrow, title, description, lead } = centresSection;
   return (
-    <section data-scroll-section="centres" aria-label="Centres of Excellence" className="overflow-hidden bg-eit-wash-mint py-12 text-primary lg:py-16">
+    <section data-scroll-section="centres" aria-label="Centers of Excellence" className="overflow-hidden bg-eit-wash-mint py-12 text-primary lg:py-16">
       <Container>
         <div className="max-w-2xl">
           <SectionHeading eyebrow={eyebrow} title={title} lead={lead} description={description} />

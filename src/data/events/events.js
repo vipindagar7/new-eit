@@ -386,7 +386,7 @@ export const events = [
     "id": "event-blood-donation-2026",
     "title": "Blood Donation Drive",
     "date": "2026-04-22",
-    "summary": "NSS blood donation drive with Cribs Blood Centre and V Care Hospital.",
+    "summary": "NSS blood donation drive with Cribs Blood Center and V Care Hospital.",
     "status": "past",
     "venue": "Library Block",
     "image": {

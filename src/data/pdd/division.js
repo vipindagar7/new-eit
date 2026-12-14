@@ -3,14 +3,14 @@
 export const division = {
   "name": "Professional Development Division",
   "shortName": "PDD",
-  "intro": "At Echelon Institute of Technology, professional development complements academic learning through structured, semester-wise training, practical workshops and online learning opportunities. The Professional Development Division (PDD) plans and runs this training across programmes, working with the institute's Centres of Excellence and industry partners.",
+  "intro": "At Echelon Institute of Technology, professional development complements academic learning through structured, semester-wise training, practical workshops and online learning opportunities. The Professional Development Division (PDD) plans and runs this training across programmes, working with the institute's Centers of Excellence and industry partners.",
   "focus": [
     {
       "title": "Semester-wise training",
       "text": "A training pathway for every programme and semester, from programming fundamentals in the first year to job-readiness in the final year."
     },
     {
-      "title": "Centres of Excellence",
+      "title": "Centers of Excellence",
       "text": "Hands-on learning in industry-partnered labs with Intel, Microsoft, Cisco, IBM, NASSCOM, Salesforce, Orangewood, Pearson and more."
     },
     {
@@ -34,9 +34,10 @@ export const division = {
     "name": "Dr. Stuti Saxena",
     "designation": "Head, Professional Development Division",
     "message": [
-      "Welcome to the Professional Development Division of Echelon Institute of Technology.",
-      "Our purpose is simple: every student should leave EIT not only with a degree, but with the skills, confidence and exposure that employers and universities look for. To make that happen, we run semester-wise training for every programme, bring industry partners into our Centres of Excellence, and organise workshops and seminars on the technologies shaping the world of work.",
-      "I encourage every student to make full use of these opportunities — attend the trainings, earn the certifications our partner labs offer, and keep learning beyond the classroom. The division's team is always available to guide you."
+      "Welcome to the Professional Development Division of Echelon Institute of Technology!",
+      "Our mission is to transform students into technically strong, confident, skilled, and placement-ready professionals. We provide a comprehensive learning experience through curriculum-based training, industry-expert sessions, self-learning programmes, online and offline training, workshops, expert talks, technical certifications, soft skills, and personality development programmes.",
+      "Through industry collaborations and Centers of Excellence, we bridge the gap between academic learning and industry expectations. Our vision is to ensure that every student graduates from EIT not just with a degree, but with the technical expertise, practical exposure, professional confidence, and career-ready skills needed to succeed in today's competitive world.",
+      "Learn, Grow, Get Skilled, and Be Industry-Ready!"
     ],
     "photo": {
       "src": "/images/pdd/stuti-saxena.webp",
@@ -44,3 +45,8 @@ export const division = {
     }
   }
 };
+
+
+
+
+

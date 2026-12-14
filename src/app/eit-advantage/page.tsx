@@ -79,7 +79,7 @@ export default function Page() {
           {
             slug: "certifications",
             node: (
-              <PageSection name="default" bg="surface" eyebrow="Certification wall" title={["13 global companies.", "One campus."]} description="Each Centre of Excellence partner certifies you inside the semester — the badges recruiters search for on LinkedIn.">
+              <PageSection name="default" bg="surface" eyebrow="Certification wall" title={["13 global companies.", "One campus."]} description="Each Center of Excellence partner certifies you inside the semester — the badges recruiters search for on LinkedIn.">
                 <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
                   {advantageCertifications.map((c) => (
                     <li key={c.partner} className="group flex items-center gap-4 rounded-2xl bg-card p-4 ring-1 ring-primary/10 transition-transform hover:-translate-y-1">
@@ -99,7 +99,7 @@ export default function Page() {
                   ))}
                 </ul>
                 <Link href="/training?tab=coe" className="group mt-8 inline-flex items-center gap-2 text-sm font-semibold text-primary underline decoration-eit-accent decoration-2 underline-offset-4">
-                  See every Centre of Excellence training
+                  See every Center of Excellence training
                   <ArrowRight aria-hidden className="size-4 transition-transform group-hover:translate-x-1" />
                 </Link>
               </PageSection>

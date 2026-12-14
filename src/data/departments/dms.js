@@ -4,14 +4,24 @@ export const department = {
   "slug": "dms",
   "hod": {
     "name": "Prof. Sima Kumari",
-    "designation": "Professor & Head, Department of Management Studies",
+    "designation": "Head & Dean, Department of Management Studies",
     "phone": "+91-9999753763",
     "email": null,
     "photo": {
       "src": "/images/hod/dms.png",
       "alt": "Prof. Sima Kumari"
     },
-    "message": null
+    "message": [
+      "Management education is not merely about acquiring a degree; it is about developing the ability to think critically, make informed decisions, lead people and create value for society.",
+      "At the Department of Management Studies, Echelon Institute of Technology, our endeavour is to nurture responsible, confident and industry-ready management professionals through a blend of academic excellence, practical exposure and holistic development.",
+      "We strongly believe that learning must extend beyond classroom teaching. Accordingly, Echelon provides a comprehensive learning ecosystem supported by modern infrastructure, well-equipped computer laboratories, technology-enabled classrooms and institutional training facilities.",
+      "Our teaching-learning approach integrates theoretical concepts with practical applications through case studies, business simulations, presentations, projects, internships, industrial visits, workshops and interactions with industry experts.",
+      "Special emphasis is placed on structured training in aptitude, logical reasoning, communication, soft skills, group discussions, interview preparation, personality development and emerging digital competencies. Through continuous mentoring, students are encouraged to develop leadership, teamwork, analytical thinking, entrepreneurial skills and professional confidence.",
+      "Our vision extends beyond preparing students for their first job. We aspire to develop lifelong learners, ethical leaders, innovative thinkers and responsible professionals who can adapt to changing business environments and contribute meaningfully to society.",
+      "At Echelon, we do not just prepare students for careers; we endeavour to prepare them for life, leadership and the challenges of tomorrow.",
+      "I warmly welcome aspiring management professionals to become a part of the Echelon family and embark on a journey of learning, growth and achievement.",
+      "Best Wishes!"
+    ]
   },
   "vision": null,
   "peo": null,

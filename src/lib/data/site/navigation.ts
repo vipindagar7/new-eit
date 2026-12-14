@@ -1,7 +1,7 @@
 /**
  * Navigation data.
  *
- *  - mainNav : the desktop bar (Home, About, Academics, Centres, Placements, Campus Life, Events).
+ *  - mainNav : the desktop bar (Home, About, Academics, Trainings, Placements, Campus Life, Events).
  *              Items with `sections` open a hover dropdown.
  *  - menuNav : the full site menu shown in the drawer (mobile navbar, and the desktop menu icon).
  *              Every group of pages is reachable from it.
@@ -207,8 +207,8 @@ const centresSections: NavSection[] = [
     links: [link("/centres/pdd", "About PDD"), link("/centres/pdd/message", "Message from Head, PDD")],
   },
   {
-    title: "Centres and training",
-    links: [link("/centres", "Centres of Excellence"), link("/training", "Trainings, workshops and seminars")],
+    title: "Centers and training",
+    links: [link("/centres", "Centers of Excellence"), link("/training", "Trainings, workshops and seminars")],
   },
 ];
 
@@ -222,7 +222,7 @@ export const mainNav: NavItem[] = [
     href: "/academics",
     sections: [programsSection, departmentsSection, researchInAcademics, academicResources],
   },
-  { label: "Centres", href: "/centres", sections: centresSections },
+  { label: "Trainings", href: "/centres", sections: centresSections },
   { label: "Placements", href: "/placements", sections: placementsSections },
   { label: "Campus Life", href: "/campus-life", sections: campusSections },
   { label: "Events", href: "/events", sections: eventsSections },
@@ -239,7 +239,7 @@ export const menuNav: NavItem[] = [
     href: "/academics",
     sections: [programsSection, departmentsSection, academicResources],
   },
-  { label: "Centres", href: "/centres", sections: centresSections },
+  { label: "Trainings", href: "/centres", sections: centresSections },
   { label: "Admissions", href: "/admissions", sections: admissionsSections },
   { label: "Placements", href: "/placements", sections: placementsSections },
   { label: "Research", href: "/research", sections: researchSections },

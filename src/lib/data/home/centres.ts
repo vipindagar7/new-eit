@@ -1,4 +1,4 @@
-// Centres of Excellence section. The centres themselves live in data/centres/centres.ts.
+// Centers of Excellence section. The centres themselves live in data/centres/centres.ts.
 
 import type { CallToAction } from "@/types";
 import { centresSection as centresSectionSource } from "../../../data/home/sections/centres-section.js";
