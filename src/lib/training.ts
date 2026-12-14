@@ -1,5 +1,8 @@
 import { trainingDomains, trainings } from "@/lib/data/training/training";
 import type { Training, TrainingDomain } from "@/lib/data/training/training";
+import { coeCertifications } from "@/data/training/coe-certifications";
+import { liveTrainings } from "@/data/training/live-trainings";
+import { offlineProgrammes } from "@/data/training/offline-programmes";
 
 /** Every training domain with its trainings, in data order. Domains with no training are left out. */
 export function getTrainingGroups(): { domain: TrainingDomain; items: Training[] }[] {
@@ -63,3 +66,20 @@ export function getConductedTrainings(events: { slug: string; title: string; dat
     return true;
   });
 }
+
+const titleKey = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+
+/**
+ * How many trainings a lab really runs: its courses, live trainings and offline programmes, counted once each. The same
+ * training is often listed as a course and as a live training, so those are matched by title. This is the number the Training tab
+ * shows under the lab, so the Centers page and the Training tab never disagree.
+ */
+export function getCentreTrainingCount(centreSlug: string): number {
+  const titles = new Set<string>();
+  for (const t of trainings) if (t.centre === centreSlug) titles.add(titleKey(t.title));
+  for (const t of liveTrainings) if (t.centre === centreSlug) titles.add(titleKey(t.title));
+  return titles.size + offlineProgrammes.filter((o) => o.centre === centreSlug).length;
+}
+
+/** Slugs of the labs that list a certification in the Training tab. */
+export const getCertifiedCentreSlugs = () => coeCertifications.map((c) => c.centre).filter((c): c is string => Boolean(c));

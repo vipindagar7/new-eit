@@ -1,5 +1,5 @@
 // training.coeCertifications — certifications by Center of Excellence partner (The Complete Student Advantage 2026–27, section 10).
-// "center" = lab slug in src/data/centres/centres.js.
+// "centre" = lab slug in src/data/centres/centres.js.
 // Edit the values below (JSON format). The site picks up changes automatically.
 export const coeCertifications = [
   {
@@ -66,5 +66,35 @@ export const coeCertifications = [
     "centre": "orangewood",
     "partner": "Orangewood",
     "certifications": "Robotics & Automation Project Credentials"
+  },
+  {
+    "centre": "ai-business-analytics",
+    "partner": "EIT",
+    "certifications": "Business Analytics, Power BI, Data Analytics, AI, Cloud"
+  },
+  {
+    "centre": "fintech-banking",
+    "partner": "EIT",
+    "certifications": "FinTech, Cloud Computing, Digital Banking, Blockchain"
+  },
+  {
+    "centre": "digital-marketing-studio",
+    "partner": "EIT",
+    "certifications": "Digital Marketing, Google Ads, Meta, SEO, Content"
+  },
+  {
+    "centre": "corporate-board-room",
+    "partner": "EIT",
+    "certifications": "Leadership, Business Strategy, Management, Consulting"
+  },
+  {
+    "centre": "startup-hub",
+    "partner": "EIT",
+    "certifications": "Entrepreneurship, Business Strategy, Leadership"
+  },
+  {
+    "centre": "corporate-evolve",
+    "partner": "EIT",
+    "certifications": "Professional Communication, Leadership, Soft Skills"
   }
 ];

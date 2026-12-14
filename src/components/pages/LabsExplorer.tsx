@@ -12,13 +12,15 @@ interface LabsExplorerProps {
   domains: { id: string; name: string; accent: string }[];
   /** Number of trainings per lab slug. */
   trainingCounts: Record<string, number>;
+  /** Labs that list a certification (shown instead of "0 trainings" when a lab has no training yet). */
+  certified?: string[];
 }
 
 /**
  * "Explore all labs": a search box, a row of domain filters and a grid of lab cards that rearranges as you filter.
  * Every card is a link to that lab's own page. The filters and search work without any server round trip.
  */
-export function LabsExplorer({ labs, domains, trainingCounts }: LabsExplorerProps) {
+export function LabsExplorer({ labs, domains, trainingCounts, certified = [] }: LabsExplorerProps) {
   const [domain, setDomain] = useState<string>("all");
   const [query, setQuery] = useState("");
 
@@ -79,7 +81,7 @@ export function LabsExplorer({ labs, domains, trainingCounts }: LabsExplorerProp
       <ul className="mt-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
         {visible.map((lab) => (
           <li key={lab.id} className="animate-in fade-in duration-300">
-            <LabCard lab={lab} count={lab.slug ? (trainingCounts[lab.slug] ?? 0) : 0} />
+            <LabCard lab={lab} count={lab.slug ? (trainingCounts[lab.slug] ?? 0) : 0} certified={!!lab.slug && certified.includes(lab.slug)} />
           </li>
         ))}
       </ul>
@@ -90,7 +92,7 @@ export function LabsExplorer({ labs, domains, trainingCounts }: LabsExplorerProp
 }
 
 /** One lab: its logo on white at the top, then the name and summary on the lab's colour. Labs without details say so and are not links. */
-function LabCard({ lab, count }: { lab: CentreView; count: number }) {
+function LabCard({ lab, count, certified }: { lab: CentreView; count: number; certified: boolean }) {
   const body = (
     <>
       <div className="relative h-32 bg-white px-8 py-5 [container-type:inline-size]">
@@ -114,7 +116,7 @@ function LabCard({ lab, count }: { lab: CentreView; count: number }) {
           ) : (
             <>
               <span className="rounded-full bg-white/70 px-3 py-1 tabular-nums">
-                {count} {count === 1 ? "training" : "trainings"}
+                {count === 0 && certified ? "Certification" : `${count} ${count === 1 ? "training" : "trainings"}`}
               </span>
               <span className="inline-flex items-center gap-1.5 underline decoration-primary/40 decoration-2 underline-offset-4">
                 Open lab

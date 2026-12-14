@@ -11,7 +11,7 @@ import { RichHtml } from "@/components/ui/RichHtml";
 import { centresSection } from "@/lib/data/home/centres";
 import { getCentres } from "@/lib/content";
 import { getSeoMetadata } from "@/lib/seo";
-import { getTrainingsForCentre } from "@/lib/training";
+import { getCentreTrainingCount, getCertifiedCentreSlugs } from "@/lib/training";
 import { LabsExplorer } from "@/components/pages/LabsExplorer";
 import { trainingDomains } from "@/lib/data/training/training";
 import { cn } from "@/lib/utils";
@@ -22,7 +22,7 @@ export const generateMetadata = () => getSeoMetadata(path);
 
 export default async function Page() {
   const centres = await getCentres();
-  const counts = Object.fromEntries(centres.map((c) => [c.slug ?? "", getTrainingsForCentre(c.slug ?? "").length]));
+  const counts = Object.fromEntries(centres.map((c) => [c.slug ?? "", getCentreTrainingCount(c.slug ?? "")]));
 
   return (
     <>
@@ -36,7 +36,7 @@ export default async function Page() {
             node: (
               <PageSection name="default" className="!py-12 lg:!py-16">
                 {centres.length > 0 ? (
-                  <LabsExplorer labs={centres} domains={trainingDomains} trainingCounts={counts} />
+                  <LabsExplorer labs={centres} domains={trainingDomains} trainingCounts={counts} certified={getCertifiedCentreSlugs()} />
                 ) : (
                   <SectionNote title="Labs are being added">Details for each lab will appear here once supplied.</SectionNote>
                 )}
